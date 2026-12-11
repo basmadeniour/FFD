@@ -1,0 +1,48 @@
+{
+  "mode": "demo",
+  "grid": {
+    "n": [
+      150,
+      600
+    ],
+    "snr": [
+      4,
+      16
+    ],
+    "reps": 8,
+    "n_boot": 100,
+    "seed": 2026
+  },
+  "config": {
+    "seed": 2026,
+    "delta_rel": 0.05,
+    "alpha": 0.05,
+    "cv_folds": 10,
+    "cv_repeats": 2,
+    "n_boot": 100,
+    "n_basis_max": 25,
+    "grid_size": 200,
+    "band_level": 0.95,
+    "trim": 0.05,
+    "min_region": 0.1,
+    "trend_ratio": 1.6,
+    "abrupt_ratio": 5.0,
+    "localized_ratio": 3.0,
+    "rae_tol": 0.05
+  },
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.16.3",
+  "pandas": "3.0.5",
+  "matplotlib": "3.11.2",
+  "sklearn": "1.9.1",
+  "datasets_simulated": 608,
+  "real_modes": {
+    "pairs": 99,
+    "B": 15,
+    "outer": 5,
+    "reps": 1,
+    "boot": 40
+  },
+  "validation_seed": 90210
+}

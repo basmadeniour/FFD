@@ -1,0 +1,79 @@
+{
+ "frozen_at_utc": "2026-12-09T23:03:38Z",
+ "spec_sha256": "a79fb136327b5ecd0fc6700ca0ce8f2c12d18c9ecbf71824f1729920906c4736",
+ "spec_review": "one independent review of draft v1 (must-fix items M1-M6 and should-fix S1-S8 applied in v2; the framing changed to replication on fresh data); three clarifications added after the code review and before any run (H1a defined on the point estimate, adoption rule includes the implementation checks and excludes H1b, equivalence check (i) against the stored A2.7 summary); one independent code review before the full run",
+ "note": "Frozen before any A1.7 code was run on seed 40121. Code hashes are added after the smoke run and before the full run.",
+ "seed_check": "2026-12-10, word-boundary search over code, logs and result files of this project: 40121, 40122, 440121 (and 440122 as a derived picking seed) appear only in the A1.7 files",
+ "config": {
+  "seed": 40121,
+  "bootstrap_seed_sequence": [
+   40121,
+   99
+  ],
+  "datasets_per_cell": 50,
+  "n_list": [
+   100,
+   300,
+   1000
+  ],
+  "snr_list": [
+   2,
+   8,
+   32
+  ],
+  "bootstrap_B": 2000,
+  "ci_level": 0.95,
+  "ci_type": "percentile",
+  "probe_n_boot": 100,
+  "cv_folds": 10,
+  "cv_repeats": 2,
+  "rae_tol": 0.02,
+  "margins": {
+   "v1": "0.05*V_f+0.05*L_flex",
+   "v2": "0.02*V_f+0.02*L_flex"
+  },
+  "streams": {
+   "data": "(key), seed 40121",
+   "probe_and_cv": "(key,999)"
+  },
+  "excluded_seeds": [
+   2026,
+   4242,
+   5772,
+   7919,
+   8675,
+   11235,
+   14142,
+   16180,
+   17320,
+   19937,
+   24601,
+   24602,
+   27182,
+   30103,
+   30104,
+   31415,
+   35711,
+   35712,
+   90210,
+   424243,
+   424601,
+   430103,
+   435711,
+   515151
+  ]
+ },
+ "engineering_seeds": [
+  40122,
+  440121
+ ],
+ "equivalence_picks": "(i) 30 seed-35711 files drawn with numpy default_rng(440121); (ii) 30 stored A1.4 files drawn with default_rng(440122)",
+ "code_sha256": {
+  "lib_a27.py": "44ea815c3738b30a67bc9d3ad64b6e899b6d5fc331c1577935c807e97667e17d",
+  "a27_run.py": "e8ef587bbae03d4778a2b2ab252c1033569f49fdfda1bd654a1a5292eb5dadc8",
+  "a17_run.py": "a801474303d373861a470e826c3560d238e72812e40b614482abc5e10774017c"
+ },
+ "code_review": "one independent code review (no must-fix; should-fix items 1-7 and the minor items applied: adoption rule without H1b plus implementation checks, relabelled sensitivity, NaN counts for all bootstrap quantities, macro coverage and both-valid counts, equivalence (i) against the stored A2.7 summary of all 8,550 files, exact T <= U, containment checks on all datasets)",
+ "smoke": "seed 40122, 600 datasets (6 truths x n 100,300 x SNR 8 x 50), 0 errors, 0.2 s per dataset; engineering only, no reading used and nothing changed after it",
+ "equivalence_check": "v1 reproduces the stored A2.7 R0 summary on all 8,550 files and explicit Delta/SE on 30; the coverage code reproduces U, T and the coverage indicator on stored A1.4 datasets"
+}

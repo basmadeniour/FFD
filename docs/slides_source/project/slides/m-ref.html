@@ -1,0 +1,28 @@
+<section id="m-ref">
+<p class="eyebrow">Methodology · 3 of 7</p>
+<h2>Flexible reference</h2>
+<div class="row" style="gap:48px">
+<div class="col" style="flex:1.1">
+<ul class="bul sm">
+<li>Reference model: a penalised B-spline (P-spline) fitted to the same data.</li>
+<li>Its cross-validated loss is L_flex.</li>
+<li>It is a performance benchmark, not the underlying function.</li>
+</ul>
+<p class="lab">Cross-validated reference loss</p>
+<p class="formula sm">L_flex</p>
+<p class="lab">Estimated signal variance</p>
+<p class="formula sm">V̂_f = max(Var(y) − L_flex, 0)</p>
+</div>
+<div class="col" style="flex:0.9;align-items:center">
+<svg width="760" height="480" viewBox="0 0 760 480" aria-label="Noisy data points, a flexible wiggly reference curve following them, and a straight simple candidate">
+<rect x="0" y="0" width="760" height="480" rx="16" fill="#FFFDF8" stroke="#D8D2C2" stroke-width="2"/>
+<path d="M40 264 L60 245 L80 227 L100 210 L120 193 L140 179 L160 167 L180 158 L200 153 L220 150 L240 151 L260 155 L280 163 L300 173 L320 187 L340 202 L360 219 L380 237 L400 255 L420 274 L440 291 L460 307 L480 321 L500 333 L520 342 L540 348 L560 350 L580 349 L600 344 L620 337 L640 326 L660 313 L680 298 L700 281 L720 263" fill="none" stroke="#1F5FA8" stroke-width="5"/>
+<path d="M40 190 L720 330" fill="none" stroke="#A9490F" stroke-width="5" stroke-dasharray="14 10"/>
+<circle cx="50" cy="241" r="7" fill="#5B6577"/><circle cx="86" cy="234" r="7" fill="#5B6577"/><circle cx="122" cy="139" r="7" fill="#5B6577"/><circle cx="158" cy="170" r="7" fill="#5B6577"/><circle cx="194" cy="123" r="7" fill="#5B6577"/><circle cx="230" cy="126" r="7" fill="#5B6577"/><circle cx="266" cy="203" r="7" fill="#5B6577"/><circle cx="302" cy="182" r="7" fill="#5B6577"/><circle cx="338" cy="213" r="7" fill="#5B6577"/><circle cx="374" cy="275" r="7" fill="#5B6577"/><circle cx="410" cy="326" r="7" fill="#5B6577"/><circle cx="446" cy="329" r="7" fill="#5B6577"/><circle cx="482" cy="372" r="7" fill="#5B6577"/><circle cx="518" cy="341" r="7" fill="#5B6577"/><circle cx="554" cy="358" r="7" fill="#5B6577"/><circle cx="590" cy="342" r="7" fill="#5B6577"/><circle cx="626" cy="290" r="7" fill="#5B6577"/><circle cx="662" cy="250" r="7" fill="#5B6577"/><circle cx="698" cy="206" r="7" fill="#5B6577"/>
+</svg>
+<p class="note">Blue: flexible P-spline · dashed: simple candidate · dots: data</p>
+</div>
+</div>
+<p class="banner" style="margin-top:24px">Flexible reference ≠ true function.</p>
+<aside>Each candidate is compared with this flexible benchmark. The reference loss also sets the scale of the acceptance margin on the next slide.</aside>
+</section>

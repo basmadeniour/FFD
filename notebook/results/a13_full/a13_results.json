@@ -1,0 +1,140 @@
+{
+ "mode": "full",
+ "seed": 14142,
+ "errors": 0,
+ "point": {
+  "datasets": 3420,
+  "accepted": 2884,
+  "abstention_share": 0.15672514619883038,
+  "Q1": 0.90499306518724,
+  "Q1_macro": 0.8948496964014783,
+  "cells_defined": 153,
+  "cells_total": 171,
+  "allcand_coverage": 0.9356364602710603,
+  "Q2_false_simplification": 0.1956140350877193
+ },
+ "bootstrap": {
+  "Q1": {
+   "se": 0.005064018315717366,
+   "lo": 0.8952626199788298,
+   "hi": 0.9151909063547077,
+   "n_nan": 0
+  },
+  "Q1_macro": {
+   "se": 0.00583192047404105,
+   "lo": 0.884845914322406,
+   "hi": 0.9075301470136772,
+   "n_nan": 0
+  },
+  "abstention_share": {
+   "se": 0.002975309071081955,
+   "lo": 0.15087719298245617,
+   "hi": 0.1625730994152047,
+   "n_nan": 0
+  },
+  "allcand_coverage": {
+   "se": 0.002235099433814259,
+   "lo": 0.9312111129967031,
+   "hi": 0.940030378646775,
+   "n_nan": 0
+  },
+  "Q2_false_simplification": {
+   "se": 0.004283404342901693,
+   "lo": 0.1871345029239766,
+   "hi": 0.204093567251462,
+   "n_nan": 0
+  },
+  "K_b": {
+   "se": 0.3453511020567995,
+   "lo": 152.0,
+   "hi": 153.0,
+   "n_nan": 0,
+   "min": 151,
+   "median": 153.0,
+   "max": 153
+  }
+ },
+ "difference_from_nominal_0_95": {
+  "Q1": {
+   "estimate": -0.04500693481275997,
+   "lo": -0.05473738002117012,
+   "hi": -0.03480909364529228
+  },
+  "Q1_macro": {
+   "estimate": -0.05515030359852169,
+   "lo": -0.06515408567759395,
+   "hi": -0.042469852986322776
+  }
+ },
+ "bootstrap_B": 2000,
+ "bootstrap_seed_sequence": [
+  14142,
+  99
+ ],
+ "spec_hash_matches_freeze": true,
+ "spec_sha256_notebook": "7daa3780045825e24ff13a50b75db4aa61cdbadcb6791bf3cf05c753a91dcf30",
+ "freeze_record": {
+  "frozen_at_utc": "2026-11-28T14:58:23Z",
+  "spec_sha256_v1": "ea3a4d6693a979efa2f895fe7e2c2908190dcfee1903037cc2a0180de17b7977",
+  "amendments": [
+   {
+    "at_utc": "2026-11-28T15:06:20Z",
+    "type": "clarification",
+    "made_before_any_code_run": true,
+    "what": "A1.3.5: cells without an accepted candidate in a bootstrap replicate are left out of Q1_macro for that replicate, K_b recorded per replicate; A1.3.8: run procedure added. Design unchanged."
+   }
+  ],
+  "spec_sha256": "7daa3780045825e24ff13a50b75db4aa61cdbadcb6791bf3cf05c753a91dcf30",
+  "config": {
+   "seed": 14142,
+   "bootstrap_seed_sequence": [
+    14142,
+    99
+   ],
+   "replicates_per_cell": 20,
+   "n_list": [
+    100,
+    300,
+    1000
+   ],
+   "snr_list": [
+    2,
+    8,
+    32
+   ],
+   "bootstrap_B": 2000,
+   "ci_level": 0.95,
+   "ci_type": "percentile",
+   "probe_n_boot": 100,
+   "delta_rel": 0.05,
+   "alpha": 0.05,
+   "q2_tolerance": 0.02,
+   "excluded_seeds": [
+    2026,
+    11235,
+    7919,
+    5772,
+    27182,
+    16180,
+    8675,
+    90210,
+    31415
+   ]
+  },
+  "note": "Frozen before any A1.3 code is written or run; no change after results are seen. spec_sha256 covers the specification text of section A1.3 in the notebook (version after clarification 1); spec_sha256_v1 is the first version."
+ },
+ "library_files_sha256": {
+  "lib_a13.py": "44ea815c3738b30a67bc9d3ad64b6e899b6d5fc331c1577935c807e97667e17d",
+  "a13_run.py": "02b10a92dfd512dbc065d01ad426a25b7931cd445c199825bcf53ecb8f69f8d4"
+ },
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.16.3",
+  "pandas": "3.0.5",
+  "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39"
+ },
+ "started": "2026-11-28T21:36:31",
+ "finished": "2026-11-28T21:43:17",
+ "compute_seconds_sum": 1216.4606521129608
+}

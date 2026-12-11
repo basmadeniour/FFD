@@ -1,0 +1,73 @@
+{
+ "frozen_at_utc": "2026-12-09T02:20:46Z",
+ "spec_sha256": "e57eef633a779b093a6fb763bf373686657a9a1719d2e99ed6f500eafa3988de",
+ "spec_review": "one independent review of draft v1 (must-fix items M1-M5 and should-fix S1-S8 applied in v2); one wording correction of the adequacy definition after the review (tolerance 0.02 as in A0/A1.3/A3.1); no second review of the spec text; one independent code review before the full run",
+ "note": "Frozen before any A2.7 code was run on seed 35711. Code hashes are added after the independent code review and the smoke run, and before the full run.",
+ "seed_check": "2026-12-08, word-boundary search over code, logs and result files of this project: 35711, 35712 and 435711 appear only in the A2.7 files",
+ "config": {
+  "seed": 35711,
+  "bootstrap_seed_sequence": [
+   35711,
+   99
+  ],
+  "datasets_per_cell": 50,
+  "n_list": [
+   100,
+   300,
+   1000
+  ],
+  "snr_list": [
+   2,
+   8,
+   32
+  ],
+  "bootstrap_B": 2000,
+  "ci_level": 0.95,
+  "ci_type": "percentile",
+  "probe_n_boot": 100,
+  "cv_folds": 10,
+  "cv_repeats": 2,
+  "r4_B": 200,
+  "r4_max_drop": 10,
+  "rae_tol": 0.02,
+  "streams": {
+   "data": "(key), seed 35711",
+   "probe_and_cv": "(key,999)",
+   "r4_bootstrap": "(key,71)"
+  },
+  "excluded_seeds": [
+   2026,
+   4242,
+   5772,
+   7919,
+   8675,
+   11235,
+   14142,
+   16180,
+   17320,
+   19937,
+   24601,
+   24602,
+   27182,
+   30103,
+   30104,
+   31415,
+   90210,
+   424243,
+   424601,
+   430103,
+   515151
+  ]
+ },
+ "engineering_seeds": [
+  35712,
+  435711
+ ],
+ "code_sha256": {
+  "lib_a27.py": "44ea815c3738b30a67bc9d3ad64b6e899b6d5fc331c1577935c807e97667e17d",
+  "a27_run.py": "e8ef587bbae03d4778a2b2ab252c1033569f49fdfda1bd654a1a5292eb5dadc8"
+ },
+ "code_review": "one independent code review (no must-fix; should-fix items 1-6 and the minor items applied: R3 follows its own SE sentence (SE below 1e-7 x SD(y) means retained), parsimony by the (k, rank) pair, seed and key checks, counts of non-finite rae, R4c reported apart from H2_holds)",
+ "smoke": "seed 35712, 600 datasets (6 truths x n 100,300 x SNR 8 x 50), 0 errors, 0.7 s per dataset; engineering only, no reading used",
+ "equivalence_check": "R0 from the stored fold-loss matrix reproduces selected name, diff, se and true difference T of 30 stored A1.4 datasets (seed 17320); p_adj is a deterministic function of the stored diff and se so is not stored separately in A1.4"
+}

@@ -1,0 +1,50 @@
+{
+ "frozen_at_utc": "2026-11-28T14:58:23Z",
+ "spec_sha256_v1": "ea3a4d6693a979efa2f895fe7e2c2908190dcfee1903037cc2a0180de17b7977",
+ "amendments": [
+  {
+   "at_utc": "2026-11-28T15:06:20Z",
+   "type": "clarification",
+   "made_before_any_code_run": true,
+   "what": "A1.3.5: cells without an accepted candidate in a bootstrap replicate are left out of Q1_macro for that replicate, K_b recorded per replicate; A1.3.8: run procedure added. Design unchanged."
+  }
+ ],
+ "spec_sha256": "7daa3780045825e24ff13a50b75db4aa61cdbadcb6791bf3cf05c753a91dcf30",
+ "config": {
+  "seed": 14142,
+  "bootstrap_seed_sequence": [
+   14142,
+   99
+  ],
+  "replicates_per_cell": 20,
+  "n_list": [
+   100,
+   300,
+   1000
+  ],
+  "snr_list": [
+   2,
+   8,
+   32
+  ],
+  "bootstrap_B": 2000,
+  "ci_level": 0.95,
+  "ci_type": "percentile",
+  "probe_n_boot": 100,
+  "delta_rel": 0.05,
+  "alpha": 0.05,
+  "q2_tolerance": 0.02,
+  "excluded_seeds": [
+   2026,
+   11235,
+   7919,
+   5772,
+   27182,
+   16180,
+   8675,
+   90210,
+   31415
+  ]
+ },
+ "note": "Frozen before any A1.3 code is written or run; no change after results are seen. spec_sha256 covers the specification text of section A1.3 in the notebook (version after clarification 1); spec_sha256_v1 is the first version."
+}

@@ -1,0 +1,29 @@
+<section id="m-baselines">
+<p class="eyebrow">Methodology · 7 of 7</p>
+<h2>Baselines and research integrity</h2>
+<div class="row" style="gap:40px">
+<div class="col" style="flex:1.05">
+<p class="lab">Baselines</p>
+<table style="font-size:26px">
+<tr><th style="width:30%;text-align:left">Method</th><th style="width:70%;text-align:left">Implementation</th></tr>
+<tr><td>GAM</td><td>pygam LinearGAM</td></tr>
+<tr><td>MARS-like</td><td>Custom hinge-basis implementation</td></tr>
+<tr><td>FSP-like</td><td>Custom fractional-polynomial closed test</td></tr>
+<tr><td>P-spline</td><td>Flexible reference</td></tr>
+</table>
+<p class="banner o" style="font-weight:400;font-size:26px">The MARS-like and FSP-like baselines are custom, not verified equivalents of the reference implementations.</p>
+</div>
+<div class="col">
+<p class="lab">Research integrity</p>
+<ul class="bul sm">
+<li>Hypotheses and success criteria set before each run.</li>
+<li>Failed criteria reported as failures.</li>
+<li>Fresh seeds for confirmation.</li>
+<li>No retuning after seeing results.</li>
+<li>Reserved seed 7919 never used.</li>
+</ul>
+<p class="note">Main seeds: 2026 development · 11235 A0 confirmation · 5772 comparison · 14142 calibration · 35711 simpler rules (A2.7) · 40121 aligned margin (A1.7).</p>
+</div>
+</div>
+<aside>The baseline limitation matters: results against MARS-like and FSP-like say nothing about the published MARS or mfp implementations until those are checked in R.</aside>
+</section>

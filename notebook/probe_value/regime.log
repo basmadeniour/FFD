@@ -1,0 +1,321 @@
+saved s1_00
+saved s1_01
+saved s1_02
+saved s1_03
+saved s1_04
+saved s1_05
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 8 leaked semlock objects to clean up at shutdown: {'/loky-142-oh2why26': 1, '/loky-142-fc7a2gs2': 1, '/loky-142-c_5t_gzo': 1, '/loky-142-ouz8ayej': 1, '/loky-142-0zdysk39': 1, '/loky-142-ta2kl5f_': 1, '/loky-142-_g2shtgb': 1, '/loky-142-cp7ev46n': 1}
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 6 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_142_12eef102ae4f447498c03fdee465964a_0a9fc5c32b534c8e8984fb5cb00e693a': 1, '/dev/shm/joblib_memmapping_folder_142_2a04fb8a54f24df69fd234417c910b8f_f084bc0d1dbc496c9835d32a3a1055b9': 1, '/dev/shm/joblib_memmapping_folder_142_0c64e7c1e8c14e42907bdca86ff06a73_b2f188c5b9614cc98c48529934284c1c': 1, '/dev/shm/joblib_memmapping_folder_142_d78c68b6f3c14b309e69893c2b0b75b6_69509493baaa4636b3d2644df61a51fb': 1, '/dev/shm/joblib_memmapping_folder_142_334d9aafb96844c5a31e057490eaf2cb_d727440b45eb445cbc2168e49c342959': 1, '/dev/shm/joblib_memmapping_folder_142_12eef102ae4f447498c03fdee465964a_840ccefd7c694e538b0cc72832e87823': 1}
+  warnings.warn(
+saved s1_06
+saved s1_07
+saved s1_08
+saved s1_09
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 8 leaked semlock objects to clean up at shutdown: {'/loky-1006-0mqcwtgd': 1, '/loky-1006-j6kjzt_p': 1, '/loky-1006-j6j5pek1': 1, '/loky-1006-re_5ix38': 1, '/loky-1006-vwn456sn': 1, '/loky-1006-1xvi10iz': 1, '/loky-1006-7dmdplgr': 1, '/loky-1006-_3trdu6a': 1}
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 6 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_1006_54efbce872b54e22ad44edf1c0531e38_90f29ea136184aba85946111013c7f76': 1, '/dev/shm/joblib_memmapping_folder_1006_c3eb6438a1bd4885b3ef5f7cdfc665b1_f8ddd7855c2e4afda07decc1a172d794': 1, '/dev/shm/joblib_memmapping_folder_1006_530427f20a134e158d24059708afd6c6_13634363ab454c92af1852cf06430b38': 1, '/dev/shm/joblib_memmapping_folder_1006_f9f6856a272c4944941374aad35e67bd_c9f9cc91f87e41ac85141634bab66469': 1, '/dev/shm/joblib_memmapping_folder_1006_1807e834c5e54059be38c5fbe41c6ba6_0c8107a4a6e94cd4917a3b831c3bf1e5': 1, '/dev/shm/joblib_memmapping_folder_1006_54efbce872b54e22ad44edf1c0531e38_be56bbbee7e049158afa7e9b3854513a': 1}
+  warnings.warn(
+saved s1_10
+saved s1_11
+saved s1_12
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 8 leaked semlock objects to clean up at shutdown: {'/loky-1891-01po3ec0': 1, '/loky-1891-o0f6g059': 1, '/loky-1891-q_05owd2': 1, '/loky-1891-ljqpjzrn': 1, '/loky-1891-q8gmz123': 1, '/loky-1891-8t1m3vrd': 1, '/loky-1891-tnr8oyzh': 1, '/loky-1891-7hffc32s': 1}
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 5 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_1891_1b27c54121b94469a420e31e56f57f3a_f2d74b2a45454636980a614c5ce9ac02': 1, '/dev/shm/joblib_memmapping_folder_1891_b112d04036f44ea7a5921959718dc741_ffe39da45dd441158d160a99274d59c6': 1, '/dev/shm/joblib_memmapping_folder_1891_99b38d91e9a24cb8820f83f28a77f457_9e7227a82cf943f59fd48a173add83b0': 1, '/dev/shm/joblib_memmapping_folder_1891_c152225a11564541bf8f103da6887233_cd9695b309fb4074ae491c4ee9772d4d': 1, '/dev/shm/joblib_memmapping_folder_1891_1b27c54121b94469a420e31e56f57f3a_328e198f34414e8b837664ce35250cc6': 1}
+  warnings.warn(
+saved s1_13
+saved s1_14
+saved s1_15
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 8 leaked semlock objects to clean up at shutdown: {'/loky-2675-azuyh8o0': 1, '/loky-2675-il14iltl': 1, '/loky-2675-gh3och4p': 1, '/loky-2675-eik7de_q': 1, '/loky-2675-u_09cgi1': 1, '/loky-2675-30mrtl1p': 1, '/loky-2675-vecqe6cq': 1, '/loky-2675-ysbqmuu8': 1}
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 5 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_2675_81db317f415441b5bbf51b7f0f61069d_bac305163680449b982248b3fad6d05b': 1, '/dev/shm/joblib_memmapping_folder_2675_97c08c39c3b4481cafa9d43d24010f99_3877399e89c544c8909cebe04792e770': 1, '/dev/shm/joblib_memmapping_folder_2675_5867da1bc7584533b06a5f64b81f9a7e_c3891b194a1c4f0591eba02777d297fe': 1, '/dev/shm/joblib_memmapping_folder_2675_878b7640e03e4312932aa7b77c70fc3c_31dd5f49876347c2b7a1cd2813b674c3': 1, '/dev/shm/joblib_memmapping_folder_2675_81db317f415441b5bbf51b7f0f61069d_cb847d902917420dbf2b1e0de4eae9ca': 1}
+  warnings.warn(
+saved s1_16
+saved s1_17
+saved s1_18
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 8 leaked semlock objects to clean up at shutdown: {'/loky-3440-qumnps7q': 1, '/loky-3440-zfkjco49': 1, '/loky-3440-b7esqtr3': 1, '/loky-3440-htc_xfeo': 1, '/loky-3440-552_pbk5': 1, '/loky-3440-zj2xh2hj': 1, '/loky-3440-iig2ozi3': 1, '/loky-3440-wtfra2t7': 1}
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 5 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_3440_693d6654e95a438889a140a389b9a802_41c34a4d8b9e433bbb556051f70724ac': 1, '/dev/shm/joblib_memmapping_folder_3440_0486830061be45d79c7074c3c958ab13_7c6f6b64bc8e447fbdce441312d13548': 1, '/dev/shm/joblib_memmapping_folder_3440_ddd699abee084d8eb50cc823a945ed8f_217b77e501d74622bcc65f6acf9e2cde': 1, '/dev/shm/joblib_memmapping_folder_3440_7f65ce52a12d4e54ab1ef5f5313a3dcc_ce573aaa0a7e460ba08d91c65c8f4bc0': 1, '/dev/shm/joblib_memmapping_folder_3440_693d6654e95a438889a140a389b9a802_a6a2b033e4d74daeaf45db734a13a9a8': 1}
+  warnings.warn(
+saved s1_19
+saved s1_20
+saved s1_21
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 8 leaked semlock objects to clean up at shutdown: {'/loky-4219-r1sikd1a': 1, '/loky-4219-k153smne': 1, '/loky-4219-a11xtjna': 1, '/loky-4219-52d4kusq': 1, '/loky-4219-xof_24g2': 1, '/loky-4219-e81k3tgo': 1, '/loky-4219-_4gh63ry': 1, '/loky-4219-hzi0f2v1': 1}
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 5 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_4219_e070a07dd77442d98256dafb7b4daefe_a02a44c863454ed5bf9526263f4b783a': 1, '/dev/shm/joblib_memmapping_folder_4219_29ac81fbe41040ceb8343b1b0dc84e3b_bb839a6ac91149f1a9bef487aa740691': 1, '/dev/shm/joblib_memmapping_folder_4219_82c68f9503be4c4d9b508ca75511bce8_8c2365f721574d69a9d2946da0e76831': 1, '/dev/shm/joblib_memmapping_folder_4219_f5594bdc926b49738317c4b5df310718_6dac2229b9904d23877602d4ffa188f3': 1, '/dev/shm/joblib_memmapping_folder_4219_e070a07dd77442d98256dafb7b4daefe_4705ce10a0324f4fa359244b73a5e5ce': 1}
+  warnings.warn(
+saved s1_22
+saved s1_23
+saved s1_24
+saved s1_25
+stage1 4680 565 s
+undecided after stage1: 214
+saved s2_01_100_80
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 8 leaked semlock objects to clean up at shutdown: {'/loky-5010-jso5hy75': 1, '/loky-5010-ndy5au0s': 1, '/loky-5010-6w0gj11c': 1, '/loky-5010-tz0clird': 1, '/loky-5010-yq4y6we5': 1, '/loky-5010-aw4aceg9': 1, '/loky-5010-yb7ahv35': 1, '/loky-5010-3fe03k2v': 1}
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 7 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_5010_7a963ed29441491f83bbbd8800083998_5a9f282c3e254d5b891581ca96eb316e': 1, '/dev/shm/joblib_memmapping_folder_5010_aaf0fbedeb124f5a875d38dce0241207_677ecb06d05842b2aace7b45163d9772': 1, '/dev/shm/joblib_memmapping_folder_5010_c893019536644d08ad5faa10c029f828_5db76732cb9c4e2e89c8bd61eea3ae26': 1, '/dev/shm/joblib_memmapping_folder_5010_b52f000c3b344788a7e67aef98319423_d1ce99e07a9144dfbdb9983e83bea7e0': 1, '/dev/shm/joblib_memmapping_folder_5010_305d38d613ae4e54a06d144697a9237a_31c58a7f9b5c482b8365e1ce721b1d99': 1, '/dev/shm/joblib_memmapping_folder_5010_a4e4ecfbc3b944b89543a3bd3e00abed_3f3cc5ddfbff46e5af28b4e229708290': 1, '/dev/shm/joblib_memmapping_folder_5010_7a963ed29441491f83bbbd8800083998_1298ffaedbad4d69854a8e53e17f4eb3': 1}
+  warnings.warn(
+stage1 4680 0 s
+undecided after stage1: 214
+saved s2_01_100_320
+saved s2_01_300_20
+saved s2_01_300_80
+saved s2_01_300_320
+saved s2_01_1000_20
+saved s2_01_1000_80
+saved s2_01_1000_320
+saved s2_02_100_20
+saved s2_02_100_80
+saved s2_02_100_320
+saved s2_02_300_20
+saved s2_02_300_80
+saved s2_02_300_320
+saved s2_02_1000_20
+saved s2_02_1000_80
+saved s2_02_1000_320
+saved s2_03_100_80
+saved s2_03_100_320
+saved s2_03_300_20
+saved s2_03_300_80
+saved s2_03_300_320
+saved s2_03_1000_20
+saved s2_03_1000_80
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 8 leaked semlock objects to clean up at shutdown: {'/loky-5850-_u7uxwxn': 1, '/loky-5850-nyuznx0l': 1, '/loky-5850-wp9km_17': 1, '/loky-5850-dthv2qj8': 1, '/loky-5850-7iwkai7o': 1, '/loky-5850-5kxw7gzj': 1, '/loky-5850-_hm7qtvj': 1, '/loky-5850-blehkuqp': 1}
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 25 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_5850_06c909d788c44ab8bc05090244f82816_3cf75ff17c7f46dcaeeafc8e16f7877e': 1, '/dev/shm/joblib_memmapping_folder_5850_66524e40261941a68aba46b27c627e1a_5ec0f358f1aa40799d122222074d4c88': 1, '/dev/shm/joblib_memmapping_folder_5850_ac5acd59b61e4a4eaa276e2a63e345ca_7b1f14609c0b4850ad18eb1f1513113b': 1, '/dev/shm/joblib_memmapping_folder_5850_0b4a99b90f3547b29e0aa1a2e9e6674e_dadca6b986cf487388c0f483a64b9838': 1, '/dev/shm/joblib_memmapping_folder_5850_0b80fbd44ffb4bdb96d99195d4356ba2_1ba179f883ac4f5e92df2ed9c873ad2a': 1, '/dev/shm/joblib_memmapping_folder_5850_d771bdf5ae8a4e90b0c4f3e979da45a7_3848c042ad5040d398421604fe58b7a3': 1, '/dev/shm/joblib_memmapping_folder_5850_7550e35422734d29b64c2a69b6c7a8ce_08c11b7e46464533a4edb905ad294a01': 1, '/dev/shm/joblib_memmapping_folder_5850_a69d99d76cc74f199d4674cdbfa3c34c_cea9b9d0b6a64bae804424768bf581d2': 1, '/dev/shm/joblib_memmapping_folder_5850_b3c97b5f97d943cdb0f9f13d5c90dbc2_606e8fdae76b47348601eec0f1c6569f': 1, '/dev/shm/joblib_memmapping_folder_5850_918e6b1b6de9476580ca0c308c483f4a_857118fa019640a0aad1a55b2b033f58': 1, '/dev/shm/joblib_memmapping_folder_5850_0759273632ee49eca01aaaad02e2aa7d_dc1957fbc1e1413f846101cb7bb0232a': 1, '/dev/shm/joblib_memmapping_folder_5850_157ccca7f8e54e58a527a4c2aaf46b4d_9f4485bb84a748758e66634d1887416e': 1, '/dev/shm/joblib_memmapping_folder_5850_f1898942772040dbaedbd75ce70933fc_ef2aeb94f8794534a0c75fe396fdaf89': 1, '/dev/shm/joblib_memmapping_folder_5850_fc7e5d53f7be4b3fb2d65bf9f5293e50_ea24edd2d40d47a6920d21f5f0871193': 1, '/dev/shm/joblib_memmapping_folder_5850_a2137d5ab58c4aec96a28d96e8c7b278_4703b05efae241d69ba317db172b6ffe': 1, '/dev/shm/joblib_memmapping_folder_5850_a36c8eb5669d48d4a9bdc9d0ca849376_6ed27a584ddf406a8d375ff7896d545b': 1, '/dev/shm/joblib_memmapping_folder_5850_6fc5c84114254f91af27eb7ec66a8dd6_ab1b7464833a40268f80e2c754423f38': 1, '/dev/shm/joblib_memmapping_folder_5850_6fdb6902439a4ca6a84efa69c5b78392_6590ac8541e04c87bd008afcb68f013a': 1, '/dev/shm/joblib_memmapping_folder_5850_6121ff34ce0e4f0cacd247c60a3f307c_da726d13c2a047b283ca782b0562f749': 1, '/dev/shm/joblib_memmapping_folder_5850_cdff53a1c75640d08dedaf6decb4a3aa_36b0f5ba3cb84c0980ab5681d31ac15a': 1, '/dev/shm/joblib_memmapping_folder_5850_9fbc8f8455b0405f9cd706627df41191_f957a0dcda824ef79bb9138b6abfd03b': 1, '/dev/shm/joblib_memmapping_folder_5850_629f8bd32a9146c8ae030065fd16f512_2d10cfd5f26d42809d40d9da43c6a4ba': 1, '/dev/shm/joblib_memmapping_folder_5850_0749c9a8cd2144eba28b53534518ca94_0517c8f1a06a451eabf2027646f1fda8': 1, '/dev/shm/joblib_memmapping_folder_5850_00efaa6407c844789603f93f3b5440f1_6e77b26ba8f8497695f97f02c28382ee': 1, '/dev/shm/joblib_memmapping_folder_5850_06c909d788c44ab8bc05090244f82816_5e9ea46eb6d04725a31fe868ddb63685': 1}
+  warnings.warn(
+stage1 4680 0 s
+undecided after stage1: 214
+saved s2_03_1000_320
+saved s2_04_100_20
+saved s2_04_100_80
+saved s2_04_100_320
+saved s2_04_300_20
+saved s2_04_300_80
+saved s2_04_300_320
+saved s2_04_1000_20
+saved s2_04_1000_80
+saved s2_04_1000_320
+saved s2_05_100_80
+saved s2_05_100_320
+saved s2_05_300_20
+saved s2_05_300_80
+saved s2_05_300_320
+saved s2_05_1000_20
+saved s2_05_1000_80
+saved s2_05_1000_320
+saved s2_06_100_80
+saved s2_06_100_320
+saved s2_06_300_20
+saved s2_06_300_80
+saved s2_06_300_320
+saved s2_06_1000_20
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 8 leaked semlock objects to clean up at shutdown: {'/loky-6627-cg0tz8zj': 1, '/loky-6627-gv54mkv3': 1, '/loky-6627-fqwdy1j1': 1, '/loky-6627-bno3e5bw': 1, '/loky-6627-eqz3nmwt': 1, '/loky-6627-5i03oxqw': 1, '/loky-6627-b914xjmk': 1, '/loky-6627-ak3ticzh': 1}
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 26 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_6627_e2d3d087f9fd4c00a84783a2c10e930f_6ad34ec1fe0345d5ad62b0c2dda861f8': 1, '/dev/shm/joblib_memmapping_folder_6627_b1cff869c18947f5803315472b2a24a3_16202992cde6421580fe20c61b4a9f43': 1, '/dev/shm/joblib_memmapping_folder_6627_1b451be799214b58acef2e45874d61cd_685b1761c4694796ac3050859ba12a6c': 1, '/dev/shm/joblib_memmapping_folder_6627_928fc29b271241b1a8ccb86abe3d65c0_13aa18d586714233a3dee93024df64fe': 1, '/dev/shm/joblib_memmapping_folder_6627_681d6e593a4a4c6fa246bf29b1c9c3d8_987a5f6fcd2b41c1b5c5a7155f20e4d6': 1, '/dev/shm/joblib_memmapping_folder_6627_3750829bcbd54f729ba62d294ce2ce7d_735d26ca3be24cfb81e677195c15b2f2': 1, '/dev/shm/joblib_memmapping_folder_6627_24db5dce19884d438fd3e1243f6f20ca_70d1c2ed8f3749ed9f4a4533d6b35d82': 1, '/dev/shm/joblib_memmapping_folder_6627_7b4b7c51c2a94949841d7a6bb8dce626_2e56a09a21b64dcbb33f9a71b03ba503': 1, '/dev/shm/joblib_memmapping_folder_6627_2fd92b543f2d4d45a0412891327847d3_a3dc0d093955471daba99c3e35981b56': 1, '/dev/shm/joblib_memmapping_folder_6627_eb97b5d5c4a94d3f9011a79753fc0921_8c42e2bebeda4e3ca0fec10de7aa9d8d': 1, '/dev/shm/joblib_memmapping_folder_6627_57e5c815b5cd40e2aa75d0967eb05a67_e05b2ac2eaaf436e94d8e81cbc91925b': 1, '/dev/shm/joblib_memmapping_folder_6627_b2bf77129a8e48fe873b26914e055c9c_f4cc4ff0dd3f4e26a410ad722020f258': 1, '/dev/shm/joblib_memmapping_folder_6627_49e60b4562d2444299f2f5679347d5d6_c45fecb015534b3f84a9b0fab30aca8d': 1, '/dev/shm/joblib_memmapping_folder_6627_286743cf6fa94388b0f90933e1529d9a_0ffef406e7894fa9b3f86e92dbaacc1d': 1, '/dev/shm/joblib_memmapping_folder_6627_e1fdd7106ba04d46839a96662db0d210_8c1023787b0844e9bb8e73fde6d56431': 1, '/dev/shm/joblib_memmapping_folder_6627_aabbe7a25da945b194ddecaddf59c711_3d23630dbb124883853a570494f8ef6a': 1, '/dev/shm/joblib_memmapping_folder_6627_37fb9a34891642b6b9641abb13541c1d_263521c36c5c498d8010dc9913744b0f': 1, '/dev/shm/joblib_memmapping_folder_6627_92a1aab6ab7248bd8e5c091270348350_4a51da292a434364baa87999db525fff': 1, '/dev/shm/joblib_memmapping_folder_6627_3d744f8d1d644bef8f336f8b9a89dde2_fa4b8deb173a476ba85bf7010221317a': 1, '/dev/shm/joblib_memmapping_folder_6627_09b614250cd244699db45cacdf20e555_58bbcdcf583748969a40764098c28a19': 1, '/dev/shm/joblib_memmapping_folder_6627_392d4e436c99400e91e2e063e6e45928_5fda54829f4b4ee4a872be4b668ce5f6': 1, '/dev/shm/joblib_memmapping_folder_6627_cd46342f06204b45989f6ee95a3a3156_b3c85f18225944658eec0febca100412': 1, '/dev/shm/joblib_memmapping_folder_6627_5ac74b737915481db528efc979f0c1e2_de83c30156c34e4fb79bacf5f7a2b3d0': 1, '/dev/shm/joblib_memmapping_folder_6627_3be901140a684b40bf3b2b453035968c_60f6253f43d648a08dcd323474bc60fb': 1, '/dev/shm/joblib_memmapping_folder_6627_2ae0719a456a47e6ba591792b48df163_e57ec5d5d9c3477a8e2032b2832fb25d': 1, '/dev/shm/joblib_memmapping_folder_6627_e2d3d087f9fd4c00a84783a2c10e930f_0d086316755d4cbfa6c206bb7d659f56': 1}
+  warnings.warn(
+stage1 4680 0 s
+undecided after stage1: 214
+saved s2_06_1000_80
+saved s2_06_1000_320
+saved s2_07_100_20
+saved s2_07_100_80
+saved s2_07_100_320
+saved s2_07_300_20
+saved s2_07_300_80
+saved s2_07_300_320
+saved s2_07_1000_20
+saved s2_07_1000_80
+saved s2_07_1000_320
+saved s2_08_100_20
+saved s2_08_100_80
+saved s2_08_100_320
+saved s2_08_300_20
+saved s2_08_300_80
+saved s2_08_300_320
+saved s2_08_1000_20
+saved s2_08_1000_80
+saved s2_08_1000_320
+saved s2_09_100_20
+saved s2_09_100_80
+saved s2_09_100_320
+saved s2_09_300_20
+saved s2_09_300_80
+saved s2_09_300_320
+saved s2_09_1000_20
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 8 leaked semlock objects to clean up at shutdown: {'/loky-7421-mqfz8apj': 1, '/loky-7421-6npxrp1w': 1, '/loky-7421-ew69ojbj': 1, '/loky-7421-pt1wed5p': 1, '/loky-7421-yauaretg': 1, '/loky-7421-rff7ziyy': 1, '/loky-7421-9f7g8dp5': 1, '/loky-7421-29gs_hcn': 1}
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 29 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_7421_134b493f5f4b4395b6897eaffb1c13b4_d6ea944cea5a40c08f727a10b87c99a8': 1, '/dev/shm/joblib_memmapping_folder_7421_82d140d82e3b4e6ca9c492beb5aa0e24_bd1cd3cedfe947eea33482bd13196e36': 1, '/dev/shm/joblib_memmapping_folder_7421_3eb0cf41bc444ee3bc119b07c2fe859f_90c16e43a3dc47978232e116f326f01f': 1, '/dev/shm/joblib_memmapping_folder_7421_b084dfd9628d4d1084cd666740b062df_05a9ada67c1946fb9bb40b91d4e4d74f': 1, '/dev/shm/joblib_memmapping_folder_7421_70a959c08e18425880d56f59b0470a43_63305792ddea4d70b6cc78c7463a5e34': 1, '/dev/shm/joblib_memmapping_folder_7421_f661523a2d6d44d185ff8a54a574e688_4c57fb8311a342fe9ec3d21c0a6ce3b3': 1, '/dev/shm/joblib_memmapping_folder_7421_1033df4e92574b54b2c1f9c17b397de3_86404a9fd8ee4e0b91142465228957a7': 1, '/dev/shm/joblib_memmapping_folder_7421_49533503f6f8449eb92a37ec204eb926_c621c50248b14288b982eecdef122137': 1, '/dev/shm/joblib_memmapping_folder_7421_a7f4fa9bb0b64742a33a80fd110f06af_f207e59cab8447a2a727477607a5ff13': 1, '/dev/shm/joblib_memmapping_folder_7421_29dd3e323c4446b29834f12dd15472a3_55c26ef47259480e84eea8e5946be293': 1, '/dev/shm/joblib_memmapping_folder_7421_e5408d4e57ee4a1eb9793a68df252b3c_e6c803b8f9214122b10f177b753c20a4': 1, '/dev/shm/joblib_memmapping_folder_7421_4901fd436dba470d997a6fcdfc4ef93e_5f41f9d28225467793a18b4db20de559': 1, '/dev/shm/joblib_memmapping_folder_7421_2770e4a1433247e6b8fc1ba038601d46_0a66f38af2a74243b8ec06145819b92c': 1, '/dev/shm/joblib_memmapping_folder_7421_95dd13a9bfac4b7abe0e7a7d4d8b4fb0_5a9c3943aee745eb9287456a14d76d22': 1, '/dev/shm/joblib_memmapping_folder_7421_560ef9e056c94ae59b02cff9aa758143_2a9b40af0bb94ab8b8a5fb6bd15f0207': 1, '/dev/shm/joblib_memmapping_folder_7421_73ced35ff74d400fb621c2aac752312d_3acba24043364880ad7c579b1b7cda13': 1, '/dev/shm/joblib_memmapping_folder_7421_1787ad855dff4c02ac8f268072601f4d_1b93763aa35c46af9f5c217190857278': 1, '/dev/shm/joblib_memmapping_folder_7421_e3855cefe181436cad8ddd54b8545037_8396dea472f24fffaa99f094025d99b8': 1, '/dev/shm/joblib_memmapping_folder_7421_faa312f11324447b82489d8710241ac6_50b69345ac4c484f8bb83a77658c7f5b': 1, '/dev/shm/joblib_memmapping_folder_7421_0649dbdf10cb47df9ef5b2178723ffa6_24f0e4dcd325485bae24c5554b3085f1': 1, '/dev/shm/joblib_memmapping_folder_7421_e7c9c9f1c20b4eecbc16556d014bd373_8739074955a242cea6260e46d7c91be4': 1, '/dev/shm/joblib_memmapping_folder_7421_dca1347ea02d4b5eb63081fe5ffc5ee7_d43086e43a614439a8976419ea16ae74': 1, '/dev/shm/joblib_memmapping_folder_7421_1589ad8046684c2aa68ac0999ed6991c_590004a257c047d9921fed7d09ebdf98': 1, '/dev/shm/joblib_memmapping_folder_7421_4d671159e7334a12b07296866cebb710_428b2e38fc8d4f0e8d0b64818447adbd': 1, '/dev/shm/joblib_memmapping_folder_7421_753bdfbd38454f0f8e11f52c6817e9dc_5a1e58139df04eeca615a05e181dd29c': 1, '/dev/shm/joblib_memmapping_folder_7421_145b3eb5b055418a8fd6d4f8c8e2e068_613ea32c8c124c0a90dbe38048955b4f': 1, '/dev/shm/joblib_memmapping_folder_7421_ed6073145ecd4b0290635477af02f484_3ad3794bd0f346d9bf6e9d944d9cacc0': 1, '/dev/shm/joblib_memmapping_folder_7421_10722c529c604b2088f0d139b465437c_ab5cbee3e2fd43bcb7e4aa75af9c48dc': 1, '/dev/shm/joblib_memmapping_folder_7421_134b493f5f4b4395b6897eaffb1c13b4_0db5e663fb16487fbe2b54864b4b53d9': 1}
+  warnings.warn(
+stage1 4680 0 s
+undecided after stage1: 214
+saved s2_09_1000_80
+saved s2_09_1000_320
+saved s2_10_100_80
+saved s2_10_100_320
+saved s2_10_300_20
+saved s2_10_300_80
+saved s2_10_300_320
+saved s2_10_1000_20
+saved s2_10_1000_80
+saved s2_10_1000_320
+saved s2_11_100_80
+saved s2_11_100_320
+saved s2_11_300_20
+saved s2_11_300_80
+saved s2_11_300_320
+saved s2_11_1000_20
+saved s2_11_1000_80
+saved s2_11_1000_320
+saved s2_12_100_20
+saved s2_12_100_80
+saved s2_12_100_320
+saved s2_12_300_20
+saved s2_12_300_80
+saved s2_12_300_320
+saved s2_12_1000_20
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 8 leaked semlock objects to clean up at shutdown: {'/loky-8321-l1h7h815': 1, '/loky-8321-5w635bvt': 1, '/loky-8321-kxvloi_9': 1, '/loky-8321-6ny4swne': 1, '/loky-8321-g6exuw33': 1, '/loky-8321-2i3qaash': 1, '/loky-8321-52hqhe3s': 1, '/loky-8321-wdcey8pc': 1}
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 27 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_8321_cd722fc7d58f456385c4cea08fc3b82e_c3a9b6ba57024978abcc6c95b420a658': 1, '/dev/shm/joblib_memmapping_folder_8321_afeb18b8820e44a8af582d56cde714a7_812c935db7d64862a10c431c537ff5de': 1, '/dev/shm/joblib_memmapping_folder_8321_318621146f854b8ab6834295c3074af4_4b0b948efdc342de8a8bde0effbb8d65': 1, '/dev/shm/joblib_memmapping_folder_8321_49a471c964074bd1a7e910525d41c754_603515aabde341dc86686681ba8b92ba': 1, '/dev/shm/joblib_memmapping_folder_8321_ef636c1f80d042ce849c9b8c2f133f49_aa244e9fdc2047a5ace69ccdf33065fd': 1, '/dev/shm/joblib_memmapping_folder_8321_002ddf5e899b4ffb90b55552974b5efb_ab9bae3e330c4378b6519de3041057fc': 1, '/dev/shm/joblib_memmapping_folder_8321_fca53d270af24f69b62c4c9b2b9825f7_81c8a2c715654424b63f23ac4a8c64e5': 1, '/dev/shm/joblib_memmapping_folder_8321_f1cafd8cdefe4149816b3ef4385b7a8f_e0042d04f42b48a693b1a8393ca472ce': 1, '/dev/shm/joblib_memmapping_folder_8321_1d9b839ea67640b19154a87ee6eda4e4_fa315dcc260a4a70a77f4e403eff1ef2': 1, '/dev/shm/joblib_memmapping_folder_8321_52e767039d7d4c95988c62e0c53a3257_bf7ab7b96d9142e2bd458f7c48f5e054': 1, '/dev/shm/joblib_memmapping_folder_8321_7b895a69758744e7b8655d2f52e6070d_003a958a7def4fbb9d7b9152528cfba5': 1, '/dev/shm/joblib_memmapping_folder_8321_470ac140099f4a609c2a539f3bb76fb3_048d7e39111b4b4a94223c5af2e0501c': 1, '/dev/shm/joblib_memmapping_folder_8321_f04b132e3d7b476c9101f43414b8d09c_2bce6d08f969454d8efc1a7c4f658830': 1, '/dev/shm/joblib_memmapping_folder_8321_3f410e3a404c42bcb2bfecfb94d70195_16d1311c3eec451cbc985f9d5d213967': 1, '/dev/shm/joblib_memmapping_folder_8321_0c9ce4825599461e9cb044fb646aa750_a1361e153c45479f817f524d47d5006d': 1, '/dev/shm/joblib_memmapping_folder_8321_4a734ec2f37b4c6b8369db028c7a240d_ea28fa71cd514a009f7071287926296f': 1, '/dev/shm/joblib_memmapping_folder_8321_d7264a2402ea4432866092f3f252465c_f153f365c1014c5db8dafe10500763f5': 1, '/dev/shm/joblib_memmapping_folder_8321_c3528e96ef76413c86637883b6c503c4_685b8dd34bff4c1ba1775b18ce5f8cf6': 1, '/dev/shm/joblib_memmapping_folder_8321_3695ecb1c80345f1a87b5d4b4d149e6e_bda87397bbe34292855160b24832649c': 1, '/dev/shm/joblib_memmapping_folder_8321_4ded8670e720463db22dbfa66411e9c1_5722d20897734d97aa7dcb890f568801': 1, '/dev/shm/joblib_memmapping_folder_8321_2671422add2a42d59b64fae520524149_fb5d0e01ff6948208721fbe033df488f': 1, '/dev/shm/joblib_memmapping_folder_8321_4f1c93799d7445e3909981e93b909a2d_fbce5c45433a468fbf679aaeae10ebd7': 1, '/dev/shm/joblib_memmapping_folder_8321_cf9df90e6a674abd8ff4d2ce6fe931df_7c0825426ef0408b868193ed6599eb1a': 1, '/dev/shm/joblib_memmapping_folder_8321_5684a786f0c646e68aa275767d4c40ce_9eb2432219ce40a087c80a575773fb12': 1, '/dev/shm/joblib_memmapping_folder_8321_62239ffa22a64be0b80788b750c48e3f_ef032f2bd0ab461cb24caf7bd70a00ef': 1, '/dev/shm/joblib_memmapping_folder_8321_ad571de642cc4748916d31e8210e72cd_5a71be0532b445df96c4a01c6757ee83': 1, '/dev/shm/joblib_memmapping_folder_8321_cd722fc7d58f456385c4cea08fc3b82e_58feb06ef57946f58e22eedd567cac32': 1}
+  warnings.warn(
+stage1 4680 0 s
+undecided after stage1: 214
+saved s2_12_1000_80
+saved s2_12_1000_320
+saved s2_13_100_80
+saved s2_13_100_320
+saved s2_13_300_20
+saved s2_13_300_80
+saved s2_13_300_320
+saved s2_13_1000_20
+saved s2_13_1000_80
+saved s2_13_1000_320
+saved s2_14_100_80
+saved s2_14_100_320
+saved s2_14_300_20
+saved s2_14_300_80
+saved s2_14_300_320
+saved s2_14_1000_20
+saved s2_14_1000_80
+saved s2_14_1000_320
+saved s2_15_100_20
+saved s2_15_100_80
+saved s2_15_100_320
+saved s2_15_300_20
+saved s2_15_300_80
+saved s2_15_300_320
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 8 leaked semlock objects to clean up at shutdown: {'/loky-9138-ymrf6j_l': 1, '/loky-9138-6z9idu0b': 1, '/loky-9138-6wqfw2lj': 1, '/loky-9138-41xafif7': 1, '/loky-9138-lj6lrfl2': 1, '/loky-9138-633z1vko': 1, '/loky-9138-pc2bimzg': 1, '/loky-9138-s5nhhe4u': 1}
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 26 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_9138_ef976e8af39649489f9e67c1b73a3e11_3b691b4d320b4eedbf666759a97a2806': 1, '/dev/shm/joblib_memmapping_folder_9138_16be5e21e0c24fc4be35e300b4565982_082ae17fb00943afbdb8e44791eb249d': 1, '/dev/shm/joblib_memmapping_folder_9138_41c01704214a4d7294b12367d5b2692e_4995d4e0918c458abf7acace87424c56': 1, '/dev/shm/joblib_memmapping_folder_9138_0bb390621e094d0fadf2d48bbee55aec_bdabc62320cc43dc8643455766c6ee66': 1, '/dev/shm/joblib_memmapping_folder_9138_a6eadfd6779f46f98637d4b79f43975d_6667714720294726918b9acfa907f4c8': 1, '/dev/shm/joblib_memmapping_folder_9138_fc722e40101449afb330ba557e52e9ee_7f24ecbad6ce4533b01bb4f5be52b25e': 1, '/dev/shm/joblib_memmapping_folder_9138_3a6f6a93eb0e4fe391dff2b45cdbfcf0_568c1e5f009b4e5892bdcb7b7e0a93e3': 1, '/dev/shm/joblib_memmapping_folder_9138_a9015fd2822b40ddb7ae82f4c79f957d_16075fce208f4f67a05867be614bea91': 1, '/dev/shm/joblib_memmapping_folder_9138_8d03b26210274177bca46a7e989d8c82_ddce2f770f2b491d85ffb2ce1ae19277': 1, '/dev/shm/joblib_memmapping_folder_9138_42a6120ad8654814ba2904e344ed76d9_28ab976c530a4e0da73407b05929ec55': 1, '/dev/shm/joblib_memmapping_folder_9138_d24867d4f8f9479d910f3321ed460bfc_d8b55ed748584d23829a727090710455': 1, '/dev/shm/joblib_memmapping_folder_9138_584489ebeec1418db729873d28de9963_0a17ecfaa2b8459cad1a7d895900d04f': 1, '/dev/shm/joblib_memmapping_folder_9138_a48e02ed635a4ceaa25c6a8db3cdaf15_35c4f181a7954613bfda8b56b5684217': 1, '/dev/shm/joblib_memmapping_folder_9138_ae0eb6f0e924493dbe4afeb861679236_658d80a3c1f647768a9abd1b0e8a181f': 1, '/dev/shm/joblib_memmapping_folder_9138_921bfd09f3ad45698d01cfbf2831a993_4c6097bb50444768b89c066a1da626ba': 1, '/dev/shm/joblib_memmapping_folder_9138_4b2c57fafd114b49a2af8f5dfaddd00e_434f514ffe3c452bab3f283fbbca8b5c': 1, '/dev/shm/joblib_memmapping_folder_9138_db04804eeb9f4f61b5e4287b0090a317_3dd2e51fc92042b4b9ef8839f64472f6': 1, '/dev/shm/joblib_memmapping_folder_9138_8a5c309906744cf989db9d696a55d0bb_46169f53167746c5be09e1f5a693dbf1': 1, '/dev/shm/joblib_memmapping_folder_9138_0f0c7577a7814a23a80c5e99b3472384_f80f079cd20046adb2b98d6bbfb9ef3c': 1, '/dev/shm/joblib_memmapping_folder_9138_72224ef9ff5048a59138bbdfcc21333d_c160d7130fcf4d2ab4bd8c0a0cb32fac': 1, '/dev/shm/joblib_memmapping_folder_9138_fb5c399934834ec4b8e44bf20cdc2aa7_4b50cdfaa14644508317eff8f32d463c': 1, '/dev/shm/joblib_memmapping_folder_9138_7dec1186d8fc4bffab0449edc81ed795_79627cb688bc4426a2ff5c9b0383bd10': 1, '/dev/shm/joblib_memmapping_folder_9138_2cc320d99ed94db484d6a5076bdc94b9_5e0890992b264801a09539278253bc7b': 1, '/dev/shm/joblib_memmapping_folder_9138_3f78ca2d1c71471eae7a20866e76892c_9627dca71f474529abac3a8e307bf199': 1, '/dev/shm/joblib_memmapping_folder_9138_f3f9a816f6c143f992b8b6b5e9b77b19_d042d168d2d347bab852761b6a58c58f': 1, '/dev/shm/joblib_memmapping_folder_9138_ef976e8af39649489f9e67c1b73a3e11_923a7ed91a5b44a7a596b10bb31c2b41': 1}
+  warnings.warn(
+stage1 4680 0 s
+undecided after stage1: 214
+saved s2_15_1000_20
+saved s2_15_1000_80
+saved s2_15_1000_320
+saved s2_16_100_20
+saved s2_16_100_80
+saved s2_16_100_320
+saved s2_16_300_20
+saved s2_16_300_80
+saved s2_16_300_320
+saved s2_16_1000_20
+saved s2_16_1000_80
+saved s2_16_1000_320
+saved s2_17_100_20
+saved s2_17_100_80
+saved s2_17_100_320
+saved s2_17_300_20
+saved s2_17_300_80
+saved s2_17_300_320
+saved s2_17_1000_20
+saved s2_17_1000_80
+saved s2_17_1000_320
+saved s2_18_100_20
+saved s2_18_100_80
+saved s2_18_100_320
+saved s2_18_300_20
+saved s2_18_300_80
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 8 leaked semlock objects to clean up at shutdown: {'/loky-9942-o13wzfh8': 1, '/loky-9942-icubow5a': 1, '/loky-9942-1jj2v3r_': 1, '/loky-9942-jzm8lx5n': 1, '/loky-9942-hzhhvgz5': 1, '/loky-9942-rwg_jni8': 1, '/loky-9942-wv1besgb': 1, '/loky-9942-w9k_0613': 1}
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 28 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_9942_ea66a78e7bd04b2c80c187f5d3bb7c32_8a8e4ea81142453ea8f447f529633cd6': 1, '/dev/shm/joblib_memmapping_folder_9942_980c9f05eac64515851f61d1f19857a2_fa766b26fe4540ffa650822467f38357': 1, '/dev/shm/joblib_memmapping_folder_9942_ae47079c613d42d8bc4eeef083a6a240_55653369985f4553a4f2fbb5f0112c21': 1, '/dev/shm/joblib_memmapping_folder_9942_9fda99f800bc477b9c91e85c281b6acf_6c62fe92c6c44446a70ff1c6037d059c': 1, '/dev/shm/joblib_memmapping_folder_9942_203a645982ac469cb1db90ff527433de_1df5252c714348b68707cc5106852938': 1, '/dev/shm/joblib_memmapping_folder_9942_a9e64d9c79744f10ad4dd6de474f1fa0_0d9b41ac82904b21ae026b5413a2ac74': 1, '/dev/shm/joblib_memmapping_folder_9942_5385cb2d588d40b9a8e261ffa175f23a_f0e3af49c08f47438e77f6dee4cbaae3': 1, '/dev/shm/joblib_memmapping_folder_9942_f914eba132484ba2874e6f6343adefe5_8e6b8ca23b3443019fa844868f3e9320': 1, '/dev/shm/joblib_memmapping_folder_9942_379af7a8c17b4c28acbf83c0cae110c4_ffd9d97f02404c029f5015921804a12f': 1, '/dev/shm/joblib_memmapping_folder_9942_20d35a5e727041f191aae8454a431f92_d3338894ed494be6be18901366b0ebcd': 1, '/dev/shm/joblib_memmapping_folder_9942_7812827252b64438a7ab9c50e83b8e5e_c114d2b5ba744db296ed62f9a73f0b77': 1, '/dev/shm/joblib_memmapping_folder_9942_bbbfebe0b41442c8bf6a48fca957ffe3_800ef15a4b2a484a8c9a6bc2ce276b26': 1, '/dev/shm/joblib_memmapping_folder_9942_62a25dbf5b7342f5b13491b30c86a6d6_45fbc9537590417cb42a4725dc43b3fd': 1, '/dev/shm/joblib_memmapping_folder_9942_4907fa681c4c46d7b6c6ff7186416e37_5c259d0cfb504e54bb4e6a276abb76a2': 1, '/dev/shm/joblib_memmapping_folder_9942_5c0fd10705314c20964039ecd095b2b0_11e5d5f66c92485995b026e5a94cd691': 1, '/dev/shm/joblib_memmapping_folder_9942_52ee3a2ba1d643d0812e3a17c75a1125_5a15b63c99c64019a1190be0045e4d10': 1, '/dev/shm/joblib_memmapping_folder_9942_d301e0f0ce7e48378a90b72fa61a902f_fd0110e1e53748f6ab862d56d770f9a3': 1, '/dev/shm/joblib_memmapping_folder_9942_87c23d37060142eaa874f390c95c3923_ed484a3c0920421996b355014ccee547': 1, '/dev/shm/joblib_memmapping_folder_9942_7076baaba0774ae6810b7687f857c71c_52ad4df4c5e74b98a8e6f6f13a1ab25d': 1, '/dev/shm/joblib_memmapping_folder_9942_2e5819dfa1e549c8b22f74d646cec06c_8fe80890eee04d2785a82d511b6fb31d': 1, '/dev/shm/joblib_memmapping_folder_9942_eebddcb8cdbd4ef59a0f9bb2b337cf47_432798e1bdc64c718c5aaef882f55e7e': 1, '/dev/shm/joblib_memmapping_folder_9942_ca2d1869779b4ed791404097cb399b62_e7d333a309db45d3b6d7c05520e73a90': 1, '/dev/shm/joblib_memmapping_folder_9942_73a19ef77730481dbb014079cb84633d_a1a36b1445134b989334249c7dff2e09': 1, '/dev/shm/joblib_memmapping_folder_9942_dced43be99474436b2d6ebccb00c4fd8_909fa5afe16843c98f89da6c810337ed': 1, '/dev/shm/joblib_memmapping_folder_9942_97c3ddc7d7a6430984f4503b7d4bc864_4b8d2ece0c11457c867d0b2433b88c33': 1, '/dev/shm/joblib_memmapping_folder_9942_38389625334f4a2696029394194c9f23_e8f63a20d8564d1db6e62c0693236a5c': 1, '/dev/shm/joblib_memmapping_folder_9942_cbb972959dcd4704afe6779a8b38e9a0_e55f462491ac477e87383e1e5fcc0e3b': 1, '/dev/shm/joblib_memmapping_folder_9942_ea66a78e7bd04b2c80c187f5d3bb7c32_e278925519094801b1aec7cad44cac30': 1}
+  warnings.warn(
+stage1 4680 0 s
+undecided after stage1: 214
+saved s2_18_300_320
+saved s2_18_1000_20
+saved s2_18_1000_80
+saved s2_18_1000_320
+saved s2_19_100_80
+saved s2_19_100_320
+saved s2_19_300_20
+saved s2_19_300_80
+saved s2_19_300_320
+saved s2_19_1000_20
+saved s2_19_1000_80
+saved s2_19_1000_320
+saved s2_20_100_20
+saved s2_20_100_80
+saved s2_20_100_320
+saved s2_20_300_20
+saved s2_20_300_80
+saved s2_20_300_320
+saved s2_20_1000_20
+saved s2_20_1000_80
+saved s2_20_1000_320
+saved s2_21_100_80
+saved s2_21_100_320
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 8 leaked semlock objects to clean up at shutdown: {'/loky-10802-0wcng3ai': 1, '/loky-10802-aatvzht6': 1, '/loky-10802-axw_1a7e': 1, '/loky-10802-okxlpxmm': 1, '/loky-10802-xd21vfy2': 1, '/loky-10802-zyad6k2o': 1, '/loky-10802-2ez87w6x': 1, '/loky-10802-hjqrlaps': 1}
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 25 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_10802_a87c2602b0d040bd8ff8719458a2c1ea_92b51f6e27894c2dbac6597115f86fc2': 1, '/dev/shm/joblib_memmapping_folder_10802_18ec67402a514cf18d5e3f424cd82cb6_2908dc27d85c408dbbc52bf5f4858f91': 1, '/dev/shm/joblib_memmapping_folder_10802_a6f7893ee9184da1bf98a6e738a0c137_5fc09d2ccfb945c98a66c52f12f3b0aa': 1, '/dev/shm/joblib_memmapping_folder_10802_f9672364ded64ca4a30205e0d78e878b_8042da3525964bddae57fd1edae1c03b': 1, '/dev/shm/joblib_memmapping_folder_10802_437105740ad84986a04e59707649b616_cf6a18ee23e1402499931790194940fd': 1, '/dev/shm/joblib_memmapping_folder_10802_3511ec5c4d2b4bdb8b9045656523570e_38187fab985f481cb90c5f7ce205a105': 1, '/dev/shm/joblib_memmapping_folder_10802_034caa0d514742e284f687cee3c6f406_216e8c82c00c4424885a46e64a52c0fe': 1, '/dev/shm/joblib_memmapping_folder_10802_73f0a8e714114ab7900c4f308435cff0_3d0c9face119477da86698166c20615a': 1, '/dev/shm/joblib_memmapping_folder_10802_71e69f267fe347aa962bde884d519d2e_acfcc0dd94fa4fcb9431b8fbdcfea8dd': 1, '/dev/shm/joblib_memmapping_folder_10802_fa819d4cd00e448e9a7d04dd5bfd06ef_e9badf1e6d3d4635b55d13c52e61705c': 1, '/dev/shm/joblib_memmapping_folder_10802_a1d649de3ba649ca837503426bb437bf_1570b78bc47045c698ccdcafd579b31b': 1, '/dev/shm/joblib_memmapping_folder_10802_928f81aa62834468a5920e6061a19ea7_0c34b7d07a754f6ba077d110c2d019f8': 1, '/dev/shm/joblib_memmapping_folder_10802_0b900d1aad5345b4bd8d2c9397689202_cf2164e532864422b43404f4e4036134': 1, '/dev/shm/joblib_memmapping_folder_10802_ff8ea8e87e9e4dc1ad7a687e7e5f0344_548108c2745a4552a95a24ecde39da03': 1, '/dev/shm/joblib_memmapping_folder_10802_9e5279e5043c45deacba03a51e67e721_51103fd91f414e0f83d2c733873ff260': 1, '/dev/shm/joblib_memmapping_folder_10802_1295586deecb42899c2ef77cab7c1935_73013eb74e3c4a22ae6bc268a76b34c5': 1, '/dev/shm/joblib_memmapping_folder_10802_2f3dd89fd493400fb8ff7d4e59e31da2_49ec3b7b694148cab2ce713ea8481ed4': 1, '/dev/shm/joblib_memmapping_folder_10802_b583b6df5ace485382382423ab35d756_add529f55b1d416b80ea1baa9e311456': 1, '/dev/shm/joblib_memmapping_folder_10802_07bdc9d1398d4d4a84f7a4abdadd11d5_540619ee661c4607a1a25c7e4df11ce1': 1, '/dev/shm/joblib_memmapping_folder_10802_a7ed68b88a674ada99fc9c68c9d56ce6_15f3772d13824214b040c4f0332a1491': 1, '/dev/shm/joblib_memmapping_folder_10802_630c0a1003be420faef5b143d0e8c26f_d9f599a526644a69a254dca5df85e461': 1, '/dev/shm/joblib_memmapping_folder_10802_46d9dde5ab8f48a5b2e12d17379a45d8_590c84b9ea484362b5766ae904070926': 1, '/dev/shm/joblib_memmapping_folder_10802_e621b4089d0344f981378dabdaa6c3e4_2bad0845cb074745ad5ba33d9ea3c2af': 1, '/dev/shm/joblib_memmapping_folder_10802_64bdfdb0212f4720ae6f97691fd32c6b_f4a606773b9a4ccc9e245f3c9b76d84e': 1, '/dev/shm/joblib_memmapping_folder_10802_a87c2602b0d040bd8ff8719458a2c1ea_56e4e07769614f9aa8ace057035b8e9b': 1}
+  warnings.warn(
+stage1 4680 0 s
+undecided after stage1: 214
+saved s2_21_300_20
+saved s2_21_300_80
+saved s2_21_300_320
+saved s2_21_1000_20
+saved s2_21_1000_80
+saved s2_21_1000_320
+saved s2_22_100_20
+saved s2_22_100_80
+saved s2_22_100_320
+saved s2_22_300_20
+saved s2_22_300_80
+saved s2_22_300_320
+saved s2_22_1000_20
+saved s2_22_1000_80
+saved s2_22_1000_320
+saved s2_23_100_20
+saved s2_23_100_80
+saved s2_23_100_320
+saved s2_23_300_20
+saved s2_23_300_80
+saved s2_23_300_320
+saved s2_23_1000_20
+saved s2_23_1000_80
+saved s2_23_1000_320
+saved s2_24_100_20
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 8 leaked semlock objects to clean up at shutdown: {'/loky-11564-d9wzvgbw': 1, '/loky-11564-kc9hx8jr': 1, '/loky-11564-wddxoug_': 1, '/loky-11564-g_v81vlf': 1, '/loky-11564-joc84rty': 1, '/loky-11564-geel8dmx': 1, '/loky-11564-57mybjq3': 1, '/loky-11564-ekqjzf7o': 1}
+  warnings.warn(
+/usr/local/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 27 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_11564_c35400e0b71a4768b880762648a760b7_42add08d1c4541d7b1c50d6f075f21ba': 1, '/dev/shm/joblib_memmapping_folder_11564_1e1e922086694d4da61c28b129ee11cb_664c1cb8df5945dfb2765ea8e49189c4': 1, '/dev/shm/joblib_memmapping_folder_11564_1a87539cb4dd452ba8f61d8e07859c18_827ee66355c54fbd8036a13e94e3f9a0': 1, '/dev/shm/joblib_memmapping_folder_11564_11ae56ebe11a47d7bd144d788756412a_dbaf000d76f34bc9a82846e012d07110': 1, '/dev/shm/joblib_memmapping_folder_11564_0cb06f8bccad429e92b0904fc98476d8_a1cf4b363f0f493784b103099fabb58c': 1, '/dev/shm/joblib_memmapping_folder_11564_3aead65089544360989b84b11672487d_50f6a0d994a74d28aeb05eb8f3543a7f': 1, '/dev/shm/joblib_memmapping_folder_11564_f4c5d23b37f040119db0948af699681c_c3de39594284466eab10851f52b0d91e': 1, '/dev/shm/joblib_memmapping_folder_11564_769c27cd49ca426faf95a179581141c9_c381590154d04d62aafac19ee2da5559': 1, '/dev/shm/joblib_memmapping_folder_11564_cc8112a710724fafbb121a511ca2681e_2e2dd7a23cbb48ebb7203f17035cdee7': 1, '/dev/shm/joblib_memmapping_folder_11564_89e5de64a76b44e1b4c69be5e0b17900_934d0d3cbfa04a9692a9ac569e7b34f5': 1, '/dev/shm/joblib_memmapping_folder_11564_ed78a0fd61684c24b2cc58f14db14b9c_ff62434014ad4bc1986867dcf12c1616': 1, '/dev/shm/joblib_memmapping_folder_11564_a0e6474ea2284ecfa585bf74f1f61184_a5afdcdf40364186961b0665f00fc5e7': 1, '/dev/shm/joblib_memmapping_folder_11564_2955a0327e4f44b0b95eafa732be57f1_d8bcb06f02e44998a6a92be47b77cf47': 1, '/dev/shm/joblib_memmapping_folder_11564_30e644b8844447b3b1afe9fd81d466f0_a3075557bfbf4d62b9dc9945ec5bd474': 1, '/dev/shm/joblib_memmapping_folder_11564_34f22cb6c2694cebba9d60f9a286db44_b4a580d705a643ca812700ba9f1860fe': 1, '/dev/shm/joblib_memmapping_folder_11564_4c68604dee704b0ea447dd403a6797cb_b9939149e41f488fbf322e63c2c6fca3': 1, '/dev/shm/joblib_memmapping_folder_11564_6fd40246bad0449f81b2d6b4b3bb6da3_80f28274247f49bbaa363f8c2674a37c': 1, '/dev/shm/joblib_memmapping_folder_11564_1113d2bffb4b46de8549510d4e965f67_8237260880224b87b30ff449c24f135c': 1, '/dev/shm/joblib_memmapping_folder_11564_c8138a32131b4e38bce7540472708326_53c0173372514ee6b81134f177cac9cf': 1, '/dev/shm/joblib_memmapping_folder_11564_d5c8014c442e48abad32c67f365215ed_2f7775320ea14bf6ad6721208613a568': 1, '/dev/shm/joblib_memmapping_folder_11564_646dc49d44fa4a5c8316fcee3c8a6c69_c745ac4300694cccb95e18428a46c6fa': 1, '/dev/shm/joblib_memmapping_folder_11564_7c23cf0cc401492a96ab314b68c8e07f_d7e7a7896eec458181688178f2374367': 1, '/dev/shm/joblib_memmapping_folder_11564_a8b856d10f7246e6848e423bd425d880_0902f9888e2d4423b1e4eb45f281d011': 1, '/dev/shm/joblib_memmapping_folder_11564_29bbf852f08040018c469ab708d8f8cf_93b84b930c214927a30d6608fe771ccc': 1, '/dev/shm/joblib_memmapping_folder_11564_c305744ac47a46279cca1a3cff116baa_53b7e11f0162426ea2a62dd1e6cb4fb8': 1, '/dev/shm/joblib_memmapping_folder_11564_9d3f7d10f40c4e6bbb8f4dae5916d9ff_3f95161e33934b89a24ef1cf79669d9b': 1, '/dev/shm/joblib_memmapping_folder_11564_c35400e0b71a4768b880762648a760b7_7b2df635eb9e472a936dbb754c888b39': 1}
+  warnings.warn(
+stage1 4680 0 s
+undecided after stage1: 214
+saved s2_24_100_80
+saved s2_24_100_320
+saved s2_24_300_20
+saved s2_24_300_80
+saved s2_24_300_320
+saved s2_24_1000_20
+saved s2_24_1000_80
+saved s2_24_1000_320
+saved s2_25_100_80
+saved s2_25_100_320
+saved s2_25_300_20
+saved s2_25_300_80
+saved s2_25_300_320
+saved s2_25_1000_20
+saved s2_25_1000_80
+saved s2_25_1000_320
+done 365 s; evals [200001] secs med 1.29 p90 2.75

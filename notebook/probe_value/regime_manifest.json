@@ -1,0 +1,73 @@
+{
+ "truth_order": [
+  "constant",
+  "linear",
+  "quadratic",
+  "log",
+  "saturating",
+  "threshold",
+  "piecewise",
+  "gompertz",
+  "michaelis_menten",
+  "log_shift",
+  "exp_growth",
+  "cubic_S",
+  "sigmoid_steep",
+  "pw_mild",
+  "curve_low",
+  "curve_mid",
+  "curve_high",
+  "sine",
+  "bump",
+  "sine_trend",
+  "sigm_trend",
+  "damped_sine",
+  "two_bumps",
+  "triangle",
+  "skew_peak",
+  "log_osc"
+ ],
+ "n": [
+  100,
+  300,
+  1000
+ ],
+ "snr": [
+  2,
+  8,
+  32
+ ],
+ "seed": 2026,
+ "stage_code": 3,
+ "rng": "numpy SeedSequence([seed, 3, truth_index, n, int(snr*10), rep])",
+ "versions": {
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.16.3",
+  "pyoperon": "0.6.2"
+ },
+ "sha256": {
+  "regime_keys.csv": "707822cba62a78c3cefa6b273ff396c791665d1c31bc9acf3ca93985dff5d887",
+  "regime.py": "171c7101f1b25be949ffcd16de3c51133f18039468f172280da16e4bd92c9069",
+  "lib2.py": "4654c57f6695e547ad92aee721f7269f1906b702a396dd15cfcad10d46335447",
+  "freeze_keys.py": "65c0008bedca2ea5c2f67d7b01367afccf71229c1efab43efac7c9f460e115b9"
+ },
+ "sha256_after_run": {
+  "regime_resume.py": "2daa6ec5d8cb16f654b38e05052c24d13a03f82def788147ea110ebe9076d240",
+  "verify_runner.py": "1b65295820b91024f40d3bbc4bb7f0949d2e6d15c9aa9b86b40c432242a55976",
+  "regime_stage1.csv": "09a8797e61c510cbbd9dac25f01449580fb538ef8be1fe267f227e71068efd86",
+  "regime_stage2.csv": "e7f8bac9a09d136b47926302d0aa723408020b648eb0469daa0bd872f1f112d5",
+  "regime_table.csv": "2d6fdd90af545a65050815aaccdf95bbf1921f7f7d9ff9fdd8969003d63a3e5b",
+  "regime.log": "3e9fd6bcb8d3e41890ef1a504e159967cb28989fec30dfe2aa5b0e280db39eec"
+ },
+ "chunks": {
+  "count": 240,
+  "sha256_of_concatenated_file_hashes": "7ef048b75b4149bd43f2c906116d1a4b86b49f93a69ee26bf4b7fb7ef9da1db4"
+ },
+ "unchanged_frozen_hashes_recheck": {
+  "regime_keys.csv": true,
+  "regime.py": true,
+  "lib2.py": true
+ },
+ "note": "Runner added checkpointing after container restarts killed the first background run before any output was written; frozen regime.py functions were imported unchanged."
+}

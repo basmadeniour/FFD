@@ -1,0 +1,93 @@
+{
+ "frozen_at_utc": "2026-12-04T04:54:34Z",
+ "spec_sha256": "606b3f582c431e3a1f4357c12b3f3e5907c9ad4b807f6a484e8c1211d6a367e0",
+ "spec_review": "two rounds of independent review of earlier drafts (v1, v2); this is v3",
+ "note": "Frozen before any A1.5 code was run on seed 19937. The A1.5 code was written after the specification; code hashes are added after the independent code review and before the full run.",
+ "seed_check": "2026-12-04, word-boundary search over code, logs and result files of this project: 19937 appears only in the A1.5 specification drafts",
+ "config": {
+  "seed": 19937,
+  "bootstrap_seed_sequence": [
+   19937,
+   99
+  ],
+  "datasets_per_cell": 100,
+  "halves": {
+   "A": [
+    0,
+    49
+   ],
+   "B": [
+    50,
+    99
+   ]
+  },
+  "n_list": [
+   100,
+   300,
+   1000
+  ],
+  "snr_list": [
+   2,
+   8,
+   32
+  ],
+  "bootstrap_B": 2000,
+  "ci_level": 0.95,
+  "ci_type": "percentile",
+  "probe_n_boot": 100,
+  "delta_rel": 0.05,
+  "alpha": 0.05,
+  "cv_folds": 10,
+  "cv_repeats": 2,
+  "boundary_count_range": [
+   3,
+   47
+  ],
+  "h1_threshold": 0.93,
+  "h2_band": 0.01,
+  "h3_size": 0.02,
+  "q2_tolerance": 0.02,
+  "streams": {
+   "data": "(key), seed 19937",
+   "split": "(key,15)",
+   "step2": "(key,15,1,999)",
+   "step3": "(key,15,2)",
+   "step5": "(key,999)"
+  },
+  "excluded_seeds": [
+   2026,
+   11235,
+   7919,
+   5772,
+   27182,
+   16180,
+   8675,
+   90210,
+   31415,
+   14142,
+   4242,
+   17320,
+   424243
+  ]
+ },
+ "engineering_seeds": [
+  515151
+ ],
+ "implementation_choices_fixed_before_run": [
+  "false simplification: the model refitted on all n points, MSE on the grid [0,10] divided by Var(f) (sigma^2 for the constant truth), compared with the 2 % tolerance as in A1.3; the 'S1 decision judged alone' of the specification is the same quantity as the cross-fitted c* and is not reported twice",
+  "T_S1, T_S2 and T_full use the sample's own lo, hi for the rescaling and the reference basis size n_basis_for(sample size); grid [0,10] with extrapolation; restricted-grid versions use x in [lo, hi] of the sample",
+  "a target is 'bad' if non-finite or if the candidate MSE exceeds 10 times the MSE of the reference fit",
+  "step 3 failure is retried once with the same stream and then recorded as s2_fail (counted not covered, dataset stays in the reported set); a persistent failure in step 2 or 5 stops the analysis and is documented as a deviation",
+  "independence check: mean over (cell, candidate) pairs of the correlation, across the cell's datasets, between the CV difference on S1 and on S2",
+  "coverage by boundary stratum pools datasets whose c* belongs to a boundary unit; units are (cell, candidate, replicate half) with the other half's S1-return count k, 3 <= k <= 47",
+  "H2 unconditional coverage uses U2 and T_S2 of the unit's candidate over all 50 datasets of the unit",
+  "a non-finite refit MSE of a returned candidate counts as a false simplification; mean(T_full - T_S2) is taken over reported datasets with both targets finite and the finite share is reported; non-finite targets (extrapolation of log, sqrt and inverse-sqrt forms outside a half's range) count as not covered"
+ ],
+ "code_sha256": {
+  "lib_a15.py": "44ea815c3738b30a67bc9d3ad64b6e899b6d5fc331c1577935c807e97667e17d",
+  "a15_run.py": "3728527969b0df2087fc9b5d910bb85e79e03d39ed65f74f80ee0c58a9df738b"
+ },
+ "record_completed_utc": "2026-12-04T11:47:02Z",
+ "record_completion_note": "Code hashes added after the independent code review (no must-fix items; should-fix items 1-5 and 7 applied) and before the full run; no dataset of seed 19937 had been generated. The specification hash and settings were not changed. Review item 6 (a persistent failure in step 2, the full-data targets or step 5 stops the analysis rather than keeping the dataset in the reported set) is a documented implementation choice.",
+ "estimated_wall_time": "1.5-3 h on 2 jobs, resumable"
+}

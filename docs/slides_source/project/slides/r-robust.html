@@ -1,0 +1,16 @@
+<section id="r-robust" class="tint">
+<p class="eyebrow">Results · 7 of 9</p>
+<h2>Robustness to departures from the base model (A3.1)</h2>
+<table style="font-size:26px">
+<tr><th style="width:38%;text-align:left">Condition (seed 24601)</th><th style="width:20%;text-align:left">Accepted coverage</th><th style="width:21%;text-align:left">Change vs control</th><th style="width:21%;text-align:left">Abstention change</th></tr>
+<tr><td>C0 control</td><td>0.906</td><td>–</td><td>–</td></tr>
+<tr><td>C1 variance rising with x</td><td>0.904</td><td>−0.2 pts</td><td>+0.9 pts</td></tr>
+<tr><td>C1′ variance falling with x</td><td>0.906</td><td>0.0 pts</td><td>+0.9 pts</td></tr>
+<tr><td>C2 heavy tails (t with 3 df)</td><td>0.913</td><td>+0.7 pts</td><td>+0.1 pts</td></tr>
+<tr><td>C3 irregular design of x</td><td>0.910</td><td>+0.3 pts</td><td>+1.6 pts</td></tr>
+</table>
+<p class="note" style="margin-top:24px">8,550 datasets per condition, paired. 95 % intervals about ±0.6–0.7 points. No change in coverage conditional on acceptance was detected; the level stays at 0.90–0.91, below 95 %.</p>
+<p class="banner o" style="margin-top:24px">Clear limit: in C3 the bound refers to the error under the data's design density. On a uniform grid, which includes the sparse region, coverage falls to 0.70.</p>
+<p class="note" style="margin-top:20px">One variance function, one tail law, one design density; dependent errors, outliers in x, discrete x and several predictors are not covered.</p>
+<aside>All four pre-set hypotheses were supported: for each departure, coverage was not degraded, also on the subset accepted in both conditions. This says nothing about other variance functions, tail laws or designs.</aside>
+</section>

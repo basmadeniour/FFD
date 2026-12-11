@@ -1,0 +1,90 @@
+[17:21:35] mode=full seed=14142 spec_hash_matches_freeze=True
+[17:21:35] 3420 datasets in design, 0 already done, 3420 to run
+[17:21:45]   40/3420 done (11s); statuses {'ok': 23, 'abstained': 17}
+[17:21:54]   80/3420 done (19s); statuses {'ok': 35, 'abstained': 5}
+[17:22:03]   120/3420 done (29s); statuses {'ok': 39, 'abstained': 1}
+[17:22:15]   160/3420 done (41s); statuses {'ok': 40}
+[17:22:25]   200/3420 done (51s); statuses {'ok': 39, 'abstained': 1}
+[17:22:32]   240/3420 done (57s); statuses {'ok': 40}
+[17:22:41]   280/3420 done (67s); statuses {'ok': 40}
+[17:22:52]   320/3420 done (77s); statuses {'ok': 40}
+[17:23:03]   360/3420 done (89s); statuses {'ok': 40}
+[17:23:10]   400/3420 done (95s); statuses {'ok': 36, 'abstained': 4}
+[17:23:18]   440/3420 done (104s); statuses {'ok': 39, 'abstained': 1}
+[17:23:27]   480/3420 done (113s); statuses {'ok': 40}
+[17:23:39]   520/3420 done (125s); statuses {'ok': 40}
+[17:23:49]   560/3420 done (134s); statuses {'ok': 37, 'abstained': 3}
+[17:23:55]   600/3420 done (141s); statuses {'ok': 40}
+[17:24:05]   640/3420 done (150s); statuses {'ok': 40}
+[17:24:15]   680/3420 done (161s); statuses {'ok': 40}
+[17:24:28]   720/3420 done (173s); statuses {'ok': 40}
+[17:24:34]   760/3420 done (180s); statuses {'ok': 38, 'abstained': 2}
+[17:24:42]   800/3420 done (187s); statuses {'ok': 39, 'abstained': 1}
+[17:24:50]   840/3420 done (195s); statuses {'ok': 40}
+[17:25:01]   880/3420 done (207s); statuses {'ok': 40}
+[17:25:10]   920/3420 done (216s); statuses {'ok': 28, 'abstained': 12}
+[21:36:31] mode=full seed=14142 spec_hash_matches_freeze=True
+[21:36:31] 3420 datasets in design, 949 already done, 2471 to run
+[21:36:40]   40/2471 done (9s); statuses {'ok': 36, 'abstained': 4}
+[21:36:47]   80/2471 done (16s); statuses {'ok': 40}
+[21:36:55]   120/2471 done (24s); statuses {'ok': 40}
+[21:37:01]   160/2471 done (30s); statuses {'ok': 37, 'abstained': 3}
+[21:37:06]   200/2471 done (35s); statuses {'ok': 40}
+[21:37:12]   240/2471 done (41s); statuses {'ok': 39, 'abstained': 1}
+[21:37:20]   280/2471 done (49s); statuses {'ok': 40}
+[21:37:28]   320/2471 done (57s); statuses {'ok': 39, 'abstained': 1}
+[21:37:33]   360/2471 done (62s); statuses {'ok': 39, 'abstained': 1}
+[21:37:39]   400/2471 done (68s); statuses {'ok': 40}
+[21:37:46]   440/2471 done (75s); statuses {'ok': 40}
+[21:37:54]   480/2471 done (83s); statuses {'ok': 40}
+[21:38:00]   520/2471 done (89s); statuses {'ok': 38, 'abstained': 2}
+[21:38:05]   560/2471 done (94s); statuses {'ok': 40}
+[21:38:11]   600/2471 done (100s); statuses {'ok': 39, 'abstained': 1}
+[21:38:20]   640/2471 done (109s); statuses {'ok': 40}
+[21:38:27]   680/2471 done (116s); statuses {'ok': 39, 'abstained': 1}
+[21:38:33]   720/2471 done (122s); statuses {'ok': 40}
+[21:38:39]   760/2471 done (128s); statuses {'ok': 40}
+[21:38:45]   800/2471 done (134s); statuses {'ok': 40}
+[21:38:53]   840/2471 done (142s); statuses {'ok': 40}
+[21:38:59]   880/2471 done (148s); statuses {'ok': 38, 'abstained': 2}
+[21:39:04]   920/2471 done (153s); statuses {'ok': 39, 'abstained': 1}
+[21:39:10]   960/2471 done (159s); statuses {'ok': 39, 'abstained': 1}
+[21:39:18]   1000/2471 done (167s); statuses {'ok': 40}
+[21:39:26]   1040/2471 done (175s); statuses {'ok': 35, 'abstained': 5}
+[21:39:30]   1080/2471 done (179s); statuses {'ok': 32, 'abstained': 8}
+[21:39:36]   1120/2471 done (185s); statuses {'ok': 35, 'abstained': 5}
+[21:39:43]   1160/2471 done (192s); statuses {'ok': 40}
+[21:39:51]   1200/2471 done (200s); statuses {'ok': 40}
+[21:39:57]   1240/2471 done (206s); statuses {'abstained': 23, 'ok': 17}
+[21:40:02]   1280/2471 done (211s); statuses {'abstained': 25, 'ok': 15}
+[21:40:08]   1320/2471 done (217s); statuses {'ok': 21, 'abstained': 19}
+[21:40:16]   1360/2471 done (225s); statuses {'ok': 24, 'abstained': 16}
+[21:40:23]   1400/2471 done (232s); statuses {'ok': 36, 'abstained': 4}
+[21:40:28]   1440/2471 done (237s); statuses {'ok': 39, 'abstained': 1}
+[21:40:34]   1480/2471 done (243s); statuses {'ok': 40}
+[21:40:40]   1520/2471 done (249s); statuses {'ok': 40}
+[21:40:48]   1560/2471 done (257s); statuses {'ok': 40}
+[21:40:54]   1600/2471 done (263s); statuses {'ok': 38, 'abstained': 2}
+[21:41:00]   1640/2471 done (269s); statuses {'ok': 40}
+[21:41:06]   1680/2471 done (275s); statuses {'ok': 40}
+[21:41:14]   1720/2471 done (283s); statuses {'ok': 40}
+[21:41:22]   1760/2471 done (291s); statuses {'ok': 39, 'abstained': 1}
+[21:41:26]   1800/2471 done (295s); statuses {'ok': 40}
+[21:41:32]   1840/2471 done (301s); statuses {'ok': 40}
+[21:41:39]   1880/2471 done (308s); statuses {'ok': 40}
+[21:41:47]   1920/2471 done (316s); statuses {'ok': 40}
+[21:41:53]   1960/2471 done (322s); statuses {'ok': 40}
+[21:41:58]   2000/2471 done (327s); statuses {'ok': 40}
+[21:42:04]   2040/2471 done (333s); statuses {'ok': 40}
+[21:42:12]   2080/2471 done (341s); statuses {'ok': 40}
+[21:42:19]   2120/2471 done (348s); statuses {'ok': 31, 'abstained': 9}
+[21:42:24]   2160/2471 done (353s); statuses {'abstained': 40}
+[21:42:30]   2200/2471 done (359s); statuses {'abstained': 40}
+[21:42:36]   2240/2471 done (365s); statuses {'abstained': 40}
+[21:42:45]   2280/2471 done (374s); statuses {'abstained': 40}
+[21:42:50]   2320/2471 done (379s); statuses {'abstained': 40}
+[21:42:55]   2360/2471 done (384s); statuses {'abstained': 40}
+[21:43:02]   2400/2471 done (391s); statuses {'abstained': 40}
+[21:43:10]   2440/2471 done (399s); statuses {'abstained': 40}
+[21:43:17]   2471/2471 done (406s); statuses {'abstained': 31}
+[21:43:17] saved; errors=0; point={'datasets': 3420, 'accepted': 2884, 'abstention_share': 0.15672514619883038, 'Q1': 0.90499306518724, 'Q1_macro': 0.8948496964014783, 'cells_defined': 153, 'cells_total': 171, 'allcand_coverage': 0.9356364602710603, 'Q2_false_simplification': 0.1956140350877193}

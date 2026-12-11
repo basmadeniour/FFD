@@ -1,0 +1,15 @@
+<section id="r-rules">
+<p class="eyebrow">Results · 8 of 9</p>
+<h2>Simpler decision rules on the same data (A2.7)</h2>
+<table style="font-size:26px">
+<tr><th style="width:42%;text-align:left">Rule (our implementation)</th><th style="width:18%;text-align:left">False simpl.</th><th style="width:14%;text-align:left">Power</th><th style="width:26%;text-align:left">Reading vs pipeline</th></tr>
+<tr><td>R0 · pipeline (margin 5 %)</td><td>19.8 %</td><td>83.3 %</td><td>reference</td></tr>
+<tr><td>R1 · one standard error</td><td>9.3 %</td><td>81.6 %</td><td>not established</td></tr>
+<tr><td>R2 · margin as a point threshold</td><td>29.2 %</td><td>74.6 %</td><td>pipeline dominates</td></tr>
+<tr><td>R3 · confidence set</td><td>18.4 %</td><td>81.0 %</td><td>pipeline dominates</td></tr>
+<tr><td>R4 · bootstrap equivalence</td><td>11.2 %</td><td>63.5 %</td><td>trade-off</td></tr>
+</table>
+<p class="note" style="margin-top:20px">Seed 35711, 8,550 datasets, false simplification at the 2 % tolerance. R1 to R4 are inspired by projpred, cross-validation with confidence, model class selection and Dette-type tests; they are not reproductions.</p>
+<p class="banner o" style="margin-top:20px;font-weight:400;font-size:26px">H1 held: no rule beats the pipeline at its default. H2 failed: five settings of the other rules reach or pass its operating point. The combination is not shown to buy something. These are best-of-many readings on the same data.</p>
+<aside>The pipeline margin set to 2 % instead of 5 % reached 5.1 % false simplification and 89.3 % power on the same data, which led to the fresh-data test on the next slide. The false simplification of the pipeline sits mainly in near truths (30.8 % against 9.6 % for exact truths).</aside>
+</section>

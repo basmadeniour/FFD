@@ -1,0 +1,118 @@
+{
+ "frozen_at_utc": "2026-12-07T05:10:28Z",
+ "spec_sha256": "1e3d3511c710361fe6549e2365ce7957dc1f30354dca8f161faba6da7b8845f7",
+ "spec_review": "one independent review of draft v1 (all items applied); no second review of the spec text; one independent review of the code before the full run",
+ "note": "Frozen before any A1.6 code was run on seed 30103. Code hashes are added after the independent code review and the smoke run, and before the full run.",
+ "seed_check": "2026-12-07, word-boundary search over code, logs and result files of this project: 30103, 30104 and 430103 appear only in the A1.6 files",
+ "config": {
+  "seed": 30103,
+  "bootstrap_seed_sequence": [
+   30103,
+   99
+  ],
+  "datasets_per_cell": 50,
+  "n_list": [
+   100,
+   300,
+   1000
+  ],
+  "snr_list": [
+   2,
+   8,
+   32
+  ],
+  "bootstrap_B": 2000,
+  "ci_level": 0.95,
+  "ci_type": "percentile",
+  "probe_n_boot": 100,
+  "delta_rel": 0.05,
+  "alpha": 0.05,
+  "cv_folds": 10,
+  "cv_repeats": 2,
+  "boundary_count_range": [
+   2,
+   23
+  ],
+  "h1_threshold": 0.93,
+  "h2_size": 0.02,
+  "placebo_margin": 0.01,
+  "ncv_scales": [
+   0.9,
+   1.0,
+   0.81
+  ],
+  "nested": {
+   "outer_permutations": 2,
+   "outer_folds": 10,
+   "inner_folds": 10,
+   "inner_repeats": 1,
+   "floor": "SE_NB^2/(1+J/9)",
+   "quantile": "t(19,0.95) as the frozen rule"
+  },
+  "streams": {
+   "data": "(key), seed 30103",
+   "arm_n_decision": "(key,999)",
+   "arm_n_nested": "(key,61,1)",
+   "split": "(key,15)",
+   "arm_x_decision": "(key,15,1,999)",
+   "arm_x_s2_cv": "(key,15,2)",
+   "arm_x_nested": "(key,61,2)"
+  },
+  "excluded_seeds": [
+   2026,
+   4242,
+   5772,
+   7919,
+   8675,
+   11235,
+   14142,
+   16180,
+   17320,
+   19937,
+   24601,
+   24602,
+   27182,
+   31415,
+   90210,
+   424243,
+   424601,
+   515151
+  ]
+ },
+ "engineering_seeds": [
+  30104,
+  430103
+ ],
+ "engineering_diagnostic": {
+  "what": "A1.6.8 engineering diagnostic, seed 430103, base model, misspecified linear candidate, truth curve_mid, 300 replicates per m, run before the freeze; not part of A1.6; nothing was changed after it (pre-committed).",
+  "m50": {
+   "ratio_mean_se_ncv2_over_var_diff_minus_T": 200.05,
+   "ratio_nb": 1.236,
+   "floor_share": 0.317,
+   "coverage_ncv": 0.923,
+   "coverage_nb": 0.93,
+   "n_ok": 300
+  },
+  "m100": {
+   "ratio_mean_se_ncv2_over_var_diff_minus_T": 1.039,
+   "ratio_nb": 3.008,
+   "floor_share": 0.43,
+   "coverage_ncv": 0.847,
+   "coverage_nb": 0.92,
+   "n_ok": 300
+  },
+  "pre_committed_action": "ratio at m=50 outside [0.5, 2] (driven by a few large S2 values; mean of SE^2 is outlier-sensitive): readings are labelled 'standard error miscalibrated'; the full run proceeds unchanged.",
+  "note": "a manual check of 12 datasets at m=50 showed e_in, e_out, g and v_b of the expected scale, i.e. no implementation error."
+ },
+ "labels_to_apply_to_readings": [
+  "standard error miscalibrated (the m=50 ratio of the diagnostic is outside [0.5, 2]); the floor share at m=50 was 0.317 (< 0.40) and at m=100 0.43"
+ ],
+ "code_sha256": {
+  "lib_a16.py": "44ea815c3738b30a67bc9d3ad64b6e899b6d5fc331c1577935c807e97667e17d",
+  "a16_run.py": "4fd195371ff4d60bd2c80318c73fd0b1fd1badc271cea17696ede741a3a568fa"
+ },
+ "record_completed_utc": "2026-12-07T05:13:04Z",
+ "record_completion_note": "Code hashes added after the independent code review (no must-fix item of the algorithm; must-fix items on retry, tolerance and the specification header applied; should-fix descriptives applied), the unit, isolation and equivalence tests, the engineering diagnostic and the smoke run with resumption check, and before the full run; no dataset of seed 30103 had been run.",
+ "smoke_timing_seconds_per_dataset": "0.6-1.5 (n=100..1000, single process), so the specification estimate of 4-8 h was too high; no change of M",
+ "estimated_wall_time": "about 1.5-2.5 h on 2 jobs, resumable"
+}

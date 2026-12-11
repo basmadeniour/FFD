@@ -1,0 +1,14 @@
+dataset,n,expected,shape,selected,k,abstain_share_outer,A_over_flex,lin_over_flex,FSP_over_flex,FSP_form,top_stable,stability,stab_unres
+diabetes_bmi,442,"roughly linear, increasing",increasing,linear,2.0,0.0,0.9895442518665681,0.9895442518665681,0.9895442518665681,linear,UNRESOLVED,0.5,0.5
+diabetes_s5,442,"increasing, mild curvature",increasing,UNRESOLVED,,0.6,1.0184870752092807,1.019766395207643,1.0003439535921168,"FP2(3,3)",UNRESOLVED,0.74,0.74
+boston_lstat,506,"decreasing, convex (diminishing)","decreasing, diminishing",inv,2.0,0.4,1.0144655878703748,1.394269989940092,1.022100665098319,FP1(-0.5),UNRESOLVED,0.76,0.76
+boston_rm,506,"increasing, accelerating or linear","increasing, kink",UNRESOLVED,,0.9333333333333333,1.0117410227377908,1.2031397969448308,1.055267341674205,"FP2(0.5,1)",UNRESOLVED,0.94,0.94
+mtcars_wt,32,"decreasing, convex","decreasing, diminishing, convex",UNRESOLVED,,0.8666666666666667,0.9781992409240655,1.2836526777867798,1.6356154190205525,linear,UNRESOLVED,0.94,0.94
+mtcars_hp,32,"decreasing, convex","decreasing, diminishing",UNRESOLVED,,0.9333333333333333,1.0077533280177617,1.7926396082220821,1.6079168023250285,FP1(-0.5),UNRESOLVED,0.94,0.94
+cars_speed,50,"increasing, accelerating",increasing,UNRESOLVED,,0.9333333333333333,1.0163888096815323,0.9792278937289592,0.9792278937289588,linear,UNRESOLVED,0.94,0.94
+trees_girth,31,"increasing, accelerating","increasing, accelerating",UNRESOLVED,,1.0,1.0,0.6149981179274592,0.5034673452844517,FP1(2),UNRESOLVED,1.0,1.0
+airq_temp,116,"increasing, accelerating","increasing, accelerating",pw1,4.0,0.5333333333333333,1.016981070363825,1.116657890764132,1.0661425034983878,FP1(2),UNRESOLVED,0.86,0.86
+airq_wind,116,"decreasing, convex","decreasing, diminishing",UNRESOLVED,,0.8,1.004563645161643,1.1477691515643682,1.2265885570907546,"FP2(-2,-2)",UNRESOLVED,0.96,0.96
+prestige_inc,102,"increasing, diminishing","increasing, diminishing",log,2.0,0.9333333333333333,1.0002879208214777,1.1762139562888048,1.0521279052426762,FP1(0),UNRESOLVED,0.6,0.6
+faithful_wait,272,S-shaped / two regimes,increasing,UNRESOLVED,,1.0,1.0,1.7357046156929694,1.3638677648380813,"FP2(3,3)",UNRESOLVED,1.0,1.0
+diamonds_carat,1500,"increasing, accelerating","increasing, accelerating",UNRESOLVED,,1.0,1.0,0.0404423512049563,0.0374685951683593,"FP2(3,3)",UNRESOLVED,1.0,1.0

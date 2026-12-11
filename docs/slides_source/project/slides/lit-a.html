@@ -1,0 +1,16 @@
+<section id="lit-a">
+<p class="eyebrow">Literature review · 1 of 3</p>
+<h2>Related work: selection, flexible fits, inference</h2>
+<table style="font-size:26px">
+<tr><th style="width:22%;text-align:left">Group</th><th style="width:30%;text-align:left">Work</th><th style="width:48%;text-align:left">Role in this study</th></tr>
+<tr><td>Parametric and flexible</td><td>Royston and Altman (1994)</td><td>Fractional polynomials; basis of the FSP-like baseline</td></tr>
+<tr><td>Parametric and flexible</td><td>Friedman (1991)</td><td>MARS; inspiration for the MARS-like baseline</td></tr>
+<tr><td>Parametric and flexible</td><td>Eilers and Marx (1996)</td><td>P-splines; the flexible reference</td></tr>
+<tr><td>Cross-validation</td><td>Nadeau and Bengio (1999)</td><td>Corrected resampled variance in the test</td></tr>
+<tr><td>Cross-validation</td><td>Arlot and Celisse (2010)</td><td>Survey; background for repeated CV</td></tr>
+<tr><td>Cross-validation</td><td>Bates, Hastie and Tibshirani (2024)</td><td>CV targets average error; intervals can under-cover</td></tr>
+<tr><td>Multiple testing</td><td>Benjamini and Hochberg (1995)</td><td>False discovery rate across candidate tests</td></tr>
+</table>
+<p class="note" style="margin-top:24px">These methods answer which member of a family fits best. None decides whether the chosen form is adequate against a flexible alternative, and none abstains.</p>
+<aside>Group one covers parametric and flexible regression, cross-validation inference and multiple testing. Bates, Hastie and Tibshirani are a direct warning for our bound: observed coverage of about 89 percent is consistent with it.</aside>
+</section>

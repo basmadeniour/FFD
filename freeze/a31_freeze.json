@@ -1,0 +1,107 @@
+{
+ "frozen_at_utc": "2026-12-05T05:29:46Z",
+ "spec_sha256": "9ce246226d20163e7aaf66fe3e7852e489108ef0e107a92f008b1f85664bec1a",
+ "spec_review": "one independent review of draft v1; this is v2 (the review items 1-15 were applied; no second spec review)",
+ "note": "Frozen before any A3.1 code was run on seed 24601. Code hashes are added after the independent code review and before the full run.",
+ "seed_check": "2026-12-05, word-boundary search over code, logs and result files of this project: 24601 appears only in the A3.1 drafts",
+ "config": {
+  "seed": 24601,
+  "bootstrap_seed_sequence": [
+   24601,
+   99
+  ],
+  "datasets_per_cell": 50,
+  "n_list": [
+   100,
+   300,
+   1000
+  ],
+  "snr_list": [
+   2,
+   8,
+   32
+  ],
+  "bootstrap_B": 2000,
+  "ci_level": 0.95,
+  "ci_type": "percentile",
+  "probe_n_boot": 100,
+  "delta_rel": 0.05,
+  "alpha": 0.05,
+  "cv_folds": 10,
+  "cv_repeats": 2,
+  "band": 0.02,
+  "conditions": [
+   "C0",
+   "C1",
+   "C1p",
+   "C2",
+   "C3"
+  ],
+  "streams": {
+   "data": "dataset_rng(*key, seed): u=random(n), then z=standard_normal(n)",
+   "tail": "dataset_rng(*key, 777, seed): V=chisquare(3, n)",
+   "probe_cv": "dataset_rng(*key, 999, seed), same for every condition"
+  },
+  "boundary_halves": [
+   [
+    0,
+    24
+   ],
+   [
+    25,
+    49
+   ]
+  ],
+  "boundary_count_range": [
+   2,
+   23
+  ],
+  "excluded_seeds": [
+   2026,
+   11235,
+   7919,
+   5772,
+   27182,
+   16180,
+   8675,
+   90210,
+   31415,
+   14142,
+   4242,
+   17320,
+   19937,
+   424243,
+   515151,
+   24602,
+   424601
+  ]
+ },
+ "engineering_seeds": [
+  24602,
+  424601
+ ],
+ "implementation_choices_fixed_before_run": [
+  "false simplification: rae = weighted MSE of the returned form refitted on all n points / signal variance (weights w; sigma^2 for the constant truth), compared with 0.02; a non-finite value counts as a false simplification",
+  "z = (T - dhat)/SE on the accepted set; the uniform-grid version is also stored; z quantiles by the numpy linear rule",
+  "coverage over guided candidates pools the guided candidates of all datasets",
+  "descriptive boundary stratum: point estimates only (no bootstrap interval), both with each condition's own other half and with membership fixed from C0",
+  "strata by n, SNR and truth class: point estimates only, bootstrap intervals for the pooled comparison",
+  "a persistent technical error stops the analysis and is documented as a deviation",
+  "precedence of readings: when the whole interval lies inside (-2, 0) the reading is 'not degraded' (the stronger statement) and not 'indeterminate, negative'",
+  "the order of work is: run, then --retry-errors for any recorded technical error, then analysis; a persistent error stops the analysis and is documented as a deviation",
+  "false simplification sensitivity on the uniform grid uses the uniform-grid MSE over the uniform-grid signal variance (f.var() on the 400-point grid, as A1.4)"
+ ],
+ "c3_effective_sample_fraction": 0.7483764649610231,
+ "c3_effective_sample_size": {
+  "100": 74.8,
+  "300": 224.5,
+  "1000": 748.4
+ },
+ "code_sha256": {
+  "lib_a31.py": "44ea815c3738b30a67bc9d3ad64b6e899b6d5fc331c1577935c807e97667e17d",
+  "a31_run.py": "d365d26fe4c8bc9ec7aa1640c875906376ba86d1011c2cff742d0b9945bbd4c7"
+ },
+ "record_completed_utc": "2026-12-06T00:50:05Z",
+ "record_completion_note": "Code hashes added after the independent code review (one must-fix item: the uniform-grid false-simplification numerator in C3, fixed; should-fix items applied) and before the full run; no dataset of seed 24601 had been generated. The specification hash and settings were not changed.",
+ "estimated_wall_time": "1.8-2.5 h on 2 jobs, resumable"
+}

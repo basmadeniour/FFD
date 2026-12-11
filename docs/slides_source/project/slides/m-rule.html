@@ -1,0 +1,27 @@
+<section id="m-rule" class="tint">
+<p class="eyebrow">Methodology · 4 of 7</p>
+<h2>Non-inferiority acceptance rule</h2>
+<div class="row" style="gap:48px">
+<div class="col">
+<p class="lab">1 · Loss difference</p>
+<p class="formula">Δ_c = L_c − L_flex</p>
+<p class="lab">2 · Non-inferiority margin</p>
+<p class="formula sm">δ = τ·(V̂_f + L_flex)</p>
+<p class="note">τ is the tolerance the user chooses: 0.05 (version 1, the primary 5 % standard) or 0.02 (version 2, a stricter 2 % standard).</p>
+<p class="lab">3 · Hypotheses</p>
+<p class="formula">H₀: Δ_c ≥ δ</p>
+<p class="formula">H₁: Δ_c &lt; δ</p>
+</div>
+<div class="col">
+<p class="lab">4 · Statistical procedure</p>
+<ol class="steps">
+<li>Repeated cross-validation for each candidate.</li>
+<li>Nadeau–Bengio corrected standard error.</li>
+<li>t-test with J − 1 degrees of freedom.</li>
+<li>Benjamini–Hochberg adjustment at 0.05 across candidates.</li>
+</ol>
+<p class="note" style="margin-top:12px">A candidate is accepted when H₀ is rejected: it is shown to be no worse than the flexible reference by more than the margin.</p>
+</div>
+</div>
+<aside>The margin factor equals the adequacy tolerance. Results before the A1.7 study are for τ = 0.05. This is the core of the method. Adequacy (against the truth, in simulation) and non-inferiority (against the P-spline, from data) are related but not the same concept.</aside>
+</section>

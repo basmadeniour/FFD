@@ -1,0 +1,84 @@
+{
+ "frozen_at_utc": "2026-12-02T22:49:01Z",
+ "spec_sha256": "9d2fd84b72c7d31668e2e4517f70605e9fbabd23201286173b85ad4d405cea49",
+ "spec_review": "two rounds of independent review of earlier drafts (v1, v2); this is v3",
+ "note": "Frozen before any A1.4 code was written.",
+ "config": {
+  "seed": 17320,
+  "bootstrap_seed_sequence": [
+   17320,
+   99
+  ],
+  "datasets_per_cell": 100,
+  "halves": {
+   "A": [
+    0,
+    49
+   ],
+   "B": [
+    50,
+    99
+   ]
+  },
+  "n_list": [
+   100,
+   300,
+   1000
+  ],
+  "snr_list": [
+   2,
+   8,
+   32
+  ],
+  "bootstrap_B": 2000,
+  "ci_level": 0.95,
+  "ci_type": "percentile",
+  "probe_n_boot": 100,
+  "delta_rel": 0.05,
+  "alpha": 0.05,
+  "cv_folds": 10,
+  "cv_repeats": 2,
+  "relevant_min_guided_in_other_half": 5,
+  "boundary_return_share": [
+   0.05,
+   0.95
+  ],
+  "contrast_size_points": 1.0,
+  "rse_band": [
+   0.9,
+   1.1
+  ],
+  "bias_band": 0.1,
+  "excluded_seeds": [
+   2026,
+   11235,
+   7919,
+   5772,
+   27182,
+   16180,
+   8675,
+   90210,
+   31415,
+   14142,
+   4242
+  ]
+ },
+ "frozen_at_local": "2026-12-03T00:49+02:00 (Africa/Cairo), equal to frozen_at_utc",
+ "code_sha256": {
+  "lib_a14.py": "44ea815c3738b30a67bc9d3ad64b6e899b6d5fc331c1577935c807e97667e17d",
+  "a14_run.py": "b3a1062bcaf649014d2943da904126d4464fbb02f5527dfbfb012c4f40c059fe"
+ },
+ "record_completed_utc": "2026-12-03T06:58:19Z",
+ "record_completion_note": "Code hashes added after the independent code review and before the full run; no dataset of seed 17320 had been generated. The specification hash and settings were not changed.",
+ "engineering_seeds": [
+  424243
+ ],
+ "implementation_choices_fixed_before_run": [
+  "target noise ratio per unit (cell, half, candidate): SD of T_cv over the cell's 100 datasets / sqrt(99) / the unit's own mean SE over its 50 datasets",
+  "winner's-curse measures and the covariance term are computed on the boundary stratum; the covariance term is reported both normalised by Var(delta-hat - T_true) (covratio) and raw (covraw)",
+  "units with zero sample variance are left out of R_SE, the variance ratios and the correlation, and their number is reported (units_dropped_*)",
+  "sign convention of the contrasts: D_size = C(T_cv) - C(T_true) and D_conditioning = C(T_avgcv) - C(T_cv); a positive value means the target on the right-hand side of the subtraction is covered less often",
+  "z 95th percentile and the target noise ratio are recomputed in every bootstrap replicate (overall only)",
+  "the P-spline reference has delta-hat = 0 by definition and is not stored as a row"
+ ]
+}

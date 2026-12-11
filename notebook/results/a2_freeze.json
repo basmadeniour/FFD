@@ -1,0 +1,11 @@
+{
+ "frozen_at_utc": "2026-11-26T11:18:41.808436Z",
+ "seed": 5772,
+ "sources_sha256": {
+  "07j_a2_protocol.py": "ffc16456e9fe5f8ab42cf10120b93dc9555b18c179a237fc1c95f72ff7aa6c09",
+  "07k_baselines.py": "6a1e3502cbfd7a5d0fa9b6354f7366c8d3bf133c4e17edaae7ade0561c9fa11f",
+  "07l_a2_run.py": "2c6bbf167f0bd0ceefdea874324bbf3b55e61e8b6037b02da46d5b14f2223b53",
+  "07m_a2_analysis.py": "b3b213d41bed822f5bd92a8b72277091cfba41750310eb3a06257102d9d17db1"
+ },
+ "note": "Frozen before the seed-5772 run; no change after results are seen."
+}

@@ -1,0 +1,1825 @@
+truth,cls,n,snr,rep,rule,selected,rae
+constant,exact,300,4,0,floor c0=0.005,,
+constant,exact,300,4,0,floor c0=0.01,,
+constant,exact,300,4,0,floor c0=0.02,const,4.596687393081503e-06
+constant,exact,300,4,0,floor c0=0.05,const,4.596687393081503e-06
+constant,exact,300,4,0,noise_scale,const,4.596687393081503e-06
+constant,exact,300,4,0,signal_only,,
+constant,exact,300,4,1,floor c0=0.005,,
+constant,exact,300,4,1,floor c0=0.01,,
+constant,exact,300,4,1,floor c0=0.02,,
+constant,exact,300,4,1,floor c0=0.05,,
+constant,exact,300,4,1,noise_scale,,
+constant,exact,300,4,1,signal_only,,
+constant,exact,300,4,2,floor c0=0.005,const,0.0013795404192691173
+constant,exact,300,4,2,floor c0=0.01,const,0.0013795404192691173
+constant,exact,300,4,2,floor c0=0.02,const,0.0013795404192691173
+constant,exact,300,4,2,floor c0=0.05,const,0.0013795404192691173
+constant,exact,300,4,2,noise_scale,const,0.0013795404192691173
+constant,exact,300,4,2,signal_only,,
+constant,exact,300,4,3,floor c0=0.005,,
+constant,exact,300,4,3,floor c0=0.01,,
+constant,exact,300,4,3,floor c0=0.02,const,0.00772309218459571
+constant,exact,300,4,3,floor c0=0.05,const,0.00772309218459571
+constant,exact,300,4,3,noise_scale,const,0.00772309218459571
+constant,exact,300,4,3,signal_only,,
+constant,exact,300,16,0,floor c0=0.005,,
+constant,exact,300,16,0,floor c0=0.01,,
+constant,exact,300,16,0,floor c0=0.02,,
+constant,exact,300,16,0,floor c0=0.05,const,0.0032050675924152334
+constant,exact,300,16,0,noise_scale,const,0.0032050675924152334
+constant,exact,300,16,0,signal_only,,
+constant,exact,300,16,1,floor c0=0.005,const,3.715238407904497e-05
+constant,exact,300,16,1,floor c0=0.01,const,3.715238407904497e-05
+constant,exact,300,16,1,floor c0=0.02,const,3.715238407904497e-05
+constant,exact,300,16,1,floor c0=0.05,const,3.715238407904497e-05
+constant,exact,300,16,1,noise_scale,const,3.715238407904497e-05
+constant,exact,300,16,1,signal_only,const,3.715238407904497e-05
+constant,exact,300,16,2,floor c0=0.005,,
+constant,exact,300,16,2,floor c0=0.01,,
+constant,exact,300,16,2,floor c0=0.02,,
+constant,exact,300,16,2,floor c0=0.05,const,0.00010665156042968915
+constant,exact,300,16,2,noise_scale,const,0.00010665156042968915
+constant,exact,300,16,2,signal_only,,
+constant,exact,300,16,3,floor c0=0.005,,
+constant,exact,300,16,3,floor c0=0.01,,
+constant,exact,300,16,3,floor c0=0.02,const,0.006492131881775238
+constant,exact,300,16,3,floor c0=0.05,const,0.006492131881775238
+constant,exact,300,16,3,noise_scale,const,0.006492131881775238
+constant,exact,300,16,3,signal_only,,
+constant,exact,1000,4,0,floor c0=0.005,const,0.000790673801206001
+constant,exact,1000,4,0,floor c0=0.01,const,0.000790673801206001
+constant,exact,1000,4,0,floor c0=0.02,const,0.000790673801206001
+constant,exact,1000,4,0,floor c0=0.05,const,0.000790673801206001
+constant,exact,1000,4,0,noise_scale,const,0.000790673801206001
+constant,exact,1000,4,0,signal_only,const,0.000790673801206001
+constant,exact,1000,4,1,floor c0=0.005,const,0.000920091266433195
+constant,exact,1000,4,1,floor c0=0.01,const,0.000920091266433195
+constant,exact,1000,4,1,floor c0=0.02,const,0.000920091266433195
+constant,exact,1000,4,1,floor c0=0.05,const,0.000920091266433195
+constant,exact,1000,4,1,noise_scale,const,0.000920091266433195
+constant,exact,1000,4,1,signal_only,const,0.000920091266433195
+constant,exact,1000,4,2,floor c0=0.005,const,0.0010924429931931014
+constant,exact,1000,4,2,floor c0=0.01,const,0.0010924429931931014
+constant,exact,1000,4,2,floor c0=0.02,const,0.0010924429931931014
+constant,exact,1000,4,2,floor c0=0.05,const,0.0010924429931931014
+constant,exact,1000,4,2,noise_scale,const,0.0010924429931931014
+constant,exact,1000,4,2,signal_only,,
+constant,exact,1000,4,3,floor c0=0.005,,
+constant,exact,1000,4,3,floor c0=0.01,const,0.0020557267635432043
+constant,exact,1000,4,3,floor c0=0.02,const,0.0020557267635432043
+constant,exact,1000,4,3,floor c0=0.05,const,0.0020557267635432043
+constant,exact,1000,4,3,noise_scale,const,0.0020557267635432043
+constant,exact,1000,4,3,signal_only,,
+constant,exact,1000,16,0,floor c0=0.005,const,0.010507655873083898
+constant,exact,1000,16,0,floor c0=0.01,const,0.010507655873083898
+constant,exact,1000,16,0,floor c0=0.02,const,0.010507655873083898
+constant,exact,1000,16,0,floor c0=0.05,const,0.010507655873083898
+constant,exact,1000,16,0,noise_scale,const,0.010507655873083898
+constant,exact,1000,16,0,signal_only,,
+constant,exact,1000,16,1,floor c0=0.005,const,1.092337183951225e-07
+constant,exact,1000,16,1,floor c0=0.01,const,1.092337183951225e-07
+constant,exact,1000,16,1,floor c0=0.02,const,1.092337183951225e-07
+constant,exact,1000,16,1,floor c0=0.05,const,1.092337183951225e-07
+constant,exact,1000,16,1,noise_scale,const,1.092337183951225e-07
+constant,exact,1000,16,1,signal_only,,
+constant,exact,1000,16,2,floor c0=0.005,,
+constant,exact,1000,16,2,floor c0=0.01,,
+constant,exact,1000,16,2,floor c0=0.02,const,0.00012812863995285287
+constant,exact,1000,16,2,floor c0=0.05,const,0.00012812863995285287
+constant,exact,1000,16,2,noise_scale,const,0.00012812863995285287
+constant,exact,1000,16,2,signal_only,,
+constant,exact,1000,16,3,floor c0=0.005,,
+constant,exact,1000,16,3,floor c0=0.01,const,7.718134420593606e-05
+constant,exact,1000,16,3,floor c0=0.02,const,7.718134420593606e-05
+constant,exact,1000,16,3,floor c0=0.05,const,7.718134420593606e-05
+constant,exact,1000,16,3,noise_scale,const,7.718134420593606e-05
+constant,exact,1000,16,3,signal_only,,
+linear,exact,300,4,0,floor c0=0.005,linear,0.0006784314271492237
+linear,exact,300,4,0,floor c0=0.01,linear,0.0006784314271492237
+linear,exact,300,4,0,floor c0=0.02,linear,0.0006784314271492237
+linear,exact,300,4,0,floor c0=0.05,linear,0.0006784314271492237
+linear,exact,300,4,0,noise_scale,linear,0.0006784314271492237
+linear,exact,300,4,0,signal_only,linear,0.0006784314271492237
+linear,exact,300,4,1,floor c0=0.005,linear,0.0007663279742297216
+linear,exact,300,4,1,floor c0=0.01,linear,0.0007663279742297216
+linear,exact,300,4,1,floor c0=0.02,linear,0.0007663279742297216
+linear,exact,300,4,1,floor c0=0.05,linear,0.0007663279742297216
+linear,exact,300,4,1,noise_scale,linear,0.0007663279742297216
+linear,exact,300,4,1,signal_only,linear,0.0007663279742297216
+linear,exact,300,4,2,floor c0=0.005,linear,0.00013428043743081953
+linear,exact,300,4,2,floor c0=0.01,linear,0.00013428043743081953
+linear,exact,300,4,2,floor c0=0.02,linear,0.00013428043743081953
+linear,exact,300,4,2,floor c0=0.05,linear,0.00013428043743081953
+linear,exact,300,4,2,noise_scale,linear,0.00013428043743081953
+linear,exact,300,4,2,signal_only,linear,0.00013428043743081953
+linear,exact,300,4,3,floor c0=0.005,linear,0.005151975080358078
+linear,exact,300,4,3,floor c0=0.01,linear,0.005151975080358078
+linear,exact,300,4,3,floor c0=0.02,linear,0.005151975080358078
+linear,exact,300,4,3,floor c0=0.05,linear,0.005151975080358078
+linear,exact,300,4,3,noise_scale,linear,0.005151975080358078
+linear,exact,300,4,3,signal_only,linear,0.005151975080358078
+linear,exact,300,16,0,floor c0=0.005,linear,0.0009833173118939953
+linear,exact,300,16,0,floor c0=0.01,linear,0.0009833173118939953
+linear,exact,300,16,0,floor c0=0.02,linear,0.0009833173118939953
+linear,exact,300,16,0,floor c0=0.05,linear,0.0009833173118939953
+linear,exact,300,16,0,noise_scale,linear,0.0009833173118939953
+linear,exact,300,16,0,signal_only,linear,0.0009833173118939953
+linear,exact,300,16,1,floor c0=0.005,linear,0.00025568960331467954
+linear,exact,300,16,1,floor c0=0.01,linear,0.00025568960331467954
+linear,exact,300,16,1,floor c0=0.02,linear,0.00025568960331467954
+linear,exact,300,16,1,floor c0=0.05,linear,0.00025568960331467954
+linear,exact,300,16,1,noise_scale,linear,0.00025568960331467954
+linear,exact,300,16,1,signal_only,linear,0.00025568960331467954
+linear,exact,300,16,2,floor c0=0.005,linear,0.0005333214267990458
+linear,exact,300,16,2,floor c0=0.01,linear,0.0005333214267990458
+linear,exact,300,16,2,floor c0=0.02,linear,0.0005333214267990458
+linear,exact,300,16,2,floor c0=0.05,linear,0.0005333214267990458
+linear,exact,300,16,2,noise_scale,linear,0.0005333214267990458
+linear,exact,300,16,2,signal_only,linear,0.0005333214267990458
+linear,exact,300,16,3,floor c0=0.005,linear,0.000658737715289052
+linear,exact,300,16,3,floor c0=0.01,linear,0.000658737715289052
+linear,exact,300,16,3,floor c0=0.02,linear,0.000658737715289052
+linear,exact,300,16,3,floor c0=0.05,linear,0.000658737715289052
+linear,exact,300,16,3,noise_scale,linear,0.000658737715289052
+linear,exact,300,16,3,signal_only,linear,0.000658737715289052
+linear,exact,1000,4,0,floor c0=0.005,linear,0.0005923016995759364
+linear,exact,1000,4,0,floor c0=0.01,linear,0.0005923016995759364
+linear,exact,1000,4,0,floor c0=0.02,linear,0.0005923016995759364
+linear,exact,1000,4,0,floor c0=0.05,linear,0.0005923016995759364
+linear,exact,1000,4,0,noise_scale,linear,0.0005923016995759364
+linear,exact,1000,4,0,signal_only,linear,0.0005923016995759364
+linear,exact,1000,4,1,floor c0=0.005,linear,0.0017312856232905894
+linear,exact,1000,4,1,floor c0=0.01,linear,0.0017312856232905894
+linear,exact,1000,4,1,floor c0=0.02,linear,0.0017312856232905894
+linear,exact,1000,4,1,floor c0=0.05,linear,0.0017312856232905894
+linear,exact,1000,4,1,noise_scale,linear,0.0017312856232905894
+linear,exact,1000,4,1,signal_only,linear,0.0017312856232905894
+linear,exact,1000,4,2,floor c0=0.005,linear,0.0004202213804856662
+linear,exact,1000,4,2,floor c0=0.01,linear,0.0004202213804856662
+linear,exact,1000,4,2,floor c0=0.02,linear,0.0004202213804856662
+linear,exact,1000,4,2,floor c0=0.05,linear,0.0004202213804856662
+linear,exact,1000,4,2,noise_scale,linear,0.0004202213804856662
+linear,exact,1000,4,2,signal_only,linear,0.0004202213804856662
+linear,exact,1000,4,3,floor c0=0.005,linear,0.0011659335909760052
+linear,exact,1000,4,3,floor c0=0.01,linear,0.0011659335909760052
+linear,exact,1000,4,3,floor c0=0.02,linear,0.0011659335909760052
+linear,exact,1000,4,3,floor c0=0.05,linear,0.0011659335909760052
+linear,exact,1000,4,3,noise_scale,linear,0.0011659335909760052
+linear,exact,1000,4,3,signal_only,linear,0.0011659335909760052
+linear,exact,1000,16,0,floor c0=0.005,linear,7.563564021887607e-05
+linear,exact,1000,16,0,floor c0=0.01,linear,7.563564021887607e-05
+linear,exact,1000,16,0,floor c0=0.02,linear,7.563564021887607e-05
+linear,exact,1000,16,0,floor c0=0.05,linear,7.563564021887607e-05
+linear,exact,1000,16,0,noise_scale,linear,7.563564021887607e-05
+linear,exact,1000,16,0,signal_only,linear,7.563564021887607e-05
+linear,exact,1000,16,1,floor c0=0.005,linear,8.56219931469236e-05
+linear,exact,1000,16,1,floor c0=0.01,linear,8.56219931469236e-05
+linear,exact,1000,16,1,floor c0=0.02,linear,8.56219931469236e-05
+linear,exact,1000,16,1,floor c0=0.05,linear,8.56219931469236e-05
+linear,exact,1000,16,1,noise_scale,linear,8.56219931469236e-05
+linear,exact,1000,16,1,signal_only,linear,8.56219931469236e-05
+linear,exact,1000,16,2,floor c0=0.005,linear,0.00012784092214066688
+linear,exact,1000,16,2,floor c0=0.01,linear,0.00012784092214066688
+linear,exact,1000,16,2,floor c0=0.02,linear,0.00012784092214066688
+linear,exact,1000,16,2,floor c0=0.05,linear,0.00012784092214066688
+linear,exact,1000,16,2,noise_scale,linear,0.00012784092214066688
+linear,exact,1000,16,2,signal_only,linear,0.00012784092214066688
+linear,exact,1000,16,3,floor c0=0.005,linear,3.0554763802444685e-05
+linear,exact,1000,16,3,floor c0=0.01,linear,3.0554763802444685e-05
+linear,exact,1000,16,3,floor c0=0.02,linear,3.0554763802444685e-05
+linear,exact,1000,16,3,floor c0=0.05,linear,3.0554763802444685e-05
+linear,exact,1000,16,3,noise_scale,linear,3.0554763802444685e-05
+linear,exact,1000,16,3,signal_only,linear,3.0554763802444685e-05
+quadratic,exact,300,4,0,floor c0=0.005,quad,0.0016869061736652102
+quadratic,exact,300,4,0,floor c0=0.01,quad,0.0016869061736652102
+quadratic,exact,300,4,0,floor c0=0.02,quad,0.0016869061736652102
+quadratic,exact,300,4,0,floor c0=0.05,quad,0.0016869061736652102
+quadratic,exact,300,4,0,noise_scale,quad,0.0016869061736652102
+quadratic,exact,300,4,0,signal_only,quad,0.0016869061736652102
+quadratic,exact,300,4,1,floor c0=0.005,quad,0.0014701920720321577
+quadratic,exact,300,4,1,floor c0=0.01,quad,0.0014701920720321577
+quadratic,exact,300,4,1,floor c0=0.02,quad,0.0014701920720321577
+quadratic,exact,300,4,1,floor c0=0.05,quad,0.0014701920720321577
+quadratic,exact,300,4,1,noise_scale,quad,0.0014701920720321577
+quadratic,exact,300,4,1,signal_only,quad,0.0014701920720321577
+quadratic,exact,300,4,2,floor c0=0.005,quad,0.002955003040629822
+quadratic,exact,300,4,2,floor c0=0.01,quad,0.002955003040629822
+quadratic,exact,300,4,2,floor c0=0.02,quad,0.002955003040629822
+quadratic,exact,300,4,2,floor c0=0.05,quad,0.002955003040629822
+quadratic,exact,300,4,2,noise_scale,quad,0.002955003040629822
+quadratic,exact,300,4,2,signal_only,quad,0.002955003040629822
+quadratic,exact,300,4,3,floor c0=0.005,quad,0.0007339894012237123
+quadratic,exact,300,4,3,floor c0=0.01,quad,0.0007339894012237123
+quadratic,exact,300,4,3,floor c0=0.02,quad,0.0007339894012237123
+quadratic,exact,300,4,3,floor c0=0.05,quad,0.0007339894012237123
+quadratic,exact,300,4,3,noise_scale,quad,0.0007339894012237123
+quadratic,exact,300,4,3,signal_only,quad,0.0007339894012237123
+quadratic,exact,300,16,0,floor c0=0.005,quad,0.0003432186059564223
+quadratic,exact,300,16,0,floor c0=0.01,quad,0.0003432186059564223
+quadratic,exact,300,16,0,floor c0=0.02,quad,0.0003432186059564223
+quadratic,exact,300,16,0,floor c0=0.05,quad,0.0003432186059564223
+quadratic,exact,300,16,0,noise_scale,quad,0.0003432186059564223
+quadratic,exact,300,16,0,signal_only,quad,0.0003432186059564223
+quadratic,exact,300,16,1,floor c0=0.005,quad,0.00039390987908880426
+quadratic,exact,300,16,1,floor c0=0.01,quad,0.00039390987908880426
+quadratic,exact,300,16,1,floor c0=0.02,quad,0.00039390987908880426
+quadratic,exact,300,16,1,floor c0=0.05,quad,0.00039390987908880426
+quadratic,exact,300,16,1,noise_scale,quad,0.00039390987908880426
+quadratic,exact,300,16,1,signal_only,quad,0.00039390987908880426
+quadratic,exact,300,16,2,floor c0=0.005,quad,0.001638379052257153
+quadratic,exact,300,16,2,floor c0=0.01,quad,0.001638379052257153
+quadratic,exact,300,16,2,floor c0=0.02,quad,0.001638379052257153
+quadratic,exact,300,16,2,floor c0=0.05,quad,0.001638379052257153
+quadratic,exact,300,16,2,noise_scale,quad,0.001638379052257153
+quadratic,exact,300,16,2,signal_only,quad,0.001638379052257153
+quadratic,exact,300,16,3,floor c0=0.005,quad,0.002131446284125917
+quadratic,exact,300,16,3,floor c0=0.01,quad,0.002131446284125917
+quadratic,exact,300,16,3,floor c0=0.02,quad,0.002131446284125917
+quadratic,exact,300,16,3,floor c0=0.05,quad,0.002131446284125917
+quadratic,exact,300,16,3,noise_scale,quad,0.002131446284125917
+quadratic,exact,300,16,3,signal_only,quad,0.002131446284125917
+quadratic,exact,1000,4,0,floor c0=0.005,quad,0.0012572046821166824
+quadratic,exact,1000,4,0,floor c0=0.01,quad,0.0012572046821166824
+quadratic,exact,1000,4,0,floor c0=0.02,quad,0.0012572046821166824
+quadratic,exact,1000,4,0,floor c0=0.05,quad,0.0012572046821166824
+quadratic,exact,1000,4,0,noise_scale,quad,0.0012572046821166824
+quadratic,exact,1000,4,0,signal_only,quad,0.0012572046821166824
+quadratic,exact,1000,4,1,floor c0=0.005,quad,0.0019316612814404288
+quadratic,exact,1000,4,1,floor c0=0.01,quad,0.0019316612814404288
+quadratic,exact,1000,4,1,floor c0=0.02,quad,0.0019316612814404288
+quadratic,exact,1000,4,1,floor c0=0.05,quad,0.0019316612814404288
+quadratic,exact,1000,4,1,noise_scale,quad,0.0019316612814404288
+quadratic,exact,1000,4,1,signal_only,quad,0.0019316612814404288
+quadratic,exact,1000,4,2,floor c0=0.005,quad,0.001052725723342007
+quadratic,exact,1000,4,2,floor c0=0.01,quad,0.001052725723342007
+quadratic,exact,1000,4,2,floor c0=0.02,quad,0.001052725723342007
+quadratic,exact,1000,4,2,floor c0=0.05,quad,0.001052725723342007
+quadratic,exact,1000,4,2,noise_scale,quad,0.001052725723342007
+quadratic,exact,1000,4,2,signal_only,quad,0.001052725723342007
+quadratic,exact,1000,4,3,floor c0=0.005,quad,0.00012343915131904755
+quadratic,exact,1000,4,3,floor c0=0.01,quad,0.00012343915131904755
+quadratic,exact,1000,4,3,floor c0=0.02,quad,0.00012343915131904755
+quadratic,exact,1000,4,3,floor c0=0.05,quad,0.00012343915131904755
+quadratic,exact,1000,4,3,noise_scale,quad,0.00012343915131904755
+quadratic,exact,1000,4,3,signal_only,quad,0.00012343915131904755
+quadratic,exact,1000,16,0,floor c0=0.005,quad,7.22046855214898e-05
+quadratic,exact,1000,16,0,floor c0=0.01,quad,7.22046855214898e-05
+quadratic,exact,1000,16,0,floor c0=0.02,quad,7.22046855214898e-05
+quadratic,exact,1000,16,0,floor c0=0.05,quad,7.22046855214898e-05
+quadratic,exact,1000,16,0,noise_scale,quad,7.22046855214898e-05
+quadratic,exact,1000,16,0,signal_only,quad,7.22046855214898e-05
+quadratic,exact,1000,16,1,floor c0=0.005,quad,9.273558190860637e-05
+quadratic,exact,1000,16,1,floor c0=0.01,quad,9.273558190860637e-05
+quadratic,exact,1000,16,1,floor c0=0.02,quad,9.273558190860637e-05
+quadratic,exact,1000,16,1,floor c0=0.05,quad,9.273558190860637e-05
+quadratic,exact,1000,16,1,noise_scale,quad,9.273558190860637e-05
+quadratic,exact,1000,16,1,signal_only,quad,9.273558190860637e-05
+quadratic,exact,1000,16,2,floor c0=0.005,quad,0.00011383554988317756
+quadratic,exact,1000,16,2,floor c0=0.01,quad,0.00011383554988317756
+quadratic,exact,1000,16,2,floor c0=0.02,quad,0.00011383554988317756
+quadratic,exact,1000,16,2,floor c0=0.05,quad,0.00011383554988317756
+quadratic,exact,1000,16,2,noise_scale,quad,0.00011383554988317756
+quadratic,exact,1000,16,2,signal_only,quad,0.00011383554988317756
+quadratic,exact,1000,16,3,floor c0=0.005,quad,0.0001454313441861919
+quadratic,exact,1000,16,3,floor c0=0.01,quad,0.0001454313441861919
+quadratic,exact,1000,16,3,floor c0=0.02,quad,0.0001454313441861919
+quadratic,exact,1000,16,3,floor c0=0.05,quad,0.0001454313441861919
+quadratic,exact,1000,16,3,noise_scale,quad,0.0001454313441861919
+quadratic,exact,1000,16,3,signal_only,quad,0.0001454313441861919
+log,exact,300,4,0,floor c0=0.005,log,0.0009940024068681114
+log,exact,300,4,0,floor c0=0.01,log,0.0009940024068681114
+log,exact,300,4,0,floor c0=0.02,log,0.0009940024068681114
+log,exact,300,4,0,floor c0=0.05,log,0.0009940024068681114
+log,exact,300,4,0,noise_scale,log,0.0009940024068681114
+log,exact,300,4,0,signal_only,log,0.0009940024068681114
+log,exact,300,4,1,floor c0=0.005,log,3.2637531455096314e-05
+log,exact,300,4,1,floor c0=0.01,log,3.2637531455096314e-05
+log,exact,300,4,1,floor c0=0.02,log,3.2637531455096314e-05
+log,exact,300,4,1,floor c0=0.05,log,3.2637531455096314e-05
+log,exact,300,4,1,noise_scale,log,3.2637531455096314e-05
+log,exact,300,4,1,signal_only,log,3.2637531455096314e-05
+log,exact,300,4,2,floor c0=0.005,log,0.004576348347674584
+log,exact,300,4,2,floor c0=0.01,log,0.004576348347674584
+log,exact,300,4,2,floor c0=0.02,log,0.004576348347674584
+log,exact,300,4,2,floor c0=0.05,log,0.004576348347674584
+log,exact,300,4,2,noise_scale,log,0.004576348347674584
+log,exact,300,4,2,signal_only,log,0.004576348347674584
+log,exact,300,4,3,floor c0=0.005,log,0.007840608145674105
+log,exact,300,4,3,floor c0=0.01,log,0.007840608145674105
+log,exact,300,4,3,floor c0=0.02,log,0.007840608145674105
+log,exact,300,4,3,floor c0=0.05,log,0.007840608145674105
+log,exact,300,4,3,noise_scale,log,0.007840608145674105
+log,exact,300,4,3,signal_only,log,0.007840608145674105
+log,exact,300,16,0,floor c0=0.005,log,8.292482095791846e-05
+log,exact,300,16,0,floor c0=0.01,log,8.292482095791846e-05
+log,exact,300,16,0,floor c0=0.02,log,8.292482095791846e-05
+log,exact,300,16,0,floor c0=0.05,log,8.292482095791846e-05
+log,exact,300,16,0,noise_scale,,
+log,exact,300,16,0,signal_only,log,8.292482095791846e-05
+log,exact,300,16,1,floor c0=0.005,log,0.00014636733402332433
+log,exact,300,16,1,floor c0=0.01,log,0.00014636733402332433
+log,exact,300,16,1,floor c0=0.02,log,0.00014636733402332433
+log,exact,300,16,1,floor c0=0.05,log,0.00014636733402332433
+log,exact,300,16,1,noise_scale,,
+log,exact,300,16,1,signal_only,log,0.00014636733402332433
+log,exact,300,16,2,floor c0=0.005,log,0.0004614647857181101
+log,exact,300,16,2,floor c0=0.01,log,0.0004614647857181101
+log,exact,300,16,2,floor c0=0.02,log,0.0004614647857181101
+log,exact,300,16,2,floor c0=0.05,log,0.0004614647857181101
+log,exact,300,16,2,noise_scale,log,0.0004614647857181101
+log,exact,300,16,2,signal_only,log,0.0004614647857181101
+log,exact,300,16,3,floor c0=0.005,log,0.0010502650230930085
+log,exact,300,16,3,floor c0=0.01,log,0.0010502650230930085
+log,exact,300,16,3,floor c0=0.02,log,0.0010502650230930085
+log,exact,300,16,3,floor c0=0.05,log,0.0010502650230930085
+log,exact,300,16,3,noise_scale,log,0.0010502650230930085
+log,exact,300,16,3,signal_only,log,0.0010502650230930085
+log,exact,1000,4,0,floor c0=0.005,log,0.00026234400720284284
+log,exact,1000,4,0,floor c0=0.01,log,0.00026234400720284284
+log,exact,1000,4,0,floor c0=0.02,log,0.00026234400720284284
+log,exact,1000,4,0,floor c0=0.05,log,0.00026234400720284284
+log,exact,1000,4,0,noise_scale,log,0.00026234400720284284
+log,exact,1000,4,0,signal_only,log,0.00026234400720284284
+log,exact,1000,4,1,floor c0=0.005,log,9.36459850520408e-05
+log,exact,1000,4,1,floor c0=0.01,log,9.36459850520408e-05
+log,exact,1000,4,1,floor c0=0.02,log,9.36459850520408e-05
+log,exact,1000,4,1,floor c0=0.05,log,9.36459850520408e-05
+log,exact,1000,4,1,noise_scale,log,9.36459850520408e-05
+log,exact,1000,4,1,signal_only,log,9.36459850520408e-05
+log,exact,1000,4,2,floor c0=0.005,log,0.0008365081926395626
+log,exact,1000,4,2,floor c0=0.01,log,0.0008365081926395626
+log,exact,1000,4,2,floor c0=0.02,log,0.0008365081926395626
+log,exact,1000,4,2,floor c0=0.05,log,0.0008365081926395626
+log,exact,1000,4,2,noise_scale,log,0.0008365081926395626
+log,exact,1000,4,2,signal_only,log,0.0008365081926395626
+log,exact,1000,4,3,floor c0=0.005,log,0.0001535769601660474
+log,exact,1000,4,3,floor c0=0.01,log,0.0001535769601660474
+log,exact,1000,4,3,floor c0=0.02,log,0.0001535769601660474
+log,exact,1000,4,3,floor c0=0.05,log,0.0001535769601660474
+log,exact,1000,4,3,noise_scale,log,0.0001535769601660474
+log,exact,1000,4,3,signal_only,log,0.0001535769601660474
+log,exact,1000,16,0,floor c0=0.005,log,5.7228828497116007e-05
+log,exact,1000,16,0,floor c0=0.01,log,5.7228828497116007e-05
+log,exact,1000,16,0,floor c0=0.02,log,5.7228828497116007e-05
+log,exact,1000,16,0,floor c0=0.05,log,5.7228828497116007e-05
+log,exact,1000,16,0,noise_scale,log,5.7228828497116007e-05
+log,exact,1000,16,0,signal_only,log,5.7228828497116007e-05
+log,exact,1000,16,1,floor c0=0.005,log,0.00018325544795030815
+log,exact,1000,16,1,floor c0=0.01,log,0.00018325544795030815
+log,exact,1000,16,1,floor c0=0.02,log,0.00018325544795030815
+log,exact,1000,16,1,floor c0=0.05,log,0.00018325544795030815
+log,exact,1000,16,1,noise_scale,log,0.00018325544795030815
+log,exact,1000,16,1,signal_only,log,0.00018325544795030815
+log,exact,1000,16,2,floor c0=0.005,log,3.891975321392717e-05
+log,exact,1000,16,2,floor c0=0.01,log,3.891975321392717e-05
+log,exact,1000,16,2,floor c0=0.02,log,3.891975321392717e-05
+log,exact,1000,16,2,floor c0=0.05,log,3.891975321392717e-05
+log,exact,1000,16,2,noise_scale,log,3.891975321392717e-05
+log,exact,1000,16,2,signal_only,log,3.891975321392717e-05
+log,exact,1000,16,3,floor c0=0.005,log,1.3467806832200082e-05
+log,exact,1000,16,3,floor c0=0.01,log,1.3467806832200082e-05
+log,exact,1000,16,3,floor c0=0.02,log,1.3467806832200082e-05
+log,exact,1000,16,3,floor c0=0.05,log,1.3467806832200082e-05
+log,exact,1000,16,3,noise_scale,log,1.3467806832200082e-05
+log,exact,1000,16,3,signal_only,log,1.3467806832200082e-05
+saturating,exact,300,4,0,floor c0=0.005,inv_sqrt,0.01584839500743088
+saturating,exact,300,4,0,floor c0=0.01,inv_sqrt,0.01584839500743088
+saturating,exact,300,4,0,floor c0=0.02,inv_sqrt,0.01584839500743088
+saturating,exact,300,4,0,floor c0=0.05,inv_sqrt,0.01584839500743088
+saturating,exact,300,4,0,noise_scale,sat,0.002212752400851024
+saturating,exact,300,4,0,signal_only,inv_sqrt,0.01584839500743088
+saturating,exact,300,4,1,floor c0=0.005,inv_sqrt,0.017361460540203114
+saturating,exact,300,4,1,floor c0=0.01,inv_sqrt,0.017361460540203114
+saturating,exact,300,4,1,floor c0=0.02,inv_sqrt,0.017361460540203114
+saturating,exact,300,4,1,floor c0=0.05,inv_sqrt,0.017361460540203114
+saturating,exact,300,4,1,noise_scale,,
+saturating,exact,300,4,1,signal_only,inv_sqrt,0.017361460540203114
+saturating,exact,300,4,2,floor c0=0.005,inv_sqrt,0.01895604201391942
+saturating,exact,300,4,2,floor c0=0.01,inv_sqrt,0.01895604201391942
+saturating,exact,300,4,2,floor c0=0.02,inv_sqrt,0.01895604201391942
+saturating,exact,300,4,2,floor c0=0.05,inv_sqrt,0.01895604201391942
+saturating,exact,300,4,2,noise_scale,inv_sqrt,0.01895604201391942
+saturating,exact,300,4,2,signal_only,inv_sqrt,0.01895604201391942
+saturating,exact,300,4,3,floor c0=0.005,inv,0.015639057116042753
+saturating,exact,300,4,3,floor c0=0.01,inv,0.015639057116042753
+saturating,exact,300,4,3,floor c0=0.02,inv,0.015639057116042753
+saturating,exact,300,4,3,floor c0=0.05,inv,0.015639057116042753
+saturating,exact,300,4,3,noise_scale,sat,0.0014242734169775835
+saturating,exact,300,4,3,signal_only,inv,0.015639057116042753
+saturating,exact,300,16,0,floor c0=0.005,inv_sqrt,0.014377974767256699
+saturating,exact,300,16,0,floor c0=0.01,inv_sqrt,0.014377974767256699
+saturating,exact,300,16,0,floor c0=0.02,inv_sqrt,0.014377974767256699
+saturating,exact,300,16,0,floor c0=0.05,inv_sqrt,0.014377974767256699
+saturating,exact,300,16,0,noise_scale,sat,0.0017103957919744072
+saturating,exact,300,16,0,signal_only,inv_sqrt,0.014377974767256699
+saturating,exact,300,16,1,floor c0=0.005,inv,0.015079894632596775
+saturating,exact,300,16,1,floor c0=0.01,inv,0.015079894632596775
+saturating,exact,300,16,1,floor c0=0.02,inv,0.015079894632596775
+saturating,exact,300,16,1,floor c0=0.05,inv,0.015079894632596775
+saturating,exact,300,16,1,noise_scale,sat,0.00038820631689793063
+saturating,exact,300,16,1,signal_only,inv,0.015079894632596775
+saturating,exact,300,16,2,floor c0=0.005,inv_sqrt,0.014468640701387188
+saturating,exact,300,16,2,floor c0=0.01,inv_sqrt,0.014468640701387188
+saturating,exact,300,16,2,floor c0=0.02,inv_sqrt,0.014468640701387188
+saturating,exact,300,16,2,floor c0=0.05,inv_sqrt,0.014468640701387188
+saturating,exact,300,16,2,noise_scale,sat,0.001409776175080266
+saturating,exact,300,16,2,signal_only,inv_sqrt,0.014468640701387188
+saturating,exact,300,16,3,floor c0=0.005,inv_sqrt,0.01463642492463337
+saturating,exact,300,16,3,floor c0=0.01,inv_sqrt,0.01463642492463337
+saturating,exact,300,16,3,floor c0=0.02,inv_sqrt,0.01463642492463337
+saturating,exact,300,16,3,floor c0=0.05,inv_sqrt,0.01463642492463337
+saturating,exact,300,16,3,noise_scale,,
+saturating,exact,300,16,3,signal_only,inv_sqrt,0.01463642492463337
+saturating,exact,1000,4,0,floor c0=0.005,inv_sqrt,0.017303695143136115
+saturating,exact,1000,4,0,floor c0=0.01,inv_sqrt,0.017303695143136115
+saturating,exact,1000,4,0,floor c0=0.02,inv_sqrt,0.017303695143136115
+saturating,exact,1000,4,0,floor c0=0.05,inv_sqrt,0.017303695143136115
+saturating,exact,1000,4,0,noise_scale,sat,0.003242170249180262
+saturating,exact,1000,4,0,signal_only,inv_sqrt,0.017303695143136115
+saturating,exact,1000,4,1,floor c0=0.005,inv,0.015141013184563243
+saturating,exact,1000,4,1,floor c0=0.01,inv,0.015141013184563243
+saturating,exact,1000,4,1,floor c0=0.02,inv,0.015141013184563243
+saturating,exact,1000,4,1,floor c0=0.05,inv,0.015141013184563243
+saturating,exact,1000,4,1,noise_scale,sat,0.0007073200321883736
+saturating,exact,1000,4,1,signal_only,inv,0.015141013184563243
+saturating,exact,1000,4,2,floor c0=0.005,inv,0.014210263251684105
+saturating,exact,1000,4,2,floor c0=0.01,inv,0.014210263251684105
+saturating,exact,1000,4,2,floor c0=0.02,inv,0.014210263251684105
+saturating,exact,1000,4,2,floor c0=0.05,inv,0.014210263251684105
+saturating,exact,1000,4,2,noise_scale,sat,0.0001695190175475846
+saturating,exact,1000,4,2,signal_only,inv,0.014210263251684105
+saturating,exact,1000,4,3,floor c0=0.005,inv,0.014805414271215012
+saturating,exact,1000,4,3,floor c0=0.01,inv,0.014805414271215012
+saturating,exact,1000,4,3,floor c0=0.02,inv,0.014805414271215012
+saturating,exact,1000,4,3,floor c0=0.05,inv,0.014805414271215012
+saturating,exact,1000,4,3,noise_scale,sat,0.0004692910618882871
+saturating,exact,1000,4,3,signal_only,inv,0.014805414271215012
+saturating,exact,1000,16,0,floor c0=0.005,inv,0.015119914506962043
+saturating,exact,1000,16,0,floor c0=0.01,inv,0.015119914506962043
+saturating,exact,1000,16,0,floor c0=0.02,inv,0.015119914506962043
+saturating,exact,1000,16,0,floor c0=0.05,inv,0.015119914506962043
+saturating,exact,1000,16,0,noise_scale,sat,0.00016000727133307026
+saturating,exact,1000,16,0,signal_only,inv,0.015119914506962043
+saturating,exact,1000,16,1,floor c0=0.005,inv,0.014316574818731281
+saturating,exact,1000,16,1,floor c0=0.01,inv,0.014316574818731281
+saturating,exact,1000,16,1,floor c0=0.02,inv,0.014316574818731281
+saturating,exact,1000,16,1,floor c0=0.05,inv,0.014316574818731281
+saturating,exact,1000,16,1,noise_scale,sat,0.0001350355634435363
+saturating,exact,1000,16,1,signal_only,inv,0.014316574818731281
+saturating,exact,1000,16,2,floor c0=0.005,inv,0.014361227364113697
+saturating,exact,1000,16,2,floor c0=0.01,inv,0.014361227364113697
+saturating,exact,1000,16,2,floor c0=0.02,inv,0.014361227364113697
+saturating,exact,1000,16,2,floor c0=0.05,inv,0.014361227364113697
+saturating,exact,1000,16,2,noise_scale,sat,0.0004193128793434115
+saturating,exact,1000,16,2,signal_only,inv,0.014361227364113697
+saturating,exact,1000,16,3,floor c0=0.005,inv,0.014742795898938364
+saturating,exact,1000,16,3,floor c0=0.01,inv,0.014742795898938364
+saturating,exact,1000,16,3,floor c0=0.02,inv,0.014742795898938364
+saturating,exact,1000,16,3,floor c0=0.05,inv,0.014742795898938364
+saturating,exact,1000,16,3,noise_scale,sat,0.00015211762207923533
+saturating,exact,1000,16,3,signal_only,inv,0.014742795898938364
+threshold,exact,300,4,0,floor c0=0.005,thr,0.0011284890802522745
+threshold,exact,300,4,0,floor c0=0.01,thr,0.0011284890802522745
+threshold,exact,300,4,0,floor c0=0.02,thr,0.0011284890802522745
+threshold,exact,300,4,0,floor c0=0.05,thr,0.0011284890802522745
+threshold,exact,300,4,0,noise_scale,thr,0.0011284890802522745
+threshold,exact,300,4,0,signal_only,thr,0.0011284890802522745
+threshold,exact,300,4,1,floor c0=0.005,thr,0.026780312359307345
+threshold,exact,300,4,1,floor c0=0.01,thr,0.026780312359307345
+threshold,exact,300,4,1,floor c0=0.02,thr,0.026780312359307345
+threshold,exact,300,4,1,floor c0=0.05,thr,0.026780312359307345
+threshold,exact,300,4,1,noise_scale,pw2,0.01950867389468633
+threshold,exact,300,4,1,signal_only,thr,0.026780312359307345
+threshold,exact,300,4,2,floor c0=0.005,thr,0.00026747250731356495
+threshold,exact,300,4,2,floor c0=0.01,thr,0.00026747250731356495
+threshold,exact,300,4,2,floor c0=0.02,thr,0.00026747250731356495
+threshold,exact,300,4,2,floor c0=0.05,thr,0.00026747250731356495
+threshold,exact,300,4,2,noise_scale,,
+threshold,exact,300,4,2,signal_only,thr,0.00026747250731356495
+threshold,exact,300,4,3,floor c0=0.005,thr,0.0014466832338371294
+threshold,exact,300,4,3,floor c0=0.01,thr,0.0014466832338371294
+threshold,exact,300,4,3,floor c0=0.02,thr,0.0014466832338371294
+threshold,exact,300,4,3,floor c0=0.05,thr,0.0014466832338371294
+threshold,exact,300,4,3,noise_scale,thr,0.0014466832338371294
+threshold,exact,300,4,3,signal_only,thr,0.0014466832338371294
+threshold,exact,300,16,0,floor c0=0.005,thr,0.006556368357419718
+threshold,exact,300,16,0,floor c0=0.01,thr,0.006556368357419718
+threshold,exact,300,16,0,floor c0=0.02,thr,0.006556368357419718
+threshold,exact,300,16,0,floor c0=0.05,thr,0.006556368357419718
+threshold,exact,300,16,0,noise_scale,,
+threshold,exact,300,16,0,signal_only,thr,0.006556368357419718
+threshold,exact,300,16,1,floor c0=0.005,thr,0.018408439310042057
+threshold,exact,300,16,1,floor c0=0.01,thr,0.018408439310042057
+threshold,exact,300,16,1,floor c0=0.02,thr,0.018408439310042057
+threshold,exact,300,16,1,floor c0=0.05,thr,0.018408439310042057
+threshold,exact,300,16,1,noise_scale,,
+threshold,exact,300,16,1,signal_only,thr,0.018408439310042057
+threshold,exact,300,16,2,floor c0=0.005,thr,0.006336671990022272
+threshold,exact,300,16,2,floor c0=0.01,thr,0.006336671990022272
+threshold,exact,300,16,2,floor c0=0.02,thr,0.006336671990022272
+threshold,exact,300,16,2,floor c0=0.05,thr,0.006336671990022272
+threshold,exact,300,16,2,noise_scale,,
+threshold,exact,300,16,2,signal_only,thr,0.006336671990022272
+threshold,exact,300,16,3,floor c0=0.005,thr,0.006335583519543741
+threshold,exact,300,16,3,floor c0=0.01,thr,0.006335583519543741
+threshold,exact,300,16,3,floor c0=0.02,thr,0.006335583519543741
+threshold,exact,300,16,3,floor c0=0.05,thr,0.006335583519543741
+threshold,exact,300,16,3,noise_scale,thr,0.006335583519543741
+threshold,exact,300,16,3,signal_only,thr,0.006335583519543741
+threshold,exact,1000,4,0,floor c0=0.005,thr,0.0014783729782686893
+threshold,exact,1000,4,0,floor c0=0.01,thr,0.0014783729782686893
+threshold,exact,1000,4,0,floor c0=0.02,thr,0.0014783729782686893
+threshold,exact,1000,4,0,floor c0=0.05,thr,0.0014783729782686893
+threshold,exact,1000,4,0,noise_scale,thr,0.0014783729782686893
+threshold,exact,1000,4,0,signal_only,thr,0.0014783729782686893
+threshold,exact,1000,4,1,floor c0=0.005,thr,0.0071254886887634
+threshold,exact,1000,4,1,floor c0=0.01,thr,0.0071254886887634
+threshold,exact,1000,4,1,floor c0=0.02,thr,0.0071254886887634
+threshold,exact,1000,4,1,floor c0=0.05,thr,0.0071254886887634
+threshold,exact,1000,4,1,noise_scale,thr,0.0071254886887634
+threshold,exact,1000,4,1,signal_only,thr,0.0071254886887634
+threshold,exact,1000,4,2,floor c0=0.005,thr,0.0011670656829138096
+threshold,exact,1000,4,2,floor c0=0.01,thr,0.0011670656829138096
+threshold,exact,1000,4,2,floor c0=0.02,thr,0.0011670656829138096
+threshold,exact,1000,4,2,floor c0=0.05,thr,0.0011670656829138096
+threshold,exact,1000,4,2,noise_scale,thr,0.0011670656829138096
+threshold,exact,1000,4,2,signal_only,thr,0.0011670656829138096
+threshold,exact,1000,4,3,floor c0=0.005,thr,0.006615518468079034
+threshold,exact,1000,4,3,floor c0=0.01,thr,0.006615518468079034
+threshold,exact,1000,4,3,floor c0=0.02,thr,0.006615518468079034
+threshold,exact,1000,4,3,floor c0=0.05,thr,0.006615518468079034
+threshold,exact,1000,4,3,noise_scale,thr,0.006615518468079034
+threshold,exact,1000,4,3,signal_only,thr,0.006615518468079034
+threshold,exact,1000,16,0,floor c0=0.005,thr,0.006510034431328068
+threshold,exact,1000,16,0,floor c0=0.01,thr,0.006510034431328068
+threshold,exact,1000,16,0,floor c0=0.02,thr,0.006510034431328068
+threshold,exact,1000,16,0,floor c0=0.05,thr,0.006510034431328068
+threshold,exact,1000,16,0,noise_scale,,
+threshold,exact,1000,16,0,signal_only,thr,0.006510034431328068
+threshold,exact,1000,16,1,floor c0=0.005,thr,0.01851194143169557
+threshold,exact,1000,16,1,floor c0=0.01,thr,0.01851194143169557
+threshold,exact,1000,16,1,floor c0=0.02,thr,0.01851194143169557
+threshold,exact,1000,16,1,floor c0=0.05,thr,0.01851194143169557
+threshold,exact,1000,16,1,noise_scale,,
+threshold,exact,1000,16,1,signal_only,thr,0.01851194143169557
+threshold,exact,1000,16,2,floor c0=0.005,thr,0.012865184578817815
+threshold,exact,1000,16,2,floor c0=0.01,thr,0.012865184578817815
+threshold,exact,1000,16,2,floor c0=0.02,thr,0.012865184578817815
+threshold,exact,1000,16,2,floor c0=0.05,thr,0.012865184578817815
+threshold,exact,1000,16,2,noise_scale,,
+threshold,exact,1000,16,2,signal_only,thr,0.012865184578817815
+threshold,exact,1000,16,3,floor c0=0.005,thr,0.006578263374637237
+threshold,exact,1000,16,3,floor c0=0.01,thr,0.006578263374637237
+threshold,exact,1000,16,3,floor c0=0.02,thr,0.006578263374637237
+threshold,exact,1000,16,3,floor c0=0.05,thr,0.006578263374637237
+threshold,exact,1000,16,3,noise_scale,thr,0.006578263374637237
+threshold,exact,1000,16,3,signal_only,thr,0.006578263374637237
+piecewise,exact,300,4,0,floor c0=0.005,sq,0.01663547519077995
+piecewise,exact,300,4,0,floor c0=0.01,sq,0.01663547519077995
+piecewise,exact,300,4,0,floor c0=0.02,sq,0.01663547519077995
+piecewise,exact,300,4,0,floor c0=0.05,sq,0.01663547519077995
+piecewise,exact,300,4,0,noise_scale,pw1,0.002735401356964956
+piecewise,exact,300,4,0,signal_only,sq,0.01663547519077995
+piecewise,exact,300,4,1,floor c0=0.005,sq,0.017702975008336855
+piecewise,exact,300,4,1,floor c0=0.01,sq,0.017702975008336855
+piecewise,exact,300,4,1,floor c0=0.02,sq,0.017702975008336855
+piecewise,exact,300,4,1,floor c0=0.05,sq,0.017702975008336855
+piecewise,exact,300,4,1,noise_scale,pw1,0.0062944462718663025
+piecewise,exact,300,4,1,signal_only,sq,0.017702975008336855
+piecewise,exact,300,4,2,floor c0=0.005,cube,0.016417668336196994
+piecewise,exact,300,4,2,floor c0=0.01,cube,0.016417668336196994
+piecewise,exact,300,4,2,floor c0=0.02,cube,0.016417668336196994
+piecewise,exact,300,4,2,floor c0=0.05,cube,0.016417668336196994
+piecewise,exact,300,4,2,noise_scale,pw1,0.005683286522012841
+piecewise,exact,300,4,2,signal_only,cube,0.016417668336196994
+piecewise,exact,300,4,3,floor c0=0.005,sq,0.01834920162979288
+piecewise,exact,300,4,3,floor c0=0.01,sq,0.01834920162979288
+piecewise,exact,300,4,3,floor c0=0.02,sq,0.01834920162979288
+piecewise,exact,300,4,3,floor c0=0.05,sq,0.01834920162979288
+piecewise,exact,300,4,3,noise_scale,pw1,0.0025396343678956543
+piecewise,exact,300,4,3,signal_only,sq,0.01834920162979288
+piecewise,exact,300,16,0,floor c0=0.005,cube,0.01073424564708212
+piecewise,exact,300,16,0,floor c0=0.01,cube,0.01073424564708212
+piecewise,exact,300,16,0,floor c0=0.02,cube,0.01073424564708212
+piecewise,exact,300,16,0,floor c0=0.05,cube,0.01073424564708212
+piecewise,exact,300,16,0,noise_scale,pw1,0.0011250661214012355
+piecewise,exact,300,16,0,signal_only,cube,0.01073424564708212
+piecewise,exact,300,16,1,floor c0=0.005,cube,0.011431058080623894
+piecewise,exact,300,16,1,floor c0=0.01,cube,0.011431058080623894
+piecewise,exact,300,16,1,floor c0=0.02,cube,0.011431058080623894
+piecewise,exact,300,16,1,floor c0=0.05,cube,0.011431058080623894
+piecewise,exact,300,16,1,noise_scale,pw1,0.0009785379952800786
+piecewise,exact,300,16,1,signal_only,cube,0.011431058080623894
+piecewise,exact,300,16,2,floor c0=0.005,cube,0.011537235315471343
+piecewise,exact,300,16,2,floor c0=0.01,cube,0.011537235315471343
+piecewise,exact,300,16,2,floor c0=0.02,cube,0.011537235315471343
+piecewise,exact,300,16,2,floor c0=0.05,cube,0.011537235315471343
+piecewise,exact,300,16,2,noise_scale,pw1,0.0002311681689529466
+piecewise,exact,300,16,2,signal_only,cube,0.011537235315471343
+piecewise,exact,300,16,3,floor c0=0.005,cube,0.011559056967483883
+piecewise,exact,300,16,3,floor c0=0.01,cube,0.011559056967483883
+piecewise,exact,300,16,3,floor c0=0.02,cube,0.011559056967483883
+piecewise,exact,300,16,3,floor c0=0.05,cube,0.011559056967483883
+piecewise,exact,300,16,3,noise_scale,,
+piecewise,exact,300,16,3,signal_only,cube,0.011559056967483883
+piecewise,exact,1000,4,0,floor c0=0.005,cube,0.010803308620075905
+piecewise,exact,1000,4,0,floor c0=0.01,cube,0.010803308620075905
+piecewise,exact,1000,4,0,floor c0=0.02,cube,0.010803308620075905
+piecewise,exact,1000,4,0,floor c0=0.05,cube,0.010803308620075905
+piecewise,exact,1000,4,0,noise_scale,pw1,0.0011211058228748417
+piecewise,exact,1000,4,0,signal_only,cube,0.010803308620075905
+piecewise,exact,1000,4,1,floor c0=0.005,cube,0.011049724120154862
+piecewise,exact,1000,4,1,floor c0=0.01,cube,0.011049724120154862
+piecewise,exact,1000,4,1,floor c0=0.02,cube,0.011049724120154862
+piecewise,exact,1000,4,1,floor c0=0.05,cube,0.011049724120154862
+piecewise,exact,1000,4,1,noise_scale,cube,0.011049724120154862
+piecewise,exact,1000,4,1,signal_only,cube,0.011049724120154862
+piecewise,exact,1000,4,2,floor c0=0.005,cube,0.011427115445950155
+piecewise,exact,1000,4,2,floor c0=0.01,cube,0.011427115445950155
+piecewise,exact,1000,4,2,floor c0=0.02,cube,0.011427115445950155
+piecewise,exact,1000,4,2,floor c0=0.05,cube,0.011427115445950155
+piecewise,exact,1000,4,2,noise_scale,quad,0.007149926056944768
+piecewise,exact,1000,4,2,signal_only,cube,0.011427115445950155
+piecewise,exact,1000,4,3,floor c0=0.005,sq,0.01792034481705168
+piecewise,exact,1000,4,3,floor c0=0.01,sq,0.01792034481705168
+piecewise,exact,1000,4,3,floor c0=0.02,sq,0.01792034481705168
+piecewise,exact,1000,4,3,floor c0=0.05,sq,0.01792034481705168
+piecewise,exact,1000,4,3,noise_scale,quad,0.008888964286019117
+piecewise,exact,1000,4,3,signal_only,sq,0.01792034481705168
+piecewise,exact,1000,16,0,floor c0=0.005,cube,0.010720618298957468
+piecewise,exact,1000,16,0,floor c0=0.01,cube,0.010720618298957468
+piecewise,exact,1000,16,0,floor c0=0.02,cube,0.010720618298957468
+piecewise,exact,1000,16,0,floor c0=0.05,cube,0.010720618298957468
+piecewise,exact,1000,16,0,noise_scale,pw1,0.00019757104142034506
+piecewise,exact,1000,16,0,signal_only,cube,0.010720618298957468
+piecewise,exact,1000,16,1,floor c0=0.005,cube,0.010851637036002951
+piecewise,exact,1000,16,1,floor c0=0.01,cube,0.010851637036002951
+piecewise,exact,1000,16,1,floor c0=0.02,cube,0.010851637036002951
+piecewise,exact,1000,16,1,floor c0=0.05,cube,0.010851637036002951
+piecewise,exact,1000,16,1,noise_scale,pw1,0.0003511056075284981
+piecewise,exact,1000,16,1,signal_only,cube,0.010851637036002951
+piecewise,exact,1000,16,2,floor c0=0.005,cube,0.010676207670185366
+piecewise,exact,1000,16,2,floor c0=0.01,cube,0.010676207670185366
+piecewise,exact,1000,16,2,floor c0=0.02,cube,0.010676207670185366
+piecewise,exact,1000,16,2,floor c0=0.05,cube,0.010676207670185366
+piecewise,exact,1000,16,2,noise_scale,pw1,0.0002140845388300991
+piecewise,exact,1000,16,2,signal_only,cube,0.010676207670185366
+piecewise,exact,1000,16,3,floor c0=0.005,cube,0.010779185998088203
+piecewise,exact,1000,16,3,floor c0=0.01,cube,0.010779185998088203
+piecewise,exact,1000,16,3,floor c0=0.02,cube,0.010779185998088203
+piecewise,exact,1000,16,3,floor c0=0.05,cube,0.010779185998088203
+piecewise,exact,1000,16,3,noise_scale,pw1,0.00011651374288076756
+piecewise,exact,1000,16,3,signal_only,cube,0.010779185998088203
+gompertz,near,300,4,0,floor c0=0.005,quad,0.015124014671913594
+gompertz,near,300,4,0,floor c0=0.01,quad,0.015124014671913594
+gompertz,near,300,4,0,floor c0=0.02,quad,0.015124014671913594
+gompertz,near,300,4,0,floor c0=0.05,quad,0.015124014671913594
+gompertz,near,300,4,0,noise_scale,,
+gompertz,near,300,4,0,signal_only,quad,0.015124014671913594
+gompertz,near,300,4,1,floor c0=0.005,quad,0.020000241409279265
+gompertz,near,300,4,1,floor c0=0.01,quad,0.020000241409279265
+gompertz,near,300,4,1,floor c0=0.02,quad,0.020000241409279265
+gompertz,near,300,4,1,floor c0=0.05,quad,0.020000241409279265
+gompertz,near,300,4,1,noise_scale,quad,0.020000241409279265
+gompertz,near,300,4,1,signal_only,quad,0.020000241409279265
+gompertz,near,300,4,2,floor c0=0.005,inv_sqrt,0.047440072300854876
+gompertz,near,300,4,2,floor c0=0.01,inv_sqrt,0.047440072300854876
+gompertz,near,300,4,2,floor c0=0.02,inv_sqrt,0.047440072300854876
+gompertz,near,300,4,2,floor c0=0.05,inv_sqrt,0.047440072300854876
+gompertz,near,300,4,2,noise_scale,pw1,0.007536989139805095
+gompertz,near,300,4,2,signal_only,inv_sqrt,0.047440072300854876
+gompertz,near,300,4,3,floor c0=0.005,quad,0.016428173123307934
+gompertz,near,300,4,3,floor c0=0.01,quad,0.016428173123307934
+gompertz,near,300,4,3,floor c0=0.02,quad,0.016428173123307934
+gompertz,near,300,4,3,floor c0=0.05,quad,0.016428173123307934
+gompertz,near,300,4,3,noise_scale,pw1,0.006885390952902622
+gompertz,near,300,4,3,signal_only,sat,0.019792668400962266
+gompertz,near,300,16,0,floor c0=0.005,quad,0.015539953259054148
+gompertz,near,300,16,0,floor c0=0.01,quad,0.015539953259054148
+gompertz,near,300,16,0,floor c0=0.02,quad,0.015539953259054148
+gompertz,near,300,16,0,floor c0=0.05,inv_sqrt,0.049196116797432826
+gompertz,near,300,16,0,noise_scale,,
+gompertz,near,300,16,0,signal_only,quad,0.015539953259054148
+gompertz,near,300,16,1,floor c0=0.005,quad,0.014934713002949
+gompertz,near,300,16,1,floor c0=0.01,quad,0.014934713002949
+gompertz,near,300,16,1,floor c0=0.02,quad,0.014934713002949
+gompertz,near,300,16,1,floor c0=0.05,quad,0.014934713002949
+gompertz,near,300,16,1,noise_scale,,
+gompertz,near,300,16,1,signal_only,quad,0.014934713002949
+gompertz,near,300,16,2,floor c0=0.005,quad,0.015733318934121665
+gompertz,near,300,16,2,floor c0=0.01,quad,0.015733318934121665
+gompertz,near,300,16,2,floor c0=0.02,quad,0.015733318934121665
+gompertz,near,300,16,2,floor c0=0.05,inv_sqrt,0.050133677693467195
+gompertz,near,300,16,2,noise_scale,,
+gompertz,near,300,16,2,signal_only,quad,0.015733318934121665
+gompertz,near,300,16,3,floor c0=0.005,quad,0.014906769121514464
+gompertz,near,300,16,3,floor c0=0.01,quad,0.014906769121514464
+gompertz,near,300,16,3,floor c0=0.02,quad,0.014906769121514464
+gompertz,near,300,16,3,floor c0=0.05,quad,0.014906769121514464
+gompertz,near,300,16,3,noise_scale,,
+gompertz,near,300,16,3,signal_only,quad,0.014906769121514464
+gompertz,near,1000,4,0,floor c0=0.005,quad,0.015375650709972074
+gompertz,near,1000,4,0,floor c0=0.01,quad,0.015375650709972074
+gompertz,near,1000,4,0,floor c0=0.02,quad,0.015375650709972074
+gompertz,near,1000,4,0,floor c0=0.05,inv_sqrt,0.04585533086374811
+gompertz,near,1000,4,0,noise_scale,pw1,0.005838394823038599
+gompertz,near,1000,4,0,signal_only,quad,0.015375650709972074
+gompertz,near,1000,4,1,floor c0=0.005,quad,0.01513277149729129
+gompertz,near,1000,4,1,floor c0=0.01,quad,0.01513277149729129
+gompertz,near,1000,4,1,floor c0=0.02,quad,0.01513277149729129
+gompertz,near,1000,4,1,floor c0=0.05,inv_sqrt,0.047123390328825135
+gompertz,near,1000,4,1,noise_scale,pw1,0.005920402794168422
+gompertz,near,1000,4,1,signal_only,quad,0.01513277149729129
+gompertz,near,1000,4,2,floor c0=0.005,quad,0.015814715461806503
+gompertz,near,1000,4,2,floor c0=0.01,quad,0.015814715461806503
+gompertz,near,1000,4,2,floor c0=0.02,quad,0.015814715461806503
+gompertz,near,1000,4,2,floor c0=0.05,inv_sqrt,0.046252115704383034
+gompertz,near,1000,4,2,noise_scale,pw1,0.005232299232054996
+gompertz,near,1000,4,2,signal_only,quad,0.015814715461806503
+gompertz,near,1000,4,3,floor c0=0.005,quad,0.015514358056601531
+gompertz,near,1000,4,3,floor c0=0.01,quad,0.015514358056601531
+gompertz,near,1000,4,3,floor c0=0.02,quad,0.015514358056601531
+gompertz,near,1000,4,3,floor c0=0.05,quad,0.015514358056601531
+gompertz,near,1000,4,3,noise_scale,pw1,0.005705274157238024
+gompertz,near,1000,4,3,signal_only,quad,0.015514358056601531
+gompertz,near,1000,16,0,floor c0=0.005,quad,0.015027856948577178
+gompertz,near,1000,16,0,floor c0=0.01,quad,0.015027856948577178
+gompertz,near,1000,16,0,floor c0=0.02,quad,0.015027856948577178
+gompertz,near,1000,16,0,floor c0=0.05,quad,0.015027856948577178
+gompertz,near,1000,16,0,noise_scale,,
+gompertz,near,1000,16,0,signal_only,quad,0.015027856948577178
+gompertz,near,1000,16,1,floor c0=0.005,quad,0.015271865975225753
+gompertz,near,1000,16,1,floor c0=0.01,quad,0.015271865975225753
+gompertz,near,1000,16,1,floor c0=0.02,quad,0.015271865975225753
+gompertz,near,1000,16,1,floor c0=0.05,quad,0.015271865975225753
+gompertz,near,1000,16,1,noise_scale,,
+gompertz,near,1000,16,1,signal_only,quad,0.015271865975225753
+gompertz,near,1000,16,2,floor c0=0.005,quad,0.014863417949731688
+gompertz,near,1000,16,2,floor c0=0.01,quad,0.014863417949731688
+gompertz,near,1000,16,2,floor c0=0.02,quad,0.014863417949731688
+gompertz,near,1000,16,2,floor c0=0.05,inv_sqrt,0.04623334659642976
+gompertz,near,1000,16,2,noise_scale,,
+gompertz,near,1000,16,2,signal_only,quad,0.014863417949731688
+gompertz,near,1000,16,3,floor c0=0.005,quad,0.014878526388255197
+gompertz,near,1000,16,3,floor c0=0.01,quad,0.014878526388255197
+gompertz,near,1000,16,3,floor c0=0.02,quad,0.014878526388255197
+gompertz,near,1000,16,3,floor c0=0.05,quad,0.014878526388255197
+gompertz,near,1000,16,3,noise_scale,,
+gompertz,near,1000,16,3,signal_only,quad,0.014878526388255197
+michaelis_menten,near,300,4,0,floor c0=0.005,inv,0.006076173985536815
+michaelis_menten,near,300,4,0,floor c0=0.01,inv,0.006076173985536815
+michaelis_menten,near,300,4,0,floor c0=0.02,inv,0.006076173985536815
+michaelis_menten,near,300,4,0,floor c0=0.05,inv,0.006076173985536815
+michaelis_menten,near,300,4,0,noise_scale,inv,0.006076173985536815
+michaelis_menten,near,300,4,0,signal_only,inv,0.006076173985536815
+michaelis_menten,near,300,4,1,floor c0=0.005,inv,0.00813526065495018
+michaelis_menten,near,300,4,1,floor c0=0.01,inv,0.00813526065495018
+michaelis_menten,near,300,4,1,floor c0=0.02,inv,0.00813526065495018
+michaelis_menten,near,300,4,1,floor c0=0.05,inv,0.00813526065495018
+michaelis_menten,near,300,4,1,noise_scale,inv,0.00813526065495018
+michaelis_menten,near,300,4,1,signal_only,inv,0.00813526065495018
+michaelis_menten,near,300,4,2,floor c0=0.005,inv,0.006334907769380273
+michaelis_menten,near,300,4,2,floor c0=0.01,inv,0.006334907769380273
+michaelis_menten,near,300,4,2,floor c0=0.02,inv,0.006334907769380273
+michaelis_menten,near,300,4,2,floor c0=0.05,inv,0.006334907769380273
+michaelis_menten,near,300,4,2,noise_scale,sat,0.00725750241945369
+michaelis_menten,near,300,4,2,signal_only,inv,0.006334907769380273
+michaelis_menten,near,300,4,3,floor c0=0.005,inv_sqrt,0.007835124085007708
+michaelis_menten,near,300,4,3,floor c0=0.01,inv_sqrt,0.007835124085007708
+michaelis_menten,near,300,4,3,floor c0=0.02,inv_sqrt,0.007835124085007708
+michaelis_menten,near,300,4,3,floor c0=0.05,inv_sqrt,0.007835124085007708
+michaelis_menten,near,300,4,3,noise_scale,inv_sqrt,0.007835124085007708
+michaelis_menten,near,300,4,3,signal_only,inv_sqrt,0.007835124085007708
+michaelis_menten,near,300,16,0,floor c0=0.005,inv,0.005427572446754683
+michaelis_menten,near,300,16,0,floor c0=0.01,inv,0.005427572446754683
+michaelis_menten,near,300,16,0,floor c0=0.02,inv,0.005427572446754683
+michaelis_menten,near,300,16,0,floor c0=0.05,inv,0.005427572446754683
+michaelis_menten,near,300,16,0,noise_scale,,
+michaelis_menten,near,300,16,0,signal_only,inv,0.005427572446754683
+michaelis_menten,near,300,16,1,floor c0=0.005,inv,0.006574678497525889
+michaelis_menten,near,300,16,1,floor c0=0.01,inv,0.006574678497525889
+michaelis_menten,near,300,16,1,floor c0=0.02,inv,0.006574678497525889
+michaelis_menten,near,300,16,1,floor c0=0.05,inv,0.006574678497525889
+michaelis_menten,near,300,16,1,noise_scale,,
+michaelis_menten,near,300,16,1,signal_only,inv,0.006574678497525889
+michaelis_menten,near,300,16,2,floor c0=0.005,inv,0.006402234769938151
+michaelis_menten,near,300,16,2,floor c0=0.01,inv,0.006402234769938151
+michaelis_menten,near,300,16,2,floor c0=0.02,inv,0.006402234769938151
+michaelis_menten,near,300,16,2,floor c0=0.05,inv,0.006402234769938151
+michaelis_menten,near,300,16,2,noise_scale,inv,0.006402234769938151
+michaelis_menten,near,300,16,2,signal_only,inv,0.006402234769938151
+michaelis_menten,near,300,16,3,floor c0=0.005,inv_sqrt,0.005749080968545134
+michaelis_menten,near,300,16,3,floor c0=0.01,inv_sqrt,0.005749080968545134
+michaelis_menten,near,300,16,3,floor c0=0.02,inv_sqrt,0.005749080968545134
+michaelis_menten,near,300,16,3,floor c0=0.05,inv_sqrt,0.005749080968545134
+michaelis_menten,near,300,16,3,noise_scale,,
+michaelis_menten,near,300,16,3,signal_only,inv_sqrt,0.005749080968545134
+michaelis_menten,near,1000,4,0,floor c0=0.005,inv_sqrt,0.007234352914857169
+michaelis_menten,near,1000,4,0,floor c0=0.01,inv_sqrt,0.007234352914857169
+michaelis_menten,near,1000,4,0,floor c0=0.02,inv_sqrt,0.007234352914857169
+michaelis_menten,near,1000,4,0,floor c0=0.05,inv_sqrt,0.007234352914857169
+michaelis_menten,near,1000,4,0,noise_scale,,
+michaelis_menten,near,1000,4,0,signal_only,inv_sqrt,0.007234352914857169
+michaelis_menten,near,1000,4,1,floor c0=0.005,inv_sqrt,0.008289266380065604
+michaelis_menten,near,1000,4,1,floor c0=0.01,inv_sqrt,0.008289266380065604
+michaelis_menten,near,1000,4,1,floor c0=0.02,inv_sqrt,0.008289266380065604
+michaelis_menten,near,1000,4,1,floor c0=0.05,inv_sqrt,0.008289266380065604
+michaelis_menten,near,1000,4,1,noise_scale,inv_sqrt,0.008289266380065604
+michaelis_menten,near,1000,4,1,signal_only,inv_sqrt,0.008289266380065604
+michaelis_menten,near,1000,4,2,floor c0=0.005,inv_sqrt,0.0075917519958817155
+michaelis_menten,near,1000,4,2,floor c0=0.01,inv_sqrt,0.0075917519958817155
+michaelis_menten,near,1000,4,2,floor c0=0.02,inv_sqrt,0.0075917519958817155
+michaelis_menten,near,1000,4,2,floor c0=0.05,inv_sqrt,0.0075917519958817155
+michaelis_menten,near,1000,4,2,noise_scale,inv_sqrt,0.0075917519958817155
+michaelis_menten,near,1000,4,2,signal_only,inv_sqrt,0.0075917519958817155
+michaelis_menten,near,1000,4,3,floor c0=0.005,inv_sqrt,0.008285881393906807
+michaelis_menten,near,1000,4,3,floor c0=0.01,inv_sqrt,0.008285881393906807
+michaelis_menten,near,1000,4,3,floor c0=0.02,inv_sqrt,0.008285881393906807
+michaelis_menten,near,1000,4,3,floor c0=0.05,inv_sqrt,0.008285881393906807
+michaelis_menten,near,1000,4,3,noise_scale,inv_sqrt,0.008285881393906807
+michaelis_menten,near,1000,4,3,signal_only,inv_sqrt,0.008285881393906807
+michaelis_menten,near,1000,16,0,floor c0=0.005,inv,0.005204569230221889
+michaelis_menten,near,1000,16,0,floor c0=0.01,inv,0.005204569230221889
+michaelis_menten,near,1000,16,0,floor c0=0.02,inv,0.005204569230221889
+michaelis_menten,near,1000,16,0,floor c0=0.05,inv,0.005204569230221889
+michaelis_menten,near,1000,16,0,noise_scale,,
+michaelis_menten,near,1000,16,0,signal_only,inv,0.005204569230221889
+michaelis_menten,near,1000,16,1,floor c0=0.005,inv,0.005125917674703229
+michaelis_menten,near,1000,16,1,floor c0=0.01,inv,0.005125917674703229
+michaelis_menten,near,1000,16,1,floor c0=0.02,inv,0.005125917674703229
+michaelis_menten,near,1000,16,1,floor c0=0.05,inv,0.005125917674703229
+michaelis_menten,near,1000,16,1,noise_scale,,
+michaelis_menten,near,1000,16,1,signal_only,inv,0.005125917674703229
+michaelis_menten,near,1000,16,2,floor c0=0.005,inv,0.005407747637673225
+michaelis_menten,near,1000,16,2,floor c0=0.01,inv,0.005407747637673225
+michaelis_menten,near,1000,16,2,floor c0=0.02,inv,0.005407747637673225
+michaelis_menten,near,1000,16,2,floor c0=0.05,inv,0.005407747637673225
+michaelis_menten,near,1000,16,2,noise_scale,,
+michaelis_menten,near,1000,16,2,signal_only,inv,0.005407747637673225
+michaelis_menten,near,1000,16,3,floor c0=0.005,inv_sqrt,0.006810260751109326
+michaelis_menten,near,1000,16,3,floor c0=0.01,inv_sqrt,0.006810260751109326
+michaelis_menten,near,1000,16,3,floor c0=0.02,inv_sqrt,0.006810260751109326
+michaelis_menten,near,1000,16,3,floor c0=0.05,inv_sqrt,0.006810260751109326
+michaelis_menten,near,1000,16,3,noise_scale,,
+michaelis_menten,near,1000,16,3,signal_only,inv_sqrt,0.006810260751109326
+log_shift,near,300,4,0,floor c0=0.005,log,0.00526233899073707
+log_shift,near,300,4,0,floor c0=0.01,log,0.00526233899073707
+log_shift,near,300,4,0,floor c0=0.02,log,0.00526233899073707
+log_shift,near,300,4,0,floor c0=0.05,log,0.00526233899073707
+log_shift,near,300,4,0,noise_scale,log,0.00526233899073707
+log_shift,near,300,4,0,signal_only,log,0.00526233899073707
+log_shift,near,300,4,1,floor c0=0.005,linear,0.0487337093153132
+log_shift,near,300,4,1,floor c0=0.01,linear,0.0487337093153132
+log_shift,near,300,4,1,floor c0=0.02,linear,0.0487337093153132
+log_shift,near,300,4,1,floor c0=0.05,linear,0.0487337093153132
+log_shift,near,300,4,1,noise_scale,sqrt,0.008590594111600272
+log_shift,near,300,4,1,signal_only,linear,0.0487337093153132
+log_shift,near,300,4,2,floor c0=0.005,log,0.005056845769094612
+log_shift,near,300,4,2,floor c0=0.01,log,0.005056845769094612
+log_shift,near,300,4,2,floor c0=0.02,log,0.005056845769094612
+log_shift,near,300,4,2,floor c0=0.05,log,0.005056845769094612
+log_shift,near,300,4,2,noise_scale,log,0.005056845769094612
+log_shift,near,300,4,2,signal_only,log,0.005056845769094612
+log_shift,near,300,4,3,floor c0=0.005,sqrt,0.009724852158515263
+log_shift,near,300,4,3,floor c0=0.01,sqrt,0.009724852158515263
+log_shift,near,300,4,3,floor c0=0.02,sqrt,0.009724852158515263
+log_shift,near,300,4,3,floor c0=0.05,sqrt,0.009724852158515263
+log_shift,near,300,4,3,noise_scale,quad,0.005592727197223754
+log_shift,near,300,4,3,signal_only,sqrt,0.009724852158515263
+log_shift,near,300,16,0,floor c0=0.005,log,0.0036923572025523736
+log_shift,near,300,16,0,floor c0=0.01,log,0.0036923572025523736
+log_shift,near,300,16,0,floor c0=0.02,log,0.0036923572025523736
+log_shift,near,300,16,0,floor c0=0.05,log,0.0036923572025523736
+log_shift,near,300,16,0,noise_scale,sat,0.0019394055801317473
+log_shift,near,300,16,0,signal_only,log,0.0036923572025523736
+log_shift,near,300,16,1,floor c0=0.005,linear,0.04763791167161271
+log_shift,near,300,16,1,floor c0=0.01,linear,0.04763791167161271
+log_shift,near,300,16,1,floor c0=0.02,linear,0.04763791167161271
+log_shift,near,300,16,1,floor c0=0.05,linear,0.04763791167161271
+log_shift,near,300,16,1,noise_scale,sat,0.0015635426229194407
+log_shift,near,300,16,1,signal_only,linear,0.04763791167161271
+log_shift,near,300,16,2,floor c0=0.005,log,0.003763209743481301
+log_shift,near,300,16,2,floor c0=0.01,log,0.003763209743481301
+log_shift,near,300,16,2,floor c0=0.02,log,0.003763209743481301
+log_shift,near,300,16,2,floor c0=0.05,log,0.003763209743481301
+log_shift,near,300,16,2,noise_scale,sat,0.001993566556196037
+log_shift,near,300,16,2,signal_only,log,0.003763209743481301
+log_shift,near,300,16,3,floor c0=0.005,sqrt,0.008413429941256267
+log_shift,near,300,16,3,floor c0=0.01,linear,0.048461647480859384
+log_shift,near,300,16,3,floor c0=0.02,linear,0.048461647480859384
+log_shift,near,300,16,3,floor c0=0.05,linear,0.048461647480859384
+log_shift,near,300,16,3,noise_scale,pw1,0.004786313525740511
+log_shift,near,300,16,3,signal_only,sqrt,0.008413429941256267
+log_shift,near,1000,4,0,floor c0=0.005,log,0.00356475887293568
+log_shift,near,1000,4,0,floor c0=0.01,log,0.00356475887293568
+log_shift,near,1000,4,0,floor c0=0.02,log,0.00356475887293568
+log_shift,near,1000,4,0,floor c0=0.05,linear,0.04789052362304296
+log_shift,near,1000,4,0,noise_scale,log,0.00356475887293568
+log_shift,near,1000,4,0,signal_only,log,0.00356475887293568
+log_shift,near,1000,4,1,floor c0=0.005,log,0.0033854251084193803
+log_shift,near,1000,4,1,floor c0=0.01,log,0.0033854251084193803
+log_shift,near,1000,4,1,floor c0=0.02,log,0.0033854251084193803
+log_shift,near,1000,4,1,floor c0=0.05,log,0.0033854251084193803
+log_shift,near,1000,4,1,noise_scale,log,0.0033854251084193803
+log_shift,near,1000,4,1,signal_only,log,0.0033854251084193803
+log_shift,near,1000,4,2,floor c0=0.005,log,0.0038815789478855774
+log_shift,near,1000,4,2,floor c0=0.01,log,0.0038815789478855774
+log_shift,near,1000,4,2,floor c0=0.02,log,0.0038815789478855774
+log_shift,near,1000,4,2,floor c0=0.05,log,0.0038815789478855774
+log_shift,near,1000,4,2,noise_scale,log,0.0038815789478855774
+log_shift,near,1000,4,2,signal_only,log,0.0038815789478855774
+log_shift,near,1000,4,3,floor c0=0.005,log,0.003552743997298981
+log_shift,near,1000,4,3,floor c0=0.01,log,0.003552743997298981
+log_shift,near,1000,4,3,floor c0=0.02,log,0.003552743997298981
+log_shift,near,1000,4,3,floor c0=0.05,log,0.003552743997298981
+log_shift,near,1000,4,3,noise_scale,log,0.003552743997298981
+log_shift,near,1000,4,3,signal_only,log,0.003552743997298981
+log_shift,near,1000,16,0,floor c0=0.005,log,0.0034034995281594324
+log_shift,near,1000,16,0,floor c0=0.01,log,0.0034034995281594324
+log_shift,near,1000,16,0,floor c0=0.02,linear,0.047743150888299495
+log_shift,near,1000,16,0,floor c0=0.05,linear,0.047743150888299495
+log_shift,near,1000,16,0,noise_scale,sat,0.0011637361514081216
+log_shift,near,1000,16,0,signal_only,log,0.0034034995281594324
+log_shift,near,1000,16,1,floor c0=0.005,log,0.0033101271723191394
+log_shift,near,1000,16,1,floor c0=0.01,log,0.0033101271723191394
+log_shift,near,1000,16,1,floor c0=0.02,log,0.0033101271723191394
+log_shift,near,1000,16,1,floor c0=0.05,log,0.0033101271723191394
+log_shift,near,1000,16,1,noise_scale,,
+log_shift,near,1000,16,1,signal_only,log,0.0033101271723191394
+log_shift,near,1000,16,2,floor c0=0.005,log,0.0035764560103182224
+log_shift,near,1000,16,2,floor c0=0.01,log,0.0035764560103182224
+log_shift,near,1000,16,2,floor c0=0.02,log,0.0035764560103182224
+log_shift,near,1000,16,2,floor c0=0.05,log,0.0035764560103182224
+log_shift,near,1000,16,2,noise_scale,sat,0.0011062594067319086
+log_shift,near,1000,16,2,signal_only,log,0.0035764560103182224
+log_shift,near,1000,16,3,floor c0=0.005,log,0.0036529652697340404
+log_shift,near,1000,16,3,floor c0=0.01,log,0.0036529652697340404
+log_shift,near,1000,16,3,floor c0=0.02,log,0.0036529652697340404
+log_shift,near,1000,16,3,floor c0=0.05,log,0.0036529652697340404
+log_shift,near,1000,16,3,noise_scale,,
+log_shift,near,1000,16,3,signal_only,log,0.0036529652697340404
+exp_growth,near,300,4,0,floor c0=0.005,cube,0.002679445853938675
+exp_growth,near,300,4,0,floor c0=0.01,cube,0.002679445853938675
+exp_growth,near,300,4,0,floor c0=0.02,cube,0.002679445853938675
+exp_growth,near,300,4,0,floor c0=0.05,cube,0.002679445853938675
+exp_growth,near,300,4,0,noise_scale,cube,0.002679445853938675
+exp_growth,near,300,4,0,signal_only,cube,0.002679445853938675
+exp_growth,near,300,4,1,floor c0=0.005,cube,0.0037578332491339976
+exp_growth,near,300,4,1,floor c0=0.01,cube,0.0037578332491339976
+exp_growth,near,300,4,1,floor c0=0.02,cube,0.0037578332491339976
+exp_growth,near,300,4,1,floor c0=0.05,cube,0.0037578332491339976
+exp_growth,near,300,4,1,noise_scale,,
+exp_growth,near,300,4,1,signal_only,cube,0.0037578332491339976
+exp_growth,near,300,4,2,floor c0=0.005,cube,0.004674875855507608
+exp_growth,near,300,4,2,floor c0=0.01,cube,0.004674875855507608
+exp_growth,near,300,4,2,floor c0=0.02,cube,0.004674875855507608
+exp_growth,near,300,4,2,floor c0=0.05,cube,0.004674875855507608
+exp_growth,near,300,4,2,noise_scale,,
+exp_growth,near,300,4,2,signal_only,cube,0.004674875855507608
+exp_growth,near,300,4,3,floor c0=0.005,cube,0.0019440891099938079
+exp_growth,near,300,4,3,floor c0=0.01,cube,0.0019440891099938079
+exp_growth,near,300,4,3,floor c0=0.02,cube,0.0019440891099938079
+exp_growth,near,300,4,3,floor c0=0.05,cube,0.0019440891099938079
+exp_growth,near,300,4,3,noise_scale,,
+exp_growth,near,300,4,3,signal_only,cube,0.0019440891099938079
+exp_growth,near,300,16,0,floor c0=0.005,cube,0.0029991445605338585
+exp_growth,near,300,16,0,floor c0=0.01,cube,0.0029991445605338585
+exp_growth,near,300,16,0,floor c0=0.02,cube,0.0029991445605338585
+exp_growth,near,300,16,0,floor c0=0.05,cube,0.0029991445605338585
+exp_growth,near,300,16,0,noise_scale,cube,0.0029991445605338585
+exp_growth,near,300,16,0,signal_only,cube,0.0029991445605338585
+exp_growth,near,300,16,1,floor c0=0.005,cube,0.0023075486044957295
+exp_growth,near,300,16,1,floor c0=0.01,cube,0.0023075486044957295
+exp_growth,near,300,16,1,floor c0=0.02,cube,0.0023075486044957295
+exp_growth,near,300,16,1,floor c0=0.05,cube,0.0023075486044957295
+exp_growth,near,300,16,1,noise_scale,,
+exp_growth,near,300,16,1,signal_only,cube,0.0023075486044957295
+exp_growth,near,300,16,2,floor c0=0.005,cube,0.0016445019524417074
+exp_growth,near,300,16,2,floor c0=0.01,cube,0.0016445019524417074
+exp_growth,near,300,16,2,floor c0=0.02,cube,0.0016445019524417074
+exp_growth,near,300,16,2,floor c0=0.05,cube,0.0016445019524417074
+exp_growth,near,300,16,2,noise_scale,cube,0.0016445019524417074
+exp_growth,near,300,16,2,signal_only,cube,0.0016445019524417074
+exp_growth,near,300,16,3,floor c0=0.005,cube,0.0016148961118999225
+exp_growth,near,300,16,3,floor c0=0.01,cube,0.0016148961118999225
+exp_growth,near,300,16,3,floor c0=0.02,cube,0.0016148961118999225
+exp_growth,near,300,16,3,floor c0=0.05,cube,0.0016148961118999225
+exp_growth,near,300,16,3,noise_scale,,
+exp_growth,near,300,16,3,signal_only,cube,0.0016148961118999225
+exp_growth,near,1000,4,0,floor c0=0.005,cube,0.0016311346902531507
+exp_growth,near,1000,4,0,floor c0=0.01,cube,0.0016311346902531507
+exp_growth,near,1000,4,0,floor c0=0.02,cube,0.0016311346902531507
+exp_growth,near,1000,4,0,floor c0=0.05,cube,0.0016311346902531507
+exp_growth,near,1000,4,0,noise_scale,cube,0.0016311346902531507
+exp_growth,near,1000,4,0,signal_only,cube,0.0016311346902531507
+exp_growth,near,1000,4,1,floor c0=0.005,cube,0.0021079966055869252
+exp_growth,near,1000,4,1,floor c0=0.01,cube,0.0021079966055869252
+exp_growth,near,1000,4,1,floor c0=0.02,cube,0.0021079966055869252
+exp_growth,near,1000,4,1,floor c0=0.05,cube,0.0021079966055869252
+exp_growth,near,1000,4,1,noise_scale,cube,0.0021079966055869252
+exp_growth,near,1000,4,1,signal_only,cube,0.0021079966055869252
+exp_growth,near,1000,4,2,floor c0=0.005,cube,0.001636702489024179
+exp_growth,near,1000,4,2,floor c0=0.01,cube,0.001636702489024179
+exp_growth,near,1000,4,2,floor c0=0.02,cube,0.001636702489024179
+exp_growth,near,1000,4,2,floor c0=0.05,cube,0.001636702489024179
+exp_growth,near,1000,4,2,noise_scale,cube,0.001636702489024179
+exp_growth,near,1000,4,2,signal_only,cube,0.001636702489024179
+exp_growth,near,1000,4,3,floor c0=0.005,cube,0.0019087977389957971
+exp_growth,near,1000,4,3,floor c0=0.01,cube,0.0019087977389957971
+exp_growth,near,1000,4,3,floor c0=0.02,cube,0.0019087977389957971
+exp_growth,near,1000,4,3,floor c0=0.05,cube,0.0019087977389957971
+exp_growth,near,1000,4,3,noise_scale,pw1,0.010499985400856362
+exp_growth,near,1000,4,3,signal_only,cube,0.0019087977389957971
+exp_growth,near,1000,16,0,floor c0=0.005,cube,0.0015939348244938844
+exp_growth,near,1000,16,0,floor c0=0.01,cube,0.0015939348244938844
+exp_growth,near,1000,16,0,floor c0=0.02,cube,0.0015939348244938844
+exp_growth,near,1000,16,0,floor c0=0.05,cube,0.0015939348244938844
+exp_growth,near,1000,16,0,noise_scale,cube,0.0015939348244938844
+exp_growth,near,1000,16,0,signal_only,cube,0.0015939348244938844
+exp_growth,near,1000,16,1,floor c0=0.005,cube,0.0017153999918144572
+exp_growth,near,1000,16,1,floor c0=0.01,cube,0.0017153999918144572
+exp_growth,near,1000,16,1,floor c0=0.02,cube,0.0017153999918144572
+exp_growth,near,1000,16,1,floor c0=0.05,cube,0.0017153999918144572
+exp_growth,near,1000,16,1,noise_scale,cube,0.0017153999918144572
+exp_growth,near,1000,16,1,signal_only,cube,0.0017153999918144572
+exp_growth,near,1000,16,2,floor c0=0.005,cube,0.0015889404591221026
+exp_growth,near,1000,16,2,floor c0=0.01,cube,0.0015889404591221026
+exp_growth,near,1000,16,2,floor c0=0.02,cube,0.0015889404591221026
+exp_growth,near,1000,16,2,floor c0=0.05,cube,0.0015889404591221026
+exp_growth,near,1000,16,2,noise_scale,cube,0.0015889404591221026
+exp_growth,near,1000,16,2,signal_only,cube,0.0015889404591221026
+exp_growth,near,1000,16,3,floor c0=0.005,cube,0.0017923173617584824
+exp_growth,near,1000,16,3,floor c0=0.01,cube,0.0017923173617584824
+exp_growth,near,1000,16,3,floor c0=0.02,cube,0.0017923173617584824
+exp_growth,near,1000,16,3,floor c0=0.05,cube,0.0017923173617584824
+exp_growth,near,1000,16,3,noise_scale,,
+exp_growth,near,1000,16,3,signal_only,cube,0.0017923173617584824
+cubic_S,near,300,4,0,floor c0=0.005,linear,0.021071902671013932
+cubic_S,near,300,4,0,floor c0=0.01,linear,0.021071902671013932
+cubic_S,near,300,4,0,floor c0=0.02,linear,0.021071902671013932
+cubic_S,near,300,4,0,floor c0=0.05,linear,0.021071902671013932
+cubic_S,near,300,4,0,noise_scale,,
+cubic_S,near,300,4,0,signal_only,linear,0.021071902671013932
+cubic_S,near,300,4,1,floor c0=0.005,linear,0.020879209666670114
+cubic_S,near,300,4,1,floor c0=0.01,linear,0.020879209666670114
+cubic_S,near,300,4,1,floor c0=0.02,linear,0.020879209666670114
+cubic_S,near,300,4,1,floor c0=0.05,linear,0.020879209666670114
+cubic_S,near,300,4,1,noise_scale,,
+cubic_S,near,300,4,1,signal_only,linear,0.020879209666670114
+cubic_S,near,300,4,2,floor c0=0.005,linear,0.022451275881757157
+cubic_S,near,300,4,2,floor c0=0.01,linear,0.022451275881757157
+cubic_S,near,300,4,2,floor c0=0.02,linear,0.022451275881757157
+cubic_S,near,300,4,2,floor c0=0.05,linear,0.022451275881757157
+cubic_S,near,300,4,2,noise_scale,,
+cubic_S,near,300,4,2,signal_only,linear,0.022451275881757157
+cubic_S,near,300,4,3,floor c0=0.005,linear,0.023967826630478726
+cubic_S,near,300,4,3,floor c0=0.01,linear,0.023967826630478726
+cubic_S,near,300,4,3,floor c0=0.02,linear,0.023967826630478726
+cubic_S,near,300,4,3,floor c0=0.05,linear,0.023967826630478726
+cubic_S,near,300,4,3,noise_scale,,
+cubic_S,near,300,4,3,signal_only,linear,0.023967826630478726
+cubic_S,near,300,16,0,floor c0=0.005,linear,0.02103092675162543
+cubic_S,near,300,16,0,floor c0=0.01,linear,0.02103092675162543
+cubic_S,near,300,16,0,floor c0=0.02,linear,0.02103092675162543
+cubic_S,near,300,16,0,floor c0=0.05,linear,0.02103092675162543
+cubic_S,near,300,16,0,noise_scale,,
+cubic_S,near,300,16,0,signal_only,linear,0.02103092675162543
+cubic_S,near,300,16,1,floor c0=0.005,linear,0.022403731209510093
+cubic_S,near,300,16,1,floor c0=0.01,linear,0.022403731209510093
+cubic_S,near,300,16,1,floor c0=0.02,linear,0.022403731209510093
+cubic_S,near,300,16,1,floor c0=0.05,linear,0.022403731209510093
+cubic_S,near,300,16,1,noise_scale,,
+cubic_S,near,300,16,1,signal_only,linear,0.022403731209510093
+cubic_S,near,300,16,2,floor c0=0.005,linear,0.020974398171357947
+cubic_S,near,300,16,2,floor c0=0.01,linear,0.020974398171357947
+cubic_S,near,300,16,2,floor c0=0.02,linear,0.020974398171357947
+cubic_S,near,300,16,2,floor c0=0.05,linear,0.020974398171357947
+cubic_S,near,300,16,2,noise_scale,,
+cubic_S,near,300,16,2,signal_only,linear,0.020974398171357947
+cubic_S,near,300,16,3,floor c0=0.005,linear,0.0215722672043273
+cubic_S,near,300,16,3,floor c0=0.01,linear,0.0215722672043273
+cubic_S,near,300,16,3,floor c0=0.02,linear,0.0215722672043273
+cubic_S,near,300,16,3,floor c0=0.05,linear,0.0215722672043273
+cubic_S,near,300,16,3,noise_scale,,
+cubic_S,near,300,16,3,signal_only,linear,0.0215722672043273
+cubic_S,near,1000,4,0,floor c0=0.005,linear,0.02098514683520618
+cubic_S,near,1000,4,0,floor c0=0.01,linear,0.02098514683520618
+cubic_S,near,1000,4,0,floor c0=0.02,linear,0.02098514683520618
+cubic_S,near,1000,4,0,floor c0=0.05,linear,0.02098514683520618
+cubic_S,near,1000,4,0,noise_scale,,
+cubic_S,near,1000,4,0,signal_only,linear,0.02098514683520618
+cubic_S,near,1000,4,1,floor c0=0.005,linear,0.02090920511457119
+cubic_S,near,1000,4,1,floor c0=0.01,linear,0.02090920511457119
+cubic_S,near,1000,4,1,floor c0=0.02,linear,0.02090920511457119
+cubic_S,near,1000,4,1,floor c0=0.05,linear,0.02090920511457119
+cubic_S,near,1000,4,1,noise_scale,,
+cubic_S,near,1000,4,1,signal_only,linear,0.02090920511457119
+cubic_S,near,1000,4,2,floor c0=0.005,linear,0.021469218046258086
+cubic_S,near,1000,4,2,floor c0=0.01,linear,0.021469218046258086
+cubic_S,near,1000,4,2,floor c0=0.02,linear,0.021469218046258086
+cubic_S,near,1000,4,2,floor c0=0.05,linear,0.021469218046258086
+cubic_S,near,1000,4,2,noise_scale,,
+cubic_S,near,1000,4,2,signal_only,linear,0.021469218046258086
+cubic_S,near,1000,4,3,floor c0=0.005,linear,0.021089556364321794
+cubic_S,near,1000,4,3,floor c0=0.01,linear,0.021089556364321794
+cubic_S,near,1000,4,3,floor c0=0.02,linear,0.021089556364321794
+cubic_S,near,1000,4,3,floor c0=0.05,linear,0.021089556364321794
+cubic_S,near,1000,4,3,noise_scale,,
+cubic_S,near,1000,4,3,signal_only,linear,0.021089556364321794
+cubic_S,near,1000,16,0,floor c0=0.005,linear,0.020881917514078027
+cubic_S,near,1000,16,0,floor c0=0.01,linear,0.020881917514078027
+cubic_S,near,1000,16,0,floor c0=0.02,linear,0.020881917514078027
+cubic_S,near,1000,16,0,floor c0=0.05,linear,0.020881917514078027
+cubic_S,near,1000,16,0,noise_scale,,
+cubic_S,near,1000,16,0,signal_only,linear,0.020881917514078027
+cubic_S,near,1000,16,1,floor c0=0.005,linear,0.020870599478837144
+cubic_S,near,1000,16,1,floor c0=0.01,linear,0.020870599478837144
+cubic_S,near,1000,16,1,floor c0=0.02,linear,0.020870599478837144
+cubic_S,near,1000,16,1,floor c0=0.05,linear,0.020870599478837144
+cubic_S,near,1000,16,1,noise_scale,,
+cubic_S,near,1000,16,1,signal_only,linear,0.020870599478837144
+cubic_S,near,1000,16,2,floor c0=0.005,linear,0.02091004975616968
+cubic_S,near,1000,16,2,floor c0=0.01,linear,0.02091004975616968
+cubic_S,near,1000,16,2,floor c0=0.02,linear,0.02091004975616968
+cubic_S,near,1000,16,2,floor c0=0.05,linear,0.02091004975616968
+cubic_S,near,1000,16,2,noise_scale,,
+cubic_S,near,1000,16,2,signal_only,linear,0.02091004975616968
+cubic_S,near,1000,16,3,floor c0=0.005,linear,0.020964815997516036
+cubic_S,near,1000,16,3,floor c0=0.01,linear,0.020964815997516036
+cubic_S,near,1000,16,3,floor c0=0.02,linear,0.020964815997516036
+cubic_S,near,1000,16,3,floor c0=0.05,linear,0.020964815997516036
+cubic_S,near,1000,16,3,noise_scale,,
+cubic_S,near,1000,16,3,signal_only,linear,0.020964815997516036
+sigmoid_steep,near,300,4,0,floor c0=0.005,,
+sigmoid_steep,near,300,4,0,floor c0=0.01,,
+sigmoid_steep,near,300,4,0,floor c0=0.02,,
+sigmoid_steep,near,300,4,0,floor c0=0.05,,
+sigmoid_steep,near,300,4,0,noise_scale,,
+sigmoid_steep,near,300,4,0,signal_only,,
+sigmoid_steep,near,300,4,1,floor c0=0.005,,
+sigmoid_steep,near,300,4,1,floor c0=0.01,,
+sigmoid_steep,near,300,4,1,floor c0=0.02,,
+sigmoid_steep,near,300,4,1,floor c0=0.05,,
+sigmoid_steep,near,300,4,1,noise_scale,,
+sigmoid_steep,near,300,4,1,signal_only,,
+sigmoid_steep,near,300,4,2,floor c0=0.005,,
+sigmoid_steep,near,300,4,2,floor c0=0.01,,
+sigmoid_steep,near,300,4,2,floor c0=0.02,,
+sigmoid_steep,near,300,4,2,floor c0=0.05,,
+sigmoid_steep,near,300,4,2,noise_scale,,
+sigmoid_steep,near,300,4,2,signal_only,,
+sigmoid_steep,near,300,4,3,floor c0=0.005,,
+sigmoid_steep,near,300,4,3,floor c0=0.01,,
+sigmoid_steep,near,300,4,3,floor c0=0.02,,
+sigmoid_steep,near,300,4,3,floor c0=0.05,,
+sigmoid_steep,near,300,4,3,noise_scale,,
+sigmoid_steep,near,300,4,3,signal_only,,
+sigmoid_steep,near,300,16,0,floor c0=0.005,thr,0.0316619749263871
+sigmoid_steep,near,300,16,0,floor c0=0.01,thr,0.0316619749263871
+sigmoid_steep,near,300,16,0,floor c0=0.02,thr,0.0316619749263871
+sigmoid_steep,near,300,16,0,floor c0=0.05,thr,0.0316619749263871
+sigmoid_steep,near,300,16,0,noise_scale,,
+sigmoid_steep,near,300,16,0,signal_only,thr,0.0316619749263871
+sigmoid_steep,near,300,16,1,floor c0=0.005,,
+sigmoid_steep,near,300,16,1,floor c0=0.01,,
+sigmoid_steep,near,300,16,1,floor c0=0.02,,
+sigmoid_steep,near,300,16,1,floor c0=0.05,,
+sigmoid_steep,near,300,16,1,noise_scale,,
+sigmoid_steep,near,300,16,1,signal_only,,
+sigmoid_steep,near,300,16,2,floor c0=0.005,pw2,0.0032240444259697444
+sigmoid_steep,near,300,16,2,floor c0=0.01,pw2,0.0032240444259697444
+sigmoid_steep,near,300,16,2,floor c0=0.02,pw2,0.0032240444259697444
+sigmoid_steep,near,300,16,2,floor c0=0.05,pw2,0.0032240444259697444
+sigmoid_steep,near,300,16,2,noise_scale,pw2,0.0032240444259697444
+sigmoid_steep,near,300,16,2,signal_only,pw2,0.0032240444259697444
+sigmoid_steep,near,300,16,3,floor c0=0.005,pw2,0.001632509571417632
+sigmoid_steep,near,300,16,3,floor c0=0.01,pw2,0.001632509571417632
+sigmoid_steep,near,300,16,3,floor c0=0.02,pw2,0.001632509571417632
+sigmoid_steep,near,300,16,3,floor c0=0.05,thr,0.031036473938120108
+sigmoid_steep,near,300,16,3,noise_scale,,
+sigmoid_steep,near,300,16,3,signal_only,pw2,0.001632509571417632
+sigmoid_steep,near,1000,4,0,floor c0=0.005,thr,0.0313126455420791
+sigmoid_steep,near,1000,4,0,floor c0=0.01,thr,0.0313126455420791
+sigmoid_steep,near,1000,4,0,floor c0=0.02,thr,0.0313126455420791
+sigmoid_steep,near,1000,4,0,floor c0=0.05,thr,0.0313126455420791
+sigmoid_steep,near,1000,4,0,noise_scale,pw2,0.0026580415546844844
+sigmoid_steep,near,1000,4,0,signal_only,thr,0.0313126455420791
+sigmoid_steep,near,1000,4,1,floor c0=0.005,,
+sigmoid_steep,near,1000,4,1,floor c0=0.01,,
+sigmoid_steep,near,1000,4,1,floor c0=0.02,,
+sigmoid_steep,near,1000,4,1,floor c0=0.05,,
+sigmoid_steep,near,1000,4,1,noise_scale,,
+sigmoid_steep,near,1000,4,1,signal_only,,
+sigmoid_steep,near,1000,4,2,floor c0=0.005,pw2,0.003988292509729702
+sigmoid_steep,near,1000,4,2,floor c0=0.01,pw2,0.003988292509729702
+sigmoid_steep,near,1000,4,2,floor c0=0.02,pw2,0.003988292509729702
+sigmoid_steep,near,1000,4,2,floor c0=0.05,thr,0.03362384726608081
+sigmoid_steep,near,1000,4,2,noise_scale,,
+sigmoid_steep,near,1000,4,2,signal_only,pw2,0.003988292509729702
+sigmoid_steep,near,1000,4,3,floor c0=0.005,,
+sigmoid_steep,near,1000,4,3,floor c0=0.01,,
+sigmoid_steep,near,1000,4,3,floor c0=0.02,,
+sigmoid_steep,near,1000,4,3,floor c0=0.05,,
+sigmoid_steep,near,1000,4,3,noise_scale,,
+sigmoid_steep,near,1000,4,3,signal_only,,
+sigmoid_steep,near,1000,16,0,floor c0=0.005,thr,0.030845412873098825
+sigmoid_steep,near,1000,16,0,floor c0=0.01,thr,0.030845412873098825
+sigmoid_steep,near,1000,16,0,floor c0=0.02,thr,0.030845412873098825
+sigmoid_steep,near,1000,16,0,floor c0=0.05,thr,0.030845412873098825
+sigmoid_steep,near,1000,16,0,noise_scale,pw2,0.0021443308392161365
+sigmoid_steep,near,1000,16,0,signal_only,thr,0.030845412873098825
+sigmoid_steep,near,1000,16,1,floor c0=0.005,thr,0.03219436096427671
+sigmoid_steep,near,1000,16,1,floor c0=0.01,thr,0.03219436096427671
+sigmoid_steep,near,1000,16,1,floor c0=0.02,thr,0.03219436096427671
+sigmoid_steep,near,1000,16,1,floor c0=0.05,thr,0.03219436096427671
+sigmoid_steep,near,1000,16,1,noise_scale,,
+sigmoid_steep,near,1000,16,1,signal_only,thr,0.03219436096427671
+sigmoid_steep,near,1000,16,2,floor c0=0.005,thr,0.030885616003526527
+sigmoid_steep,near,1000,16,2,floor c0=0.01,thr,0.030885616003526527
+sigmoid_steep,near,1000,16,2,floor c0=0.02,thr,0.030885616003526527
+sigmoid_steep,near,1000,16,2,floor c0=0.05,thr,0.030885616003526527
+sigmoid_steep,near,1000,16,2,noise_scale,pw2,0.0018440141004889099
+sigmoid_steep,near,1000,16,2,signal_only,thr,0.030885616003526527
+sigmoid_steep,near,1000,16,3,floor c0=0.005,thr,0.032017164953710486
+sigmoid_steep,near,1000,16,3,floor c0=0.01,thr,0.032017164953710486
+sigmoid_steep,near,1000,16,3,floor c0=0.02,thr,0.032017164953710486
+sigmoid_steep,near,1000,16,3,floor c0=0.05,thr,0.032017164953710486
+sigmoid_steep,near,1000,16,3,noise_scale,,
+sigmoid_steep,near,1000,16,3,signal_only,thr,0.032017164953710486
+pw_mild,near,300,4,0,floor c0=0.005,linear,0.01361031773543094
+pw_mild,near,300,4,0,floor c0=0.01,linear,0.01361031773543094
+pw_mild,near,300,4,0,floor c0=0.02,linear,0.01361031773543094
+pw_mild,near,300,4,0,floor c0=0.05,linear,0.01361031773543094
+pw_mild,near,300,4,0,noise_scale,sq,0.01809482158053194
+pw_mild,near,300,4,0,signal_only,linear,0.01361031773543094
+pw_mild,near,300,4,1,floor c0=0.005,linear,0.011124956366101854
+pw_mild,near,300,4,1,floor c0=0.01,linear,0.011124956366101854
+pw_mild,near,300,4,1,floor c0=0.02,linear,0.011124956366101854
+pw_mild,near,300,4,1,floor c0=0.05,linear,0.011124956366101854
+pw_mild,near,300,4,1,noise_scale,,
+pw_mild,near,300,4,1,signal_only,linear,0.011124956366101854
+pw_mild,near,300,4,2,floor c0=0.005,linear,0.010161429283415348
+pw_mild,near,300,4,2,floor c0=0.01,linear,0.010161429283415348
+pw_mild,near,300,4,2,floor c0=0.02,linear,0.010161429283415348
+pw_mild,near,300,4,2,floor c0=0.05,linear,0.010161429283415348
+pw_mild,near,300,4,2,noise_scale,pw1,0.007521043598375796
+pw_mild,near,300,4,2,signal_only,linear,0.010161429283415348
+pw_mild,near,300,4,3,floor c0=0.005,linear,0.010173128314658334
+pw_mild,near,300,4,3,floor c0=0.01,linear,0.010173128314658334
+pw_mild,near,300,4,3,floor c0=0.02,linear,0.010173128314658334
+pw_mild,near,300,4,3,floor c0=0.05,linear,0.010173128314658334
+pw_mild,near,300,4,3,noise_scale,,
+pw_mild,near,300,4,3,signal_only,linear,0.010173128314658334
+pw_mild,near,300,16,0,floor c0=0.005,linear,0.009960285041716121
+pw_mild,near,300,16,0,floor c0=0.01,linear,0.009960285041716121
+pw_mild,near,300,16,0,floor c0=0.02,linear,0.009960285041716121
+pw_mild,near,300,16,0,floor c0=0.05,linear,0.009960285041716121
+pw_mild,near,300,16,0,noise_scale,,
+pw_mild,near,300,16,0,signal_only,linear,0.009960285041716121
+pw_mild,near,300,16,1,floor c0=0.005,linear,0.009989026591460589
+pw_mild,near,300,16,1,floor c0=0.01,linear,0.009989026591460589
+pw_mild,near,300,16,1,floor c0=0.02,linear,0.009989026591460589
+pw_mild,near,300,16,1,floor c0=0.05,linear,0.009989026591460589
+pw_mild,near,300,16,1,noise_scale,,
+pw_mild,near,300,16,1,signal_only,linear,0.009989026591460589
+pw_mild,near,300,16,2,floor c0=0.005,linear,0.010173164998756997
+pw_mild,near,300,16,2,floor c0=0.01,linear,0.010173164998756997
+pw_mild,near,300,16,2,floor c0=0.02,linear,0.010173164998756997
+pw_mild,near,300,16,2,floor c0=0.05,linear,0.010173164998756997
+pw_mild,near,300,16,2,noise_scale,quad,0.0018490308349586883
+pw_mild,near,300,16,2,signal_only,linear,0.010173164998756997
+pw_mild,near,300,16,3,floor c0=0.005,linear,0.010577790035339015
+pw_mild,near,300,16,3,floor c0=0.01,linear,0.010577790035339015
+pw_mild,near,300,16,3,floor c0=0.02,linear,0.010577790035339015
+pw_mild,near,300,16,3,floor c0=0.05,linear,0.010577790035339015
+pw_mild,near,300,16,3,noise_scale,,
+pw_mild,near,300,16,3,signal_only,linear,0.010577790035339015
+pw_mild,near,1000,4,0,floor c0=0.005,linear,0.010222211117907509
+pw_mild,near,1000,4,0,floor c0=0.01,linear,0.010222211117907509
+pw_mild,near,1000,4,0,floor c0=0.02,linear,0.010222211117907509
+pw_mild,near,1000,4,0,floor c0=0.05,linear,0.010222211117907509
+pw_mild,near,1000,4,0,noise_scale,,
+pw_mild,near,1000,4,0,signal_only,linear,0.010222211117907509
+pw_mild,near,1000,4,1,floor c0=0.005,linear,0.010109879058971434
+pw_mild,near,1000,4,1,floor c0=0.01,linear,0.010109879058971434
+pw_mild,near,1000,4,1,floor c0=0.02,linear,0.010109879058971434
+pw_mild,near,1000,4,1,floor c0=0.05,linear,0.010109879058971434
+pw_mild,near,1000,4,1,noise_scale,,
+pw_mild,near,1000,4,1,signal_only,linear,0.010109879058971434
+pw_mild,near,1000,4,2,floor c0=0.005,linear,0.009962371413403077
+pw_mild,near,1000,4,2,floor c0=0.01,linear,0.009962371413403077
+pw_mild,near,1000,4,2,floor c0=0.02,linear,0.009962371413403077
+pw_mild,near,1000,4,2,floor c0=0.05,linear,0.009962371413403077
+pw_mild,near,1000,4,2,noise_scale,,
+pw_mild,near,1000,4,2,signal_only,linear,0.009962371413403077
+pw_mild,near,1000,4,3,floor c0=0.005,linear,0.010062531439918285
+pw_mild,near,1000,4,3,floor c0=0.01,linear,0.010062531439918285
+pw_mild,near,1000,4,3,floor c0=0.02,linear,0.010062531439918285
+pw_mild,near,1000,4,3,floor c0=0.05,linear,0.010062531439918285
+pw_mild,near,1000,4,3,noise_scale,,
+pw_mild,near,1000,4,3,signal_only,linear,0.010062531439918285
+pw_mild,near,1000,16,0,floor c0=0.005,linear,0.00999248110200393
+pw_mild,near,1000,16,0,floor c0=0.01,linear,0.00999248110200393
+pw_mild,near,1000,16,0,floor c0=0.02,linear,0.00999248110200393
+pw_mild,near,1000,16,0,floor c0=0.05,linear,0.00999248110200393
+pw_mild,near,1000,16,0,noise_scale,,
+pw_mild,near,1000,16,0,signal_only,linear,0.00999248110200393
+pw_mild,near,1000,16,1,floor c0=0.005,linear,0.009982573751317668
+pw_mild,near,1000,16,1,floor c0=0.01,linear,0.009982573751317668
+pw_mild,near,1000,16,1,floor c0=0.02,linear,0.009982573751317668
+pw_mild,near,1000,16,1,floor c0=0.05,linear,0.009982573751317668
+pw_mild,near,1000,16,1,noise_scale,pw1,8.576868687709209e-05
+pw_mild,near,1000,16,1,signal_only,linear,0.009982573751317668
+pw_mild,near,1000,16,2,floor c0=0.005,linear,0.009998903816207437
+pw_mild,near,1000,16,2,floor c0=0.01,linear,0.009998903816207437
+pw_mild,near,1000,16,2,floor c0=0.02,linear,0.009998903816207437
+pw_mild,near,1000,16,2,floor c0=0.05,linear,0.009998903816207437
+pw_mild,near,1000,16,2,noise_scale,,
+pw_mild,near,1000,16,2,signal_only,linear,0.009998903816207437
+pw_mild,near,1000,16,3,floor c0=0.005,linear,0.009900946584291814
+pw_mild,near,1000,16,3,floor c0=0.01,linear,0.009900946584291814
+pw_mild,near,1000,16,3,floor c0=0.02,linear,0.009900946584291814
+pw_mild,near,1000,16,3,floor c0=0.05,linear,0.009900946584291814
+pw_mild,near,1000,16,3,noise_scale,,
+pw_mild,near,1000,16,3,signal_only,linear,0.009900946584291814
+curve_low,near,300,4,0,floor c0=0.005,linear,0.005365665964125501
+curve_low,near,300,4,0,floor c0=0.01,linear,0.005365665964125501
+curve_low,near,300,4,0,floor c0=0.02,linear,0.005365665964125501
+curve_low,near,300,4,0,floor c0=0.05,linear,0.005365665964125501
+curve_low,near,300,4,0,noise_scale,linear,0.005365665964125501
+curve_low,near,300,4,0,signal_only,linear,0.005365665964125501
+curve_low,near,300,4,1,floor c0=0.005,linear,0.004197013084503143
+curve_low,near,300,4,1,floor c0=0.01,linear,0.004197013084503143
+curve_low,near,300,4,1,floor c0=0.02,linear,0.004197013084503143
+curve_low,near,300,4,1,floor c0=0.05,linear,0.004197013084503143
+curve_low,near,300,4,1,noise_scale,,
+curve_low,near,300,4,1,signal_only,linear,0.004197013084503143
+curve_low,near,300,4,2,floor c0=0.005,linear,0.003253915514087318
+curve_low,near,300,4,2,floor c0=0.01,linear,0.003253915514087318
+curve_low,near,300,4,2,floor c0=0.02,linear,0.003253915514087318
+curve_low,near,300,4,2,floor c0=0.05,linear,0.003253915514087318
+curve_low,near,300,4,2,noise_scale,,
+curve_low,near,300,4,2,signal_only,linear,0.003253915514087318
+curve_low,near,300,4,3,floor c0=0.005,linear,0.003117149515287881
+curve_low,near,300,4,3,floor c0=0.01,linear,0.003117149515287881
+curve_low,near,300,4,3,floor c0=0.02,linear,0.003117149515287881
+curve_low,near,300,4,3,floor c0=0.05,linear,0.003117149515287881
+curve_low,near,300,4,3,noise_scale,,
+curve_low,near,300,4,3,signal_only,linear,0.003117149515287881
+curve_low,near,300,16,0,floor c0=0.005,linear,0.003615907855817418
+curve_low,near,300,16,0,floor c0=0.01,linear,0.003615907855817418
+curve_low,near,300,16,0,floor c0=0.02,linear,0.003615907855817418
+curve_low,near,300,16,0,floor c0=0.05,linear,0.003615907855817418
+curve_low,near,300,16,0,noise_scale,,
+curve_low,near,300,16,0,signal_only,linear,0.003615907855817418
+curve_low,near,300,16,1,floor c0=0.005,linear,0.003744170841691915
+curve_low,near,300,16,1,floor c0=0.01,linear,0.003744170841691915
+curve_low,near,300,16,1,floor c0=0.02,linear,0.003744170841691915
+curve_low,near,300,16,1,floor c0=0.05,linear,0.003744170841691915
+curve_low,near,300,16,1,noise_scale,,
+curve_low,near,300,16,1,signal_only,linear,0.003744170841691915
+curve_low,near,300,16,2,floor c0=0.005,linear,0.0027250083943318
+curve_low,near,300,16,2,floor c0=0.01,linear,0.0027250083943318
+curve_low,near,300,16,2,floor c0=0.02,linear,0.0027250083943318
+curve_low,near,300,16,2,floor c0=0.05,linear,0.0027250083943318
+curve_low,near,300,16,2,noise_scale,,
+curve_low,near,300,16,2,signal_only,linear,0.0027250083943318
+curve_low,near,300,16,3,floor c0=0.005,linear,0.003419309936312474
+curve_low,near,300,16,3,floor c0=0.01,linear,0.003419309936312474
+curve_low,near,300,16,3,floor c0=0.02,linear,0.003419309936312474
+curve_low,near,300,16,3,floor c0=0.05,linear,0.003419309936312474
+curve_low,near,300,16,3,noise_scale,,
+curve_low,near,300,16,3,signal_only,linear,0.003419309936312474
+curve_low,near,1000,4,0,floor c0=0.005,linear,0.002974200383569598
+curve_low,near,1000,4,0,floor c0=0.01,linear,0.002974200383569598
+curve_low,near,1000,4,0,floor c0=0.02,linear,0.002974200383569598
+curve_low,near,1000,4,0,floor c0=0.05,linear,0.002974200383569598
+curve_low,near,1000,4,0,noise_scale,linear,0.002974200383569598
+curve_low,near,1000,4,0,signal_only,linear,0.002974200383569598
+curve_low,near,1000,4,1,floor c0=0.005,linear,0.002710133317194144
+curve_low,near,1000,4,1,floor c0=0.01,linear,0.002710133317194144
+curve_low,near,1000,4,1,floor c0=0.02,linear,0.002710133317194144
+curve_low,near,1000,4,1,floor c0=0.05,linear,0.002710133317194144
+curve_low,near,1000,4,1,noise_scale,linear,0.002710133317194144
+curve_low,near,1000,4,1,signal_only,linear,0.002710133317194144
+curve_low,near,1000,4,2,floor c0=0.005,linear,0.0028713500479794437
+curve_low,near,1000,4,2,floor c0=0.01,linear,0.0028713500479794437
+curve_low,near,1000,4,2,floor c0=0.02,linear,0.0028713500479794437
+curve_low,near,1000,4,2,floor c0=0.05,linear,0.0028713500479794437
+curve_low,near,1000,4,2,noise_scale,linear,0.0028713500479794437
+curve_low,near,1000,4,2,signal_only,linear,0.0028713500479794437
+curve_low,near,1000,4,3,floor c0=0.005,linear,0.0034927600059038127
+curve_low,near,1000,4,3,floor c0=0.01,linear,0.0034927600059038127
+curve_low,near,1000,4,3,floor c0=0.02,linear,0.0034927600059038127
+curve_low,near,1000,4,3,floor c0=0.05,linear,0.0034927600059038127
+curve_low,near,1000,4,3,noise_scale,linear,0.0034927600059038127
+curve_low,near,1000,4,3,signal_only,linear,0.0034927600059038127
+curve_low,near,1000,16,0,floor c0=0.005,linear,0.003200307553632755
+curve_low,near,1000,16,0,floor c0=0.01,linear,0.003200307553632755
+curve_low,near,1000,16,0,floor c0=0.02,linear,0.003200307553632755
+curve_low,near,1000,16,0,floor c0=0.05,linear,0.003200307553632755
+curve_low,near,1000,16,0,noise_scale,,
+curve_low,near,1000,16,0,signal_only,linear,0.003200307553632755
+curve_low,near,1000,16,1,floor c0=0.005,linear,0.0027828205686368395
+curve_low,near,1000,16,1,floor c0=0.01,linear,0.0027828205686368395
+curve_low,near,1000,16,1,floor c0=0.02,linear,0.0027828205686368395
+curve_low,near,1000,16,1,floor c0=0.05,linear,0.0027828205686368395
+curve_low,near,1000,16,1,noise_scale,,
+curve_low,near,1000,16,1,signal_only,linear,0.0027828205686368395
+curve_low,near,1000,16,2,floor c0=0.005,linear,0.0027900906590206396
+curve_low,near,1000,16,2,floor c0=0.01,linear,0.0027900906590206396
+curve_low,near,1000,16,2,floor c0=0.02,linear,0.0027900906590206396
+curve_low,near,1000,16,2,floor c0=0.05,linear,0.0027900906590206396
+curve_low,near,1000,16,2,noise_scale,pw1,0.0003352433748081581
+curve_low,near,1000,16,2,signal_only,linear,0.0027900906590206396
+curve_low,near,1000,16,3,floor c0=0.005,linear,0.0029697504360968073
+curve_low,near,1000,16,3,floor c0=0.01,linear,0.0029697504360968073
+curve_low,near,1000,16,3,floor c0=0.02,linear,0.0029697504360968073
+curve_low,near,1000,16,3,floor c0=0.05,linear,0.0029697504360968073
+curve_low,near,1000,16,3,noise_scale,,
+curve_low,near,1000,16,3,signal_only,linear,0.0029697504360968073
+curve_mid,near,300,4,0,floor c0=0.005,sq,0.0038876224441291014
+curve_mid,near,300,4,0,floor c0=0.01,sq,0.0038876224441291014
+curve_mid,near,300,4,0,floor c0=0.02,sq,0.0038876224441291014
+curve_mid,near,300,4,0,floor c0=0.05,sq,0.0038876224441291014
+curve_mid,near,300,4,0,noise_scale,sq,0.0038876224441291014
+curve_mid,near,300,4,0,signal_only,sq,0.0038876224441291014
+curve_mid,near,300,4,1,floor c0=0.005,linear,0.023567938351283027
+curve_mid,near,300,4,1,floor c0=0.01,linear,0.023567938351283027
+curve_mid,near,300,4,1,floor c0=0.02,linear,0.023567938351283027
+curve_mid,near,300,4,1,floor c0=0.05,linear,0.023567938351283027
+curve_mid,near,300,4,1,noise_scale,quad,0.00010610516509548575
+curve_mid,near,300,4,1,signal_only,linear,0.023567938351283027
+curve_mid,near,300,4,2,floor c0=0.005,sq,0.004869659465632138
+curve_mid,near,300,4,2,floor c0=0.01,sq,0.004869659465632138
+curve_mid,near,300,4,2,floor c0=0.02,linear,0.025576821398046713
+curve_mid,near,300,4,2,floor c0=0.05,linear,0.025576821398046713
+curve_mid,near,300,4,2,noise_scale,sq,0.004869659465632138
+curve_mid,near,300,4,2,signal_only,sq,0.004869659465632138
+curve_mid,near,300,4,3,floor c0=0.005,linear,0.03195838329646543
+curve_mid,near,300,4,3,floor c0=0.01,linear,0.03195838329646543
+curve_mid,near,300,4,3,floor c0=0.02,linear,0.03195838329646543
+curve_mid,near,300,4,3,floor c0=0.05,linear,0.03195838329646543
+curve_mid,near,300,4,3,noise_scale,,
+curve_mid,near,300,4,3,signal_only,linear,0.03195838329646543
+curve_mid,near,300,16,0,floor c0=0.005,linear,0.026567092586520714
+curve_mid,near,300,16,0,floor c0=0.01,linear,0.026567092586520714
+curve_mid,near,300,16,0,floor c0=0.02,linear,0.026567092586520714
+curve_mid,near,300,16,0,floor c0=0.05,linear,0.026567092586520714
+curve_mid,near,300,16,0,noise_scale,quad,0.002032656723763825
+curve_mid,near,300,16,0,signal_only,linear,0.026567092586520714
+curve_mid,near,300,16,1,floor c0=0.005,linear,0.024257778517413196
+curve_mid,near,300,16,1,floor c0=0.01,linear,0.024257778517413196
+curve_mid,near,300,16,1,floor c0=0.02,linear,0.024257778517413196
+curve_mid,near,300,16,1,floor c0=0.05,linear,0.024257778517413196
+curve_mid,near,300,16,1,noise_scale,sq,0.0034507896659007227
+curve_mid,near,300,16,1,signal_only,linear,0.024257778517413196
+curve_mid,near,300,16,2,floor c0=0.005,linear,0.02362665838334919
+curve_mid,near,300,16,2,floor c0=0.01,linear,0.02362665838334919
+curve_mid,near,300,16,2,floor c0=0.02,linear,0.02362665838334919
+curve_mid,near,300,16,2,floor c0=0.05,linear,0.02362665838334919
+curve_mid,near,300,16,2,noise_scale,,
+curve_mid,near,300,16,2,signal_only,linear,0.02362665838334919
+curve_mid,near,300,16,3,floor c0=0.005,linear,0.024462016811550403
+curve_mid,near,300,16,3,floor c0=0.01,linear,0.024462016811550403
+curve_mid,near,300,16,3,floor c0=0.02,linear,0.024462016811550403
+curve_mid,near,300,16,3,floor c0=0.05,linear,0.024462016811550403
+curve_mid,near,300,16,3,noise_scale,quad,0.0004327733568588077
+curve_mid,near,300,16,3,signal_only,linear,0.024462016811550403
+curve_mid,near,1000,4,0,floor c0=0.005,linear,0.025010908838918707
+curve_mid,near,1000,4,0,floor c0=0.01,linear,0.025010908838918707
+curve_mid,near,1000,4,0,floor c0=0.02,linear,0.025010908838918707
+curve_mid,near,1000,4,0,floor c0=0.05,linear,0.025010908838918707
+curve_mid,near,1000,4,0,noise_scale,sq,0.0038743165503170945
+curve_mid,near,1000,4,0,signal_only,linear,0.025010908838918707
+curve_mid,near,1000,4,1,floor c0=0.005,linear,0.02411059349571051
+curve_mid,near,1000,4,1,floor c0=0.01,linear,0.02411059349571051
+curve_mid,near,1000,4,1,floor c0=0.02,linear,0.02411059349571051
+curve_mid,near,1000,4,1,floor c0=0.05,linear,0.02411059349571051
+curve_mid,near,1000,4,1,noise_scale,sq,0.0034701989685108946
+curve_mid,near,1000,4,1,signal_only,linear,0.02411059349571051
+curve_mid,near,1000,4,2,floor c0=0.005,linear,0.023663881985161735
+curve_mid,near,1000,4,2,floor c0=0.01,linear,0.023663881985161735
+curve_mid,near,1000,4,2,floor c0=0.02,linear,0.023663881985161735
+curve_mid,near,1000,4,2,floor c0=0.05,linear,0.023663881985161735
+curve_mid,near,1000,4,2,noise_scale,sq,0.0030501888802755253
+curve_mid,near,1000,4,2,signal_only,linear,0.023663881985161735
+curve_mid,near,1000,4,3,floor c0=0.005,linear,0.024062290597586838
+curve_mid,near,1000,4,3,floor c0=0.01,linear,0.024062290597586838
+curve_mid,near,1000,4,3,floor c0=0.02,linear,0.024062290597586838
+curve_mid,near,1000,4,3,floor c0=0.05,linear,0.024062290597586838
+curve_mid,near,1000,4,3,noise_scale,sq,0.0037859855397848995
+curve_mid,near,1000,4,3,signal_only,linear,0.024062290597586838
+curve_mid,near,1000,16,0,floor c0=0.005,linear,0.023667618185848203
+curve_mid,near,1000,16,0,floor c0=0.01,linear,0.023667618185848203
+curve_mid,near,1000,16,0,floor c0=0.02,linear,0.023667618185848203
+curve_mid,near,1000,16,0,floor c0=0.05,linear,0.023667618185848203
+curve_mid,near,1000,16,0,noise_scale,quad,3.3594309401382414e-05
+curve_mid,near,1000,16,0,signal_only,linear,0.023667618185848203
+curve_mid,near,1000,16,1,floor c0=0.005,linear,0.02370837078174619
+curve_mid,near,1000,16,1,floor c0=0.01,linear,0.02370837078174619
+curve_mid,near,1000,16,1,floor c0=0.02,linear,0.02370837078174619
+curve_mid,near,1000,16,1,floor c0=0.05,linear,0.02370837078174619
+curve_mid,near,1000,16,1,noise_scale,quad,0.0001294454056508553
+curve_mid,near,1000,16,1,signal_only,linear,0.02370837078174619
+curve_mid,near,1000,16,2,floor c0=0.005,linear,0.02373108775221665
+curve_mid,near,1000,16,2,floor c0=0.01,linear,0.02373108775221665
+curve_mid,near,1000,16,2,floor c0=0.02,linear,0.02373108775221665
+curve_mid,near,1000,16,2,floor c0=0.05,linear,0.02373108775221665
+curve_mid,near,1000,16,2,noise_scale,quad,0.0001228910479427902
+curve_mid,near,1000,16,2,signal_only,linear,0.02373108775221665
+curve_mid,near,1000,16,3,floor c0=0.005,linear,0.023602982752543293
+curve_mid,near,1000,16,3,floor c0=0.01,linear,0.023602982752543293
+curve_mid,near,1000,16,3,floor c0=0.02,linear,0.023602982752543293
+curve_mid,near,1000,16,3,floor c0=0.05,linear,0.023602982752543293
+curve_mid,near,1000,16,3,noise_scale,quad,7.955545165729725e-05
+curve_mid,near,1000,16,3,signal_only,linear,0.023602982752543293
+curve_high,near,300,4,0,floor c0=0.005,cube,0.00476383521596234
+curve_high,near,300,4,0,floor c0=0.01,cube,0.00476383521596234
+curve_high,near,300,4,0,floor c0=0.02,cube,0.00476383521596234
+curve_high,near,300,4,0,floor c0=0.05,cube,0.00476383521596234
+curve_high,near,300,4,0,noise_scale,cube,0.00476383521596234
+curve_high,near,300,4,0,signal_only,cube,0.00476383521596234
+curve_high,near,300,4,1,floor c0=0.005,cube,0.004662031168517965
+curve_high,near,300,4,1,floor c0=0.01,cube,0.004662031168517965
+curve_high,near,300,4,1,floor c0=0.02,cube,0.004662031168517965
+curve_high,near,300,4,1,floor c0=0.05,cube,0.004662031168517965
+curve_high,near,300,4,1,noise_scale,cube,0.004662031168517965
+curve_high,near,300,4,1,signal_only,cube,0.004662031168517965
+curve_high,near,300,4,2,floor c0=0.005,cube,0.004569383875728913
+curve_high,near,300,4,2,floor c0=0.01,cube,0.004569383875728913
+curve_high,near,300,4,2,floor c0=0.02,cube,0.004569383875728913
+curve_high,near,300,4,2,floor c0=0.05,cube,0.004569383875728913
+curve_high,near,300,4,2,noise_scale,quad,0.0007767793016700341
+curve_high,near,300,4,2,signal_only,cube,0.004569383875728913
+curve_high,near,300,4,3,floor c0=0.005,cube,0.003544690309599636
+curve_high,near,300,4,3,floor c0=0.01,cube,0.003544690309599636
+curve_high,near,300,4,3,floor c0=0.02,cube,0.003544690309599636
+curve_high,near,300,4,3,floor c0=0.05,cube,0.003544690309599636
+curve_high,near,300,4,3,noise_scale,cube,0.003544690309599636
+curve_high,near,300,4,3,signal_only,cube,0.003544690309599636
+curve_high,near,300,16,0,floor c0=0.005,cube,0.003854866311280195
+curve_high,near,300,16,0,floor c0=0.01,cube,0.003854866311280195
+curve_high,near,300,16,0,floor c0=0.02,cube,0.003854866311280195
+curve_high,near,300,16,0,floor c0=0.05,cube,0.003854866311280195
+curve_high,near,300,16,0,noise_scale,,
+curve_high,near,300,16,0,signal_only,cube,0.003854866311280195
+curve_high,near,300,16,1,floor c0=0.005,cube,0.0035750117092832614
+curve_high,near,300,16,1,floor c0=0.01,cube,0.0035750117092832614
+curve_high,near,300,16,1,floor c0=0.02,cube,0.0035750117092832614
+curve_high,near,300,16,1,floor c0=0.05,cube,0.0035750117092832614
+curve_high,near,300,16,1,noise_scale,,
+curve_high,near,300,16,1,signal_only,cube,0.0035750117092832614
+curve_high,near,300,16,2,floor c0=0.005,cube,0.00367507698223729
+curve_high,near,300,16,2,floor c0=0.01,cube,0.00367507698223729
+curve_high,near,300,16,2,floor c0=0.02,cube,0.00367507698223729
+curve_high,near,300,16,2,floor c0=0.05,cube,0.00367507698223729
+curve_high,near,300,16,2,noise_scale,quad,0.0001751157989485868
+curve_high,near,300,16,2,signal_only,cube,0.00367507698223729
+curve_high,near,300,16,3,floor c0=0.005,cube,0.003957484533294155
+curve_high,near,300,16,3,floor c0=0.01,cube,0.003957484533294155
+curve_high,near,300,16,3,floor c0=0.02,cube,0.003957484533294155
+curve_high,near,300,16,3,floor c0=0.05,cube,0.003957484533294155
+curve_high,near,300,16,3,noise_scale,quad,0.00039780809003202885
+curve_high,near,300,16,3,signal_only,cube,0.003957484533294155
+curve_high,near,1000,4,0,floor c0=0.005,cube,0.005435084920590096
+curve_high,near,1000,4,0,floor c0=0.01,cube,0.005435084920590096
+curve_high,near,1000,4,0,floor c0=0.02,cube,0.005435084920590096
+curve_high,near,1000,4,0,floor c0=0.05,cube,0.005435084920590096
+curve_high,near,1000,4,0,noise_scale,quad,0.0019246008237325729
+curve_high,near,1000,4,0,signal_only,cube,0.005435084920590096
+curve_high,near,1000,4,1,floor c0=0.005,cube,0.0041868115746620214
+curve_high,near,1000,4,1,floor c0=0.01,cube,0.0041868115746620214
+curve_high,near,1000,4,1,floor c0=0.02,cube,0.0041868115746620214
+curve_high,near,1000,4,1,floor c0=0.05,cube,0.0041868115746620214
+curve_high,near,1000,4,1,noise_scale,cube,0.0041868115746620214
+curve_high,near,1000,4,1,signal_only,cube,0.0041868115746620214
+curve_high,near,1000,4,2,floor c0=0.005,cube,0.004116903742052647
+curve_high,near,1000,4,2,floor c0=0.01,cube,0.004116903742052647
+curve_high,near,1000,4,2,floor c0=0.02,cube,0.004116903742052647
+curve_high,near,1000,4,2,floor c0=0.05,cube,0.004116903742052647
+curve_high,near,1000,4,2,noise_scale,cube,0.004116903742052647
+curve_high,near,1000,4,2,signal_only,cube,0.004116903742052647
+curve_high,near,1000,4,3,floor c0=0.005,cube,0.0035823029976499872
+curve_high,near,1000,4,3,floor c0=0.01,cube,0.0035823029976499872
+curve_high,near,1000,4,3,floor c0=0.02,cube,0.0035823029976499872
+curve_high,near,1000,4,3,floor c0=0.05,cube,0.0035823029976499872
+curve_high,near,1000,4,3,noise_scale,quad,0.00012564860302421627
+curve_high,near,1000,4,3,signal_only,cube,0.0035823029976499872
+curve_high,near,1000,16,0,floor c0=0.005,cube,0.0037754016886223027
+curve_high,near,1000,16,0,floor c0=0.01,cube,0.0037754016886223027
+curve_high,near,1000,16,0,floor c0=0.02,cube,0.0037754016886223027
+curve_high,near,1000,16,0,floor c0=0.05,cube,0.0037754016886223027
+curve_high,near,1000,16,0,noise_scale,quad,0.0001604376909036561
+curve_high,near,1000,16,0,signal_only,cube,0.0037754016886223027
+curve_high,near,1000,16,1,floor c0=0.005,cube,0.003988952356470254
+curve_high,near,1000,16,1,floor c0=0.01,cube,0.003988952356470254
+curve_high,near,1000,16,1,floor c0=0.02,cube,0.003988952356470254
+curve_high,near,1000,16,1,floor c0=0.05,cube,0.003988952356470254
+curve_high,near,1000,16,1,noise_scale,quad,0.00032187102874202877
+curve_high,near,1000,16,1,signal_only,cube,0.003988952356470254
+curve_high,near,1000,16,2,floor c0=0.005,cube,0.003925147607351372
+curve_high,near,1000,16,2,floor c0=0.01,cube,0.003925147607351372
+curve_high,near,1000,16,2,floor c0=0.02,cube,0.003925147607351372
+curve_high,near,1000,16,2,floor c0=0.05,cube,0.003925147607351372
+curve_high,near,1000,16,2,noise_scale,quad,0.0003343481128533845
+curve_high,near,1000,16,2,signal_only,cube,0.003925147607351372
+curve_high,near,1000,16,3,floor c0=0.005,cube,0.0036202952109498227
+curve_high,near,1000,16,3,floor c0=0.01,cube,0.0036202952109498227
+curve_high,near,1000,16,3,floor c0=0.02,cube,0.0036202952109498227
+curve_high,near,1000,16,3,floor c0=0.05,cube,0.0036202952109498227
+curve_high,near,1000,16,3,noise_scale,quad,3.861994241543098e-05
+curve_high,near,1000,16,3,signal_only,cube,0.0036202952109498227
+sine,far,300,4,0,floor c0=0.005,,
+sine,far,300,4,0,floor c0=0.01,,
+sine,far,300,4,0,floor c0=0.02,,
+sine,far,300,4,0,floor c0=0.05,,
+sine,far,300,4,0,noise_scale,,
+sine,far,300,4,0,signal_only,,
+sine,far,300,4,1,floor c0=0.005,,
+sine,far,300,4,1,floor c0=0.01,,
+sine,far,300,4,1,floor c0=0.02,,
+sine,far,300,4,1,floor c0=0.05,,
+sine,far,300,4,1,noise_scale,,
+sine,far,300,4,1,signal_only,,
+sine,far,300,4,2,floor c0=0.005,,
+sine,far,300,4,2,floor c0=0.01,,
+sine,far,300,4,2,floor c0=0.02,,
+sine,far,300,4,2,floor c0=0.05,,
+sine,far,300,4,2,noise_scale,,
+sine,far,300,4,2,signal_only,,
+sine,far,300,4,3,floor c0=0.005,,
+sine,far,300,4,3,floor c0=0.01,,
+sine,far,300,4,3,floor c0=0.02,,
+sine,far,300,4,3,floor c0=0.05,,
+sine,far,300,4,3,noise_scale,,
+sine,far,300,4,3,signal_only,,
+sine,far,300,16,0,floor c0=0.005,,
+sine,far,300,16,0,floor c0=0.01,,
+sine,far,300,16,0,floor c0=0.02,,
+sine,far,300,16,0,floor c0=0.05,,
+sine,far,300,16,0,noise_scale,,
+sine,far,300,16,0,signal_only,,
+sine,far,300,16,1,floor c0=0.005,,
+sine,far,300,16,1,floor c0=0.01,,
+sine,far,300,16,1,floor c0=0.02,,
+sine,far,300,16,1,floor c0=0.05,,
+sine,far,300,16,1,noise_scale,,
+sine,far,300,16,1,signal_only,,
+sine,far,300,16,2,floor c0=0.005,,
+sine,far,300,16,2,floor c0=0.01,,
+sine,far,300,16,2,floor c0=0.02,,
+sine,far,300,16,2,floor c0=0.05,,
+sine,far,300,16,2,noise_scale,,
+sine,far,300,16,2,signal_only,,
+sine,far,300,16,3,floor c0=0.005,,
+sine,far,300,16,3,floor c0=0.01,,
+sine,far,300,16,3,floor c0=0.02,,
+sine,far,300,16,3,floor c0=0.05,,
+sine,far,300,16,3,noise_scale,,
+sine,far,300,16,3,signal_only,,
+sine,far,1000,4,0,floor c0=0.005,,
+sine,far,1000,4,0,floor c0=0.01,,
+sine,far,1000,4,0,floor c0=0.02,,
+sine,far,1000,4,0,floor c0=0.05,,
+sine,far,1000,4,0,noise_scale,,
+sine,far,1000,4,0,signal_only,,
+sine,far,1000,4,1,floor c0=0.005,,
+sine,far,1000,4,1,floor c0=0.01,,
+sine,far,1000,4,1,floor c0=0.02,,
+sine,far,1000,4,1,floor c0=0.05,,
+sine,far,1000,4,1,noise_scale,,
+sine,far,1000,4,1,signal_only,,
+sine,far,1000,4,2,floor c0=0.005,,
+sine,far,1000,4,2,floor c0=0.01,,
+sine,far,1000,4,2,floor c0=0.02,,
+sine,far,1000,4,2,floor c0=0.05,,
+sine,far,1000,4,2,noise_scale,,
+sine,far,1000,4,2,signal_only,,
+sine,far,1000,4,3,floor c0=0.005,,
+sine,far,1000,4,3,floor c0=0.01,,
+sine,far,1000,4,3,floor c0=0.02,,
+sine,far,1000,4,3,floor c0=0.05,,
+sine,far,1000,4,3,noise_scale,,
+sine,far,1000,4,3,signal_only,,
+sine,far,1000,16,0,floor c0=0.005,,
+sine,far,1000,16,0,floor c0=0.01,,
+sine,far,1000,16,0,floor c0=0.02,,
+sine,far,1000,16,0,floor c0=0.05,,
+sine,far,1000,16,0,noise_scale,,
+sine,far,1000,16,0,signal_only,,
+sine,far,1000,16,1,floor c0=0.005,,
+sine,far,1000,16,1,floor c0=0.01,,
+sine,far,1000,16,1,floor c0=0.02,,
+sine,far,1000,16,1,floor c0=0.05,,
+sine,far,1000,16,1,noise_scale,,
+sine,far,1000,16,1,signal_only,,
+sine,far,1000,16,2,floor c0=0.005,,
+sine,far,1000,16,2,floor c0=0.01,,
+sine,far,1000,16,2,floor c0=0.02,,
+sine,far,1000,16,2,floor c0=0.05,,
+sine,far,1000,16,2,noise_scale,,
+sine,far,1000,16,2,signal_only,,
+sine,far,1000,16,3,floor c0=0.005,,
+sine,far,1000,16,3,floor c0=0.01,,
+sine,far,1000,16,3,floor c0=0.02,,
+sine,far,1000,16,3,floor c0=0.05,,
+sine,far,1000,16,3,noise_scale,,
+sine,far,1000,16,3,signal_only,,
+bump,far,300,4,0,floor c0=0.005,,
+bump,far,300,4,0,floor c0=0.01,,
+bump,far,300,4,0,floor c0=0.02,,
+bump,far,300,4,0,floor c0=0.05,,
+bump,far,300,4,0,noise_scale,,
+bump,far,300,4,0,signal_only,,
+bump,far,300,4,1,floor c0=0.005,,
+bump,far,300,4,1,floor c0=0.01,,
+bump,far,300,4,1,floor c0=0.02,,
+bump,far,300,4,1,floor c0=0.05,,
+bump,far,300,4,1,noise_scale,,
+bump,far,300,4,1,signal_only,,
+bump,far,300,4,2,floor c0=0.005,,
+bump,far,300,4,2,floor c0=0.01,,
+bump,far,300,4,2,floor c0=0.02,,
+bump,far,300,4,2,floor c0=0.05,,
+bump,far,300,4,2,noise_scale,,
+bump,far,300,4,2,signal_only,,
+bump,far,300,4,3,floor c0=0.005,,
+bump,far,300,4,3,floor c0=0.01,,
+bump,far,300,4,3,floor c0=0.02,,
+bump,far,300,4,3,floor c0=0.05,,
+bump,far,300,4,3,noise_scale,,
+bump,far,300,4,3,signal_only,,
+bump,far,300,16,0,floor c0=0.005,,
+bump,far,300,16,0,floor c0=0.01,,
+bump,far,300,16,0,floor c0=0.02,,
+bump,far,300,16,0,floor c0=0.05,,
+bump,far,300,16,0,noise_scale,,
+bump,far,300,16,0,signal_only,,
+bump,far,300,16,1,floor c0=0.005,,
+bump,far,300,16,1,floor c0=0.01,,
+bump,far,300,16,1,floor c0=0.02,,
+bump,far,300,16,1,floor c0=0.05,,
+bump,far,300,16,1,noise_scale,,
+bump,far,300,16,1,signal_only,,
+bump,far,300,16,2,floor c0=0.005,,
+bump,far,300,16,2,floor c0=0.01,,
+bump,far,300,16,2,floor c0=0.02,,
+bump,far,300,16,2,floor c0=0.05,,
+bump,far,300,16,2,noise_scale,,
+bump,far,300,16,2,signal_only,,
+bump,far,300,16,3,floor c0=0.005,,
+bump,far,300,16,3,floor c0=0.01,,
+bump,far,300,16,3,floor c0=0.02,,
+bump,far,300,16,3,floor c0=0.05,,
+bump,far,300,16,3,noise_scale,,
+bump,far,300,16,3,signal_only,,
+bump,far,1000,4,0,floor c0=0.005,,
+bump,far,1000,4,0,floor c0=0.01,,
+bump,far,1000,4,0,floor c0=0.02,,
+bump,far,1000,4,0,floor c0=0.05,,
+bump,far,1000,4,0,noise_scale,,
+bump,far,1000,4,0,signal_only,,
+bump,far,1000,4,1,floor c0=0.005,,
+bump,far,1000,4,1,floor c0=0.01,,
+bump,far,1000,4,1,floor c0=0.02,,
+bump,far,1000,4,1,floor c0=0.05,,
+bump,far,1000,4,1,noise_scale,,
+bump,far,1000,4,1,signal_only,,
+bump,far,1000,4,2,floor c0=0.005,,
+bump,far,1000,4,2,floor c0=0.01,,
+bump,far,1000,4,2,floor c0=0.02,,
+bump,far,1000,4,2,floor c0=0.05,,
+bump,far,1000,4,2,noise_scale,,
+bump,far,1000,4,2,signal_only,,
+bump,far,1000,4,3,floor c0=0.005,,
+bump,far,1000,4,3,floor c0=0.01,,
+bump,far,1000,4,3,floor c0=0.02,,
+bump,far,1000,4,3,floor c0=0.05,,
+bump,far,1000,4,3,noise_scale,,
+bump,far,1000,4,3,signal_only,,
+bump,far,1000,16,0,floor c0=0.005,,
+bump,far,1000,16,0,floor c0=0.01,,
+bump,far,1000,16,0,floor c0=0.02,,
+bump,far,1000,16,0,floor c0=0.05,,
+bump,far,1000,16,0,noise_scale,,
+bump,far,1000,16,0,signal_only,,
+bump,far,1000,16,1,floor c0=0.005,,
+bump,far,1000,16,1,floor c0=0.01,,
+bump,far,1000,16,1,floor c0=0.02,,
+bump,far,1000,16,1,floor c0=0.05,,
+bump,far,1000,16,1,noise_scale,,
+bump,far,1000,16,1,signal_only,,
+bump,far,1000,16,2,floor c0=0.005,,
+bump,far,1000,16,2,floor c0=0.01,,
+bump,far,1000,16,2,floor c0=0.02,,
+bump,far,1000,16,2,floor c0=0.05,,
+bump,far,1000,16,2,noise_scale,,
+bump,far,1000,16,2,signal_only,,
+bump,far,1000,16,3,floor c0=0.005,,
+bump,far,1000,16,3,floor c0=0.01,,
+bump,far,1000,16,3,floor c0=0.02,,
+bump,far,1000,16,3,floor c0=0.05,,
+bump,far,1000,16,3,noise_scale,,
+bump,far,1000,16,3,signal_only,,

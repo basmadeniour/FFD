@@ -1,0 +1,26 @@
+<section id="m-setting">
+<p class="eyebrow">Methodology · 1 of 7</p>
+<h2>Experimental setting</h2>
+<div class="row" style="gap:48px">
+<div class="col" style="flex:1.1">
+<p class="formula">yᵢ = f(xᵢ) + εᵢ</p>
+<ul class="bul sm">
+<li>One predictor, independent Gaussian noise with constant variance.</li>
+<li>Simulated data from known truth functions.</li>
+</ul>
+<p class="lab">Adequacy criterion</p>
+<p class="formula sm">E_rel = mean squared approximation error / Var(f) ≤ 5 %</p>
+<p class="note">For constant functions the noise variance is the denominator. Adequate means a sufficient approximation, not recovery of the true law. A stricter 2 % standard is reported alongside; 5 % is a design choice, not a statistical law.</p>
+</div>
+<div class="col" style="flex:0.9;align-items:center">
+<svg width="760" height="480" viewBox="0 0 760 480" aria-label="A true curve, noisy observations around it, and a dashed approximation close to the curve">
+<rect x="0" y="0" width="760" height="480" rx="16" fill="#FFFDF8" stroke="#D8D2C2" stroke-width="2"/>
+<path d="M40 250 L60 227 L80 205 L100 185 L120 167 L140 152 L160 141 L180 133 L200 130 L220 131 L240 137 L260 146 L280 159 L300 176 L320 195 L340 216 L360 239 L380 262 L400 284 L420 305 L440 324 L460 341 L480 354 L500 363 L520 369 L540 370 L560 367 L580 359 L600 348 L620 333 L640 315 L660 294 L680 272 L700 250 L720 227" fill="none" stroke="#1B2A41" stroke-width="5"/>
+<path d="M40 264 L60 245 L80 227 L100 210 L120 193 L140 179 L160 167 L180 158 L200 153 L220 150 L240 151 L260 155 L280 163 L300 173 L320 187 L340 202 L360 219 L380 237 L400 255 L420 274 L440 291 L460 307 L480 321 L500 333 L520 342 L540 348 L560 350 L580 349 L600 344 L620 337 L640 326 L660 313 L680 298 L700 281 L720 263" fill="none" stroke="#A9490F" stroke-width="5" stroke-dasharray="14 10"/>
+<circle cx="50" cy="241" r="7" fill="#5B6577"/><circle cx="86" cy="234" r="7" fill="#5B6577"/><circle cx="122" cy="139" r="7" fill="#5B6577"/><circle cx="158" cy="170" r="7" fill="#5B6577"/><circle cx="194" cy="123" r="7" fill="#5B6577"/><circle cx="230" cy="126" r="7" fill="#5B6577"/><circle cx="266" cy="203" r="7" fill="#5B6577"/><circle cx="302" cy="182" r="7" fill="#5B6577"/><circle cx="338" cy="213" r="7" fill="#5B6577"/><circle cx="374" cy="275" r="7" fill="#5B6577"/><circle cx="410" cy="326" r="7" fill="#5B6577"/><circle cx="446" cy="329" r="7" fill="#5B6577"/><circle cx="482" cy="372" r="7" fill="#5B6577"/><circle cx="518" cy="341" r="7" fill="#5B6577"/><circle cx="554" cy="358" r="7" fill="#5B6577"/><circle cx="590" cy="342" r="7" fill="#5B6577"/><circle cx="626" cy="290" r="7" fill="#5B6577"/><circle cx="662" cy="250" r="7" fill="#5B6577"/><circle cx="698" cy="206" r="7" fill="#5B6577"/>
+</svg>
+<p class="note">Solid: true function · dots: noisy observations · dashed: approximation</p>
+</div>
+</div>
+<aside>The setting is deliberately simple: one predictor, Gaussian noise, known truth. Adequacy is judged against the true curve in simulation, and is distinct from the non-inferiority test used later to accept a candidate.</aside>
+</section>
